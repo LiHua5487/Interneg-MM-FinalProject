@@ -1,4 +1,4 @@
-# InterNeg 课程复现
+# InterNeg 多模态学习期末项目
 
 本项目复现 Xu 等人在 CVPR 2026 发表的 InterNeg，采用论文表 1 的 CLIP ViT-B/16 和 Four-OOD 设置
 [论文](https://arxiv.org/html/2603.02618v3#S5) · [代码说明](./InterNeg/README.md)
