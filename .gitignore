@@ -1,0 +1,27 @@
+# Course materials
+/期末项目要求.pdf
+
+# Local datasets, model weights and run outputs
+/data/
+/datasets/
+/checkpoints/
+/work/
+/Ours_result/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.part
+*.joining
+*.log
+*.npz
+!/InterNeg_小样本256张_逐图分数.npz
+
+# Python cache and local environment
+__pycache__/
+*.py[cod]
+.venv/

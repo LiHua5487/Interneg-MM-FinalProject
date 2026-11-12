@@ -1,0 +1,7 @@
+data/txtfiles_output/
+data/checkpoints/
+data/datasets/
+Ours_result/
+work/
+__pycache__/
+*.pyc
