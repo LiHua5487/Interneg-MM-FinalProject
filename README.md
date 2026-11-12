@@ -33,12 +33,7 @@ python -m pip install -r requirements.txt
 
 ### 运行
 
-在同一份 YAML 里修改 `ood_dataset.ood` 下的 `datasets` 列表
-
-- SUN 和 Textures 使用 `datasets: [sun, textures]`
-- Places 和 iNaturalist 使用 `datasets: [places, inaturalist]`
-
-一次跑完整 Four-OOD 时使用 `datasets: [sun, places, inaturalist, textures]`
+在同一份 YAML 里修改 `ood_dataset.ood` 下的 `datasets` 列表，一次跑完整 Four-OOD 时使用 `datasets: [sun, places, inaturalist, textures]`
 
 装好依赖后，从大作业仓库根目录执行下面两条命令
 
@@ -48,3 +43,15 @@ bash scripts/ood/interneg/imagenet_four.sh
 ```
 
 跑完后，从 `InterNeg/Ours_result/` 的本次运行目录取出 `ood.csv`，汇总时对四个数据集的 AUROC 和 FPR95 分别取平均
+
+## Four-OOD 结果
+
+| 数据集 | AUROC ↑ | FPR95 ↓ |
+| --- | ---: | ---: |
+| SUN | 98.74% | 6.66% |
+| Places | 95.05% | 25.94% |
+| iNaturalist | 99.82% | 0.37% |
+| Textures | 96.54% | 20.13% |
+| **四项平均** | **97.54%** | **13.28%** |
+
+论文表 1 中 InterNeg 的四项平均 AUROC 为 97.43%，FPR95 为 14.04%
