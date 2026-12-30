@@ -1,0 +1,34 @@
+load dataset from ./data/benchmark_imglist/imagenet/train_imagenet_16.txt
+load dataset from ./data/benchmark_imglist/imagenet/test_imagenet.txt
+load dataset from ./data/benchmark_imglist/imagenet/test_ninco.txt
+Loading CLIP (backbone: ViT-B/16)
+Turning off gradients in both the image and the text encoder
+the noun template is set as: ['The nice {}.']
+the ID dataset is: imagenet
+total_ood_num is: 2000
+actual length of selected adj texts 9420
+actual length of selected noun texts 55285
+[negative_text_selection] Loaded cached adj features from ../research/cache/text_candidates_vitb16.pt
+[negative_text_selection] Selected 291 adj words with greedy cosine dedup (tau=0.75)
+actual length of selected adj texts 291
+actual length of selected noun texts 1709
+the adj template is set as: ['This is a {} photo.']
+the noun template is set as: ['The nice {}.']
+
+
+──────────────────────────────────────────────────────────────────────
+Performing inference on imagenet dataset...
+──────────────────────────────────────────────────────────────────────
+Processing ood...
+Performing inference on ninco dataset...
+Generating combined dataset with ID and OOD dataset of ninco, total size 50879
+Computing metrics on ninco dataset...
+FPR@95: 58.89, AUROC: 83.86 AUPR_IN: 97.36, AUPR_OUT: 36.63
+ACC: 66.80
+──────────────────────────────────────────────────────────────────────
+Computing mean metrics...
+FPR@95: 58.89, AUROC: 83.86 AUPR_IN: 97.36, AUPR_OUT: 36.63
+ACC: 66.80
+──────────────────────────────────────────────────────────────────────
+Time used for eval_ood: 559s
+Completed!

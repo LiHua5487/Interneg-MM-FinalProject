@@ -1,0 +1,381 @@
+!!python/object/new:openood.utils.config.Config
+state:
+  dataset:
+    name: imagenet
+    num_classes: 3000
+    pre_size: 256
+    image_size: 224
+    interpolation: bicubic
+    normalization_type: clip
+    num_workers: 6
+    num_gpus: 1
+    num_machines: 1
+    split_names: &id001
+    - train
+    - test
+    train:
+      dataset_class: ImglistDataset
+      data_dir: ./data/datasets/Imagenet
+      imglist_pth: ./data/benchmark_imglist/imagenet/train_imagenet_16.txt
+      batch_size: 256
+      shuffle: true
+    test:
+      dataset_class: ImglistDataset
+      data_dir: ./data/datasets
+      imglist_pth: ./data/benchmark_imglist/imagenet/test_imagenet.txt
+      batch_size: 256
+      shuffle: false
+  ood_dataset:
+    name: imagenet_ood
+    num_classes: 3000
+    dataset_class: ImglistDataset
+    interpolation: bicubic
+    normalization_type: clip
+    batch_size: 256
+    shuffle: false
+    pre_size: 256
+    image_size: 224
+    num_workers: 6
+    num_gpus: 1
+    num_machines: 1
+    split_names: &id002
+    - ood
+    ood:
+      datasets: &id003
+      - ninco
+      ninco:
+        data_dir: ./data/datasets/NINCO/
+        imglist_pth: ./data/benchmark_imglist/imagenet/test_ninco.txt
+      ssb_hard:
+        data_dir: ./data/datasets/
+        imglist_pth: ./data/benchmark_imglist/imagenet/test_ssb_hard.txt
+  postprocessor:
+    postprocessor_args:
+      bank_dedup_tau: 0.85
+      extra_text_length: 2000
+      thres: 0.35
+      tau: 1.0
+      beta: 5.5
+      localindice: 5
+      gap: 0.0
+      memleng: 30
+      lambdaval: 1.0
+      group_num: 1
+      random_permute: true
+      in_score: sum
+      samada: true
+    name: oneoodpromptdevelop
+    APS_mode: false
+    postprocessor_sweep:
+      tau_list: &id004
+      - 0.5
+      - 1
+      - 1.5
+      - 2.0
+      - 3.0
+      - 5.0
+  network:
+    name: fixedclip_inter_negoodprompt
+    num_classes: 3000
+    pretrained: false
+    num_gpus: 1
+    checkpoint: none
+    feat_dim: 128
+    head: mlp
+    backbone:
+      name: ViT-B/16
+      num_classes: 3000
+      dataset: imagenet
+      text_prompt: nice
+      text_center: true
+      ood_number: 2000
+      image_size: 224
+      pretrained: false
+      checkpoint: none
+      num_gpus: 1
+  exp_name: imagenet_fixedclip_inter_negoodprompt_test_ood_ood_clip_tta_oneoodpromptdevelop_NINCO_03_dyn85
+  output_dir: ../research/outputs/ninco_ablation\imagenet_fixedclip_inter_negoodprompt_test_ood_ood_clip_tta_oneoodpromptdevelop_NINCO_03_dyn85
+  save_output: true
+  merge_option: merge
+  mark: NINCO_03_dyn85
+  num_gpus: 1
+  num_workers: 6
+  num_machines: 1
+  machine_rank: 0
+  seed: 0
+  pipeline:
+    name: test_ood
+  evaluator:
+    name: ood_clip_tta
+    ood_scheme: ood
+  recorder:
+    save_scores: true
+    save_csv: true
+  preprocessor:
+    name: base
+dictitems:
+  dataset: !!python/object/new:openood.utils.config.Config
+    state:
+      name: imagenet
+      num_classes: 3000
+      pre_size: 256
+      image_size: 224
+      interpolation: bicubic
+      normalization_type: clip
+      num_workers: 6
+      num_gpus: 1
+      num_machines: 1
+      split_names: *id001
+      train:
+        dataset_class: ImglistDataset
+        data_dir: ./data/datasets/Imagenet
+        imglist_pth: ./data/benchmark_imglist/imagenet/train_imagenet_16.txt
+        batch_size: 256
+        shuffle: true
+      test:
+        dataset_class: ImglistDataset
+        data_dir: ./data/datasets
+        imglist_pth: ./data/benchmark_imglist/imagenet/test_imagenet.txt
+        batch_size: 256
+        shuffle: false
+    dictitems:
+      name: imagenet
+      num_classes: 3000
+      pre_size: 256
+      image_size: 224
+      interpolation: bicubic
+      normalization_type: clip
+      num_workers: 6
+      num_gpus: 1
+      num_machines: 1
+      split_names: *id001
+      train: !!python/object/new:openood.utils.config.Config
+        state:
+          dataset_class: ImglistDataset
+          data_dir: ./data/datasets/Imagenet
+          imglist_pth: ./data/benchmark_imglist/imagenet/train_imagenet_16.txt
+          batch_size: 256
+          shuffle: true
+        dictitems:
+          dataset_class: ImglistDataset
+          data_dir: ./data/datasets/Imagenet
+          imglist_pth: ./data/benchmark_imglist/imagenet/train_imagenet_16.txt
+          batch_size: 256
+          shuffle: true
+      test: !!python/object/new:openood.utils.config.Config
+        state:
+          dataset_class: ImglistDataset
+          data_dir: ./data/datasets
+          imglist_pth: ./data/benchmark_imglist/imagenet/test_imagenet.txt
+          batch_size: 256
+          shuffle: false
+        dictitems:
+          dataset_class: ImglistDataset
+          data_dir: ./data/datasets
+          imglist_pth: ./data/benchmark_imglist/imagenet/test_imagenet.txt
+          batch_size: 256
+          shuffle: false
+  ood_dataset: !!python/object/new:openood.utils.config.Config
+    state:
+      name: imagenet_ood
+      num_classes: 3000
+      dataset_class: ImglistDataset
+      interpolation: bicubic
+      normalization_type: clip
+      batch_size: 256
+      shuffle: false
+      pre_size: 256
+      image_size: 224
+      num_workers: 6
+      num_gpus: 1
+      num_machines: 1
+      split_names: *id002
+      ood:
+        datasets: *id003
+        ninco:
+          data_dir: ./data/datasets/NINCO/
+          imglist_pth: ./data/benchmark_imglist/imagenet/test_ninco.txt
+        ssb_hard:
+          data_dir: ./data/datasets/
+          imglist_pth: ./data/benchmark_imglist/imagenet/test_ssb_hard.txt
+    dictitems:
+      name: imagenet_ood
+      num_classes: 3000
+      dataset_class: ImglistDataset
+      interpolation: bicubic
+      normalization_type: clip
+      batch_size: 256
+      shuffle: false
+      pre_size: 256
+      image_size: 224
+      num_workers: 6
+      num_gpus: 1
+      num_machines: 1
+      split_names: *id002
+      ood: !!python/object/new:openood.utils.config.Config
+        state:
+          datasets: *id003
+          ninco:
+            data_dir: ./data/datasets/NINCO/
+            imglist_pth: ./data/benchmark_imglist/imagenet/test_ninco.txt
+          ssb_hard:
+            data_dir: ./data/datasets/
+            imglist_pth: ./data/benchmark_imglist/imagenet/test_ssb_hard.txt
+        dictitems:
+          datasets: *id003
+          ninco: !!python/object/new:openood.utils.config.Config
+            state:
+              data_dir: ./data/datasets/NINCO/
+              imglist_pth: ./data/benchmark_imglist/imagenet/test_ninco.txt
+            dictitems:
+              data_dir: ./data/datasets/NINCO/
+              imglist_pth: ./data/benchmark_imglist/imagenet/test_ninco.txt
+          ssb_hard: !!python/object/new:openood.utils.config.Config
+            state:
+              data_dir: ./data/datasets/
+              imglist_pth: ./data/benchmark_imglist/imagenet/test_ssb_hard.txt
+            dictitems:
+              data_dir: ./data/datasets/
+              imglist_pth: ./data/benchmark_imglist/imagenet/test_ssb_hard.txt
+  postprocessor: !!python/object/new:openood.utils.config.Config
+    state:
+      postprocessor_args:
+        bank_dedup_tau: 0.85
+        extra_text_length: 2000
+        thres: 0.35
+        tau: 1.0
+        beta: 5.5
+        localindice: 5
+        gap: 0.0
+        memleng: 30
+        lambdaval: 1.0
+        group_num: 1
+        random_permute: true
+        in_score: sum
+        samada: true
+      name: oneoodpromptdevelop
+      APS_mode: false
+      postprocessor_sweep:
+        tau_list: *id004
+    dictitems:
+      postprocessor_args: !!python/object/new:openood.utils.config.Config
+        state:
+          bank_dedup_tau: 0.85
+          extra_text_length: 2000
+          thres: 0.35
+          tau: 1.0
+          beta: 5.5
+          localindice: 5
+          gap: 0.0
+          memleng: 30
+          lambdaval: 1.0
+          group_num: 1
+          random_permute: true
+          in_score: sum
+          samada: true
+        dictitems:
+          bank_dedup_tau: 0.85
+          extra_text_length: 2000
+          thres: 0.35
+          tau: 1.0
+          beta: 5.5
+          localindice: 5
+          gap: 0.0
+          memleng: 30
+          lambdaval: 1.0
+          group_num: 1
+          random_permute: true
+          in_score: sum
+          samada: true
+      name: oneoodpromptdevelop
+      APS_mode: false
+      postprocessor_sweep: !!python/object/new:openood.utils.config.Config
+        state:
+          tau_list: *id004
+        dictitems:
+          tau_list: *id004
+  network: !!python/object/new:openood.utils.config.Config
+    state:
+      name: fixedclip_inter_negoodprompt
+      num_classes: 3000
+      pretrained: false
+      num_gpus: 1
+      checkpoint: none
+      feat_dim: 128
+      head: mlp
+      backbone:
+        name: ViT-B/16
+        num_classes: 3000
+        dataset: imagenet
+        text_prompt: nice
+        text_center: true
+        ood_number: 2000
+        image_size: 224
+        pretrained: false
+        checkpoint: none
+        num_gpus: 1
+    dictitems:
+      name: fixedclip_inter_negoodprompt
+      num_classes: 3000
+      pretrained: false
+      num_gpus: 1
+      checkpoint: none
+      feat_dim: 128
+      head: mlp
+      backbone: !!python/object/new:openood.utils.config.Config
+        state:
+          name: ViT-B/16
+          num_classes: 3000
+          dataset: imagenet
+          text_prompt: nice
+          text_center: true
+          ood_number: 2000
+          image_size: 224
+          pretrained: false
+          checkpoint: none
+          num_gpus: 1
+        dictitems:
+          name: ViT-B/16
+          num_classes: 3000
+          dataset: imagenet
+          text_prompt: nice
+          text_center: true
+          ood_number: 2000
+          image_size: 224
+          pretrained: false
+          checkpoint: none
+          num_gpus: 1
+  exp_name: imagenet_fixedclip_inter_negoodprompt_test_ood_ood_clip_tta_oneoodpromptdevelop_NINCO_03_dyn85
+  output_dir: ../research/outputs/ninco_ablation\imagenet_fixedclip_inter_negoodprompt_test_ood_ood_clip_tta_oneoodpromptdevelop_NINCO_03_dyn85
+  save_output: true
+  merge_option: merge
+  mark: NINCO_03_dyn85
+  num_gpus: 1
+  num_workers: 6
+  num_machines: 1
+  machine_rank: 0
+  seed: 0
+  pipeline: !!python/object/new:openood.utils.config.Config
+    state:
+      name: test_ood
+    dictitems:
+      name: test_ood
+  evaluator: !!python/object/new:openood.utils.config.Config
+    state:
+      name: ood_clip_tta
+      ood_scheme: ood
+    dictitems:
+      name: ood_clip_tta
+      ood_scheme: ood
+  recorder: !!python/object/new:openood.utils.config.Config
+    state:
+      save_scores: true
+      save_csv: true
+    dictitems:
+      save_scores: true
+      save_csv: true
+  preprocessor: !!python/object/new:openood.utils.config.Config
+    state:
+      name: base
+    dictitems:
+      name: base

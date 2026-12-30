@@ -1,0 +1,3 @@
+postprocessor:
+  postprocessor_args:
+    dyn_self_score_mode: causal

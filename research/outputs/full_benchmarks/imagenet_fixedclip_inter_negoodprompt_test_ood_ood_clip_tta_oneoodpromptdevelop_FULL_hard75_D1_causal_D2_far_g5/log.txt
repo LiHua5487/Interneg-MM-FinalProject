@@ -1,0 +1,50 @@
+load dataset from ./data/benchmark_imglist/imagenet/train_imagenet_16.txt
+load dataset from ./data/benchmark_imglist/imagenet/test_imagenet.txt
+load dataset from ./data/benchmark_imglist/imagenet/test_openimage_o.txt
+load dataset from ./data/benchmark_imglist/imagenet/test_textures.txt
+load dataset from ./data/benchmark_imglist/imagenet/test_iNaturalist.txt
+Loading CLIP (backbone: ViT-B/16)
+Turning off gradients in both the image and the text encoder
+the noun template is set as: ['The nice {}.']
+the ID dataset is: imagenet
+total_ood_num is: 2000
+actual length of selected adj texts 9420
+actual length of selected noun texts 55285
+[negative_text_selection] Loaded cached adj features from ../research/cache/text_candidates_vitb16.pt
+[negative_text_selection] Selected 291 adj words with greedy cosine dedup (tau=0.75)
+[negative_text_selection] Loaded cached noun features from ../research/cache/text_candidates_vitb16.pt
+[negative_text_selection] Selected 1709 noun words with greedy cosine dedup (tau=0.75)
+actual length of selected adj texts 291
+actual length of selected noun texts 1709
+the adj template is set as: ['This is a {} photo.']
+the noun template is set as: ['The nice {}.']
+
+
+──────────────────────────────────────────────────────────────────────
+Performing inference on imagenet dataset...
+──────────────────────────────────────────────────────────────────────
+Processing ood...
+Performing inference on openimage dataset...
+Generating combined dataset with ID and OOD dataset of openimage, total size 60869
+Computing metrics on openimage dataset...
+FPR@95: 35.25, AUROC: 93.21 AUPR_IN: 97.23, AUPR_OUT: 86.74
+ACC: 66.80
+──────────────────────────────────────────────────────────────────────
+Performing inference on textures dataset...
+Generating combined dataset with ID and OOD dataset of textures, total size 50160
+Computing metrics on textures dataset...
+FPR@95: 12.40, AUROC: 97.69 AUPR_IN: 99.70, AUPR_OUT: 89.02
+ACC: 66.80
+──────────────────────────────────────────────────────────────────────
+Performing inference on inaturalist dataset...
+Generating combined dataset with ID and OOD dataset of inaturalist, total size 55000
+Computing metrics on inaturalist dataset...
+FPR@95: 0.45, AUROC: 99.77 AUPR_IN: 99.94, AUPR_OUT: 99.26
+ACC: 66.80
+──────────────────────────────────────────────────────────────────────
+Computing mean metrics...
+FPR@95: 16.03, AUROC: 96.89 AUPR_IN: 98.96, AUPR_OUT: 91.67
+ACC: 66.80
+──────────────────────────────────────────────────────────────────────
+Time used for eval_ood: 1339s
+Completed!

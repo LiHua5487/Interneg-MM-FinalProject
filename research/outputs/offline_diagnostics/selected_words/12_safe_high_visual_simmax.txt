@@ -1,0 +1,2000 @@
+adj	low-beam	adj.all
+adj	pillar-shaped	adj.all
+adj	cucurbitaceous	adj.pert
+adj	bisontine	adj.pert
+adj	percussive	adj.pert
+adj	sparrow-sized	adj.all
+adj	squirrel-sized	adj.all
+adj	branchiopod	adj.pert
+adj	yellow-spotted	adj.all
+adj	marsupial	adj.pert
+adj	philatelic	adj.pert
+adj	coroneted	adj.all
+adj	bivalve	adj.all
+adj	bag-shaped	adj.all
+adj	entozoan	adj.pert
+adj	baboonish	adj.pert
+adj	wheaten	adj.pert
+adj	ovine	adj.pert
+adj	weedless	adj.all
+adj	poikilothermic	adj.all
+adj	acrobatic	adj.all
+adj	passerine	adj.pert
+adj	arundinaceous	adj.pert
+adj	brachiopod	adj.pert
+adj	lop-eared	adj.all
+adj	fur-bearing	adj.all
+adj	machine readable	adj.pert
+adj	scaly	adj.all
+adj	bandaged	adj.all
+adj	suborbital	adj.pert
+adj	rabbit-sized	adj.all
+adj	lactic	adj.pert
+adj	out-of-bounds	adj.all
+adj	tortious	adj.pert
+adj	crinoid	adj.pert
+adj	small-eared	adj.all
+adj	spindle-legged	adj.all
+adj	shelflike	adj.pert
+adj	masked	adj.all
+adj	horse-drawn	adj.pert
+adj	postal	adj.pert
+adj	saudi-arabian	adj.pert
+adj	musky	adj.all
+adj	carnassial	adj.all
+adj	trilobate	adj.all
+adj	unripe	adj.all
+adj	bacteroidal	adj.pert
+adj	bookish	adj.all
+adj	urinary	adj.pert
+adj	reptilian	adj.pert
+adj	mail-clad	adj.all
+adj	shopworn	adj.all
+adj	domed	adj.all
+adj	acrogenic	adj.pert
+adj	helmeted	adj.all
+adj	contested	adj.ppl
+adj	slithery	adj.all
+adj	pemphigous	adj.pert
+adj	bibliophilic	adj.pert
+adj	horse-and-buggy	adj.all
+adj	yarn-spinning	adj.all
+adj	short-tailed	adj.all
+adj	caecilian	adj.pert
+adj	yellow-tipped	adj.all
+adj	knockdown-dragout	adj.all
+adj	oven-ready	adj.all
+adj	arabian	adj.pert
+adj	regimental	adj.pert
+adj	nonpasserine	adj.pert
+adj	pianissimo assai	adj.all
+adj	bibliolatrous	adj.pert
+adj	epicyclic	adj.pert
+adj	entomophilous	adj.all
+adj	accessorial	adj.all
+adj	sawed-off	adj.all
+adj	prepupal	adj.all
+adj	apple-shaped	adj.all
+adj	wolf-sized	adj.all
+adj	fossilized	adj.all
+adj	red-fruited	adj.all
+adj	boot-shaped	adj.all
+adj	falconine	adj.pert
+adj	patellar	adj.pert
+adj	bear-sized	adj.all
+adj	cetacean	adj.pert
+adj	acrocentric	adj.pert
+adj	football-shaped	adj.all
+adj	chylaceous	adj.pert
+adj	fruiting	adj.all
+adj	smooth-shelled	adj.all
+adj	unstrung	adj.all
+adj	single-shelled	adj.all
+adj	rhodesian	adj.pert
+adj	cross-ply	adj.pert
+adj	pugnacious	adj.all
+adj	tibial	adj.pert
+adj	thallophytic	adj.pert
+adj	stomatal	adj.pert
+adj	choragic	adj.pert
+adj	.22" caliber	adj.pert
+adj	rocket-propelled	adj.pert
+adj	isotonic	adj.all
+adj	pianissimo	adj.all
+adj	tuxedoed	adj.all
+adj	amphibious	adj.all
+adj	spider-shaped	adj.all
+adj	white-tie	adj.all
+adj	al dente	adj.all
+adj	bandy	adj.all
+adj	bibliomaniacal	adj.pert
+adj	armor-clad	adj.all
+adj	bignoniaceous	adj.pert
+adj	dry-shod	adj.all
+adj	long-wool	adj.all
+adj	slender-winged	adj.all
+adj	betulaceous	adj.pert
+adj	boxed	adj.all
+adj	white-streaked	adj.all
+adj	two-wheel	adj.pert
+adj	neolithic	adj.pert
+adj	broadband	adj.pert
+adj	shrew-sized	adj.all
+adj	creaseproof	adj.pert
+adj	corticoefferent	adj.all
+adj	hair-shirt	adj.pert
+adj	chestnut-brown	adj.all
+adj	elephantine	adj.all
+adj	coin-operated	adj.pert
+adj	ahorse	adj.all
+adj	insectivorous	adj.all
+adj	computable	adj.all
+adj	enteric	adj.pert
+adj	respiratory	adj.pert
+adj	semiformal	adj.all
+adj	intrapulmonary	adj.pert
+adj	bibliopolic	adj.pert
+adj	opponent	adj.all
+adj	unmilitary	adj.all
+adj	rhinal	adj.pert
+adj	idiopathic	adj.pert
+adj	nociceptive	adj.all
+adj	bibliotic	adj.pert
+adj	bantam	adj.all
+adj	beery	adj.all
+adj	scissor-tailed	adj.all
+adj	anthelmintic	adj.all
+adj	in league	adj.all
+adj	three-wheel	adj.pert
+adj	thick-billed	adj.all
+adj	totemic	adj.pert
+adj	enveloping	adj.all
+adj	shrewish	adj.all
+adj	ecumenic	adj.all
+adj	molal	adj.pert
+adj	fossiliferous	adj.pert
+adj	reefy	adj.all
+adj	intertidal	adj.pert
+adj	doctoral	adj.pert
+adj	fringed	adj.all
+adj	cyclopean	adj.pert
+adj	navigable	adj.all
+adj	caesural	adj.pert
+adj	pianistic	adj.pert
+adj	nonfissile	adj.all
+adj	zygodactyl	adj.all
+adj	polemoniaceous	adj.pert
+adj	backstair	adj.all
+adj	young-begetting	adj.all
+adj	unifoliate	adj.all
+adj	unsoldierly	adj.all
+adj	plumed	adj.all
+adj	icterogenic	adj.pert
+adj	divisional	adj.all
+adj	sluggish	adj.all
+adj	wooly	adj.all
+adj	olympic	adj.pert
+adj	oriental	adj.all
+adj	pentatonic	adj.pert
+adj	foliolate	adj.all
+adj	bungaloid	adj.pert
+adj	middle eastern	adj.pert
+adj	acuate	adj.all
+adj	stoichiometric	adj.pert
+adj	woolen	adj.pert
+adj	coriaceous	adj.all
+adj	organismal	adj.pert
+adj	boat-shaped	adj.all
+adj	philharmonic	adj.all
+adj	unforced	adj.all
+adj	even-pinnate	adj.all
+adj	beaklike	adj.all
+adj	ovoviviparous	adj.all
+adj	britannic	adj.pert
+adj	bicyclic	adj.all
+adj	dog-sized	adj.all
+adj	furred	adj.all
+adj	spiny-backed	adj.all
+adj	viewable	adj.all
+adj	naked-tailed	adj.all
+adj	ventilatory	adj.pert
+adj	lance-shaped	adj.all
+adj	invertebrate	adj.all
+adj	wheelless	adj.all
+adj	en garde	adj.all
+adj	peroneal	adj.pert
+adj	forehanded	adj.all
+adj	hyperboloidal	adj.all
+adj	rainproof	adj.all
+adj	bobtail	adj.all
+adj	corked	adj.all
+adj	calyculate	adj.pert
+adj	naval	adj.pert
+adj	nonabsorbent	adj.all
+adj	on tap	adj.all
+adj	hispanic	adj.pert
+adj	duodecimal	adj.all
+adj	agricultural	adj.pert
+adj	pigeon-breasted	adj.all
+adj	arco	adj.all
+adj	greaseproof	adj.all
+adj	open-hearth	adj.pert
+adj	chlorophyllose	adj.pert
+adj	plumbic	adj.pert
+adj	caterpillar-tracked	adj.all
+adj	debonair	adj.all
+adj	brassy	adj.all
+adj	avian	adj.pert
+adj	bacteriophagic	adj.pert
+adj	archducal	adj.pert
+adj	wheel-like	adj.all
+adj	patched	adj.all
+adj	batholithic	adj.pert
+adj	brushlike	adj.all
+adj	paper thin	adj.all
+adj	sterile	adj.all
+adj	recursive	adj.all
+adj	single-bedded	adj.all
+adj	winglike	adj.all
+adj	apple-sized	adj.all
+adj	unsullied	adj.all
+adj	interlinear	adj.pert
+adj	web-footed	adj.all
+adj	airborne	adj.all
+adj	monolithic	adj.all
+adj	entomological	adj.pert
+adj	die-cast	adj.all
+adj	velvety-furred	adj.all
+adj	barky	adj.all
+adj	fishy	adj.all
+adj	scrabbly	adj.all
+adj	tailed	adj.all
+adj	electroencephalographic	adj.pert
+adj	ebionite	adj.pert
+adj	prokaryotic	adj.pert
+adj	odd-pinnate	adj.all
+adj	eukaryotic	adj.pert
+adj	inconvertible	adj.all
+adj	bubbly	adj.all
+adj	used to	adj.all
+adj	obsolescent	adj.all
+adj	aeromedical	adj.pert
+adj	spoon-shaped	adj.all
+adj	augmentative	adj.all
+adj	nonlethal	adj.all
+adj	aerodynamic	adj.pert
+adj	court-ordered	adj.all
+adj	heraldic	adj.all
+adj	dapper	adj.all
+adj	anisogametic	adj.pert
+adj	autoloading	adj.all
+adj	slipper-shaped	adj.all
+adj	doglike	adj.all
+adj	sumptuary	adj.all
+adj	clubfooted	adj.all
+adj	button-shaped	adj.all
+adj	duplex	adj.all
+adj	balletic	adj.pert
+adj	dermatologic	adj.pert
+adj	catapultic	adj.pert
+adj	jazzy	adj.all
+adj	point-of-sale	adj.pert
+adj	hygienic	adj.all
+adj	handleless	adj.all
+adj	square-jawed	adj.all
+adj	napoleonic	adj.pert
+adj	extracellular	adj.pert
+adj	double-bedded	adj.all
+adj	headfirst	adj.all
+adj	accordant	adj.all
+adj	frilled	adj.all
+adj	chartreuse	adj.all
+noun	bobsledding	noun.act
+noun	portal site	noun.communication
+noun	bobsled	noun.artifact
+noun	large yellow lady's slipper	noun.plant
+noun	footer	noun.quantity
+noun	contrabassoon	noun.artifact
+noun	bottlecap	noun.artifact
+noun	ski mask	noun.artifact
+noun	cherimoya	noun.plant
+noun	vibraphone	noun.artifact
+noun	web log	noun.communication
+noun	bass clarinet	noun.artifact
+noun	button accordion	noun.artifact
+noun	clarinet	noun.artifact
+noun	heckelphone	noun.artifact
+noun	double-reed instrument	noun.artifact
+noun	genus anemone	noun.plant
+noun	luge	noun.artifact
+noun	balaclava	noun.artifact
+noun	california lady's slipper	noun.plant
+noun	custard apple	noun.plant
+noun	blimp	noun.artifact
+noun	home page	noun.communication
+noun	active site	noun.location
+noun	pay-phone	noun.artifact
+noun	sweetsop	noun.plant
+noun	english horn	noun.artifact
+noun	pagination	noun.communication
+noun	artocarpus	noun.plant
+noun	hyperlink	noun.communication
+noun	capuchin	noun.artifact
+noun	xylophonist	noun.person
+noun	woodwind	noun.artifact
+noun	free-reed instrument	noun.artifact
+noun	cannonade	noun.act
+noun	organ	noun.artifact
+noun	organ of corti	noun.body
+noun	clustered lady's slipper	noun.plant
+noun	atomic clock	noun.artifact
+noun	piano accordion	noun.artifact
+noun	concertina	noun.artifact
+noun	field mustard	noun.plant
+noun	house organ	noun.communication
+noun	microwave	noun.artifact
+noun	bassoonist	noun.person
+noun	target organ	noun.body
+noun	end organ	noun.body
+noun	mountain lady's slipper	noun.plant
+noun	breadfruit	noun.plant
+noun	chordophone	noun.artifact
+noun	lady's slipper	noun.plant
+noun	chemnitzer concertina	noun.artifact
+noun	wind instrument	noun.artifact
+noun	flutist	noun.person
+noun	webmaster	noun.person
+noun	oboist	noun.person
+noun	electronic database	noun.communication
+noun	boxcar	noun.artifact
+noun	gyromitra sphaerospora	noun.plant
+noun	page	noun.communication
+noun	cypripedium	noun.plant
+noun	gyromitra esculenta	noun.plant
+noun	plaque	noun.body
+noun	common stinkhorn	noun.plant
+noun	analog watch	noun.artifact
+noun	vernier caliper	noun.artifact
+noun	tobacconist	noun.person
+noun	clarinetist	noun.person
+noun	zeppelin	noun.artifact
+noun	genus gyromitra	noun.plant
+noun	gyromitra fastigiata	noun.plant
+noun	anemone	noun.plant
+noun	gyromitra californica	noun.plant
+noun	thatch	noun.artifact
+noun	flatcar	noun.artifact
+noun	table tennis	noun.act
+noun	roman arch	noun.artifact
+noun	gymnastic exercise	noun.act
+noun	hypertext	noun.communication
+noun	soursop	noun.plant
+noun	tee	noun.artifact
+noun	monk's cloth	noun.artifact
+noun	readability	noun.attribute
+noun	overcoat	noun.artifact
+noun	organ pipe	noun.artifact
+noun	hairnet	noun.artifact
+noun	bechtel crab	noun.plant
+noun	hierarchical menu	noun.communication
+noun	vesture	noun.object
+noun	bicycle-built-for-two	noun.artifact
+noun	common lady's-slipper	noun.plant
+noun	vaulter	noun.person
+noun	orphan site	noun.location
+noun	stele	noun.artifact
+noun	low-level formatting	noun.communication
+noun	english concertina	noun.artifact
+noun	monument	noun.location
+noun	amphibious demonstration	noun.act
+noun	billiards	noun.act
+noun	electric clock	noun.artifact
+noun	roller bandage	noun.artifact
+noun	archery	noun.act
+noun	oxcart	noun.artifact
+noun	squash	noun.act
+noun	url	noun.communication
+noun	taret organ	noun.body
+noun	auricularia	noun.plant
+noun	percussion	noun.act
+noun	web map service	noun.communication
+noun	longbow	noun.artifact
+noun	wristwatch	noun.artifact
+noun	immovable bandage	noun.artifact
+noun	korda	noun.person
+noun	sack coat	noun.artifact
+noun	band aid	noun.act
+noun	percussionist	noun.person
+noun	stocking	noun.act
+noun	sodoku	noun.state
+noun	cash machine	noun.artifact
+noun	slingshot	noun.artifact
+noun	caldron	noun.artifact
+noun	cerebral aqueduct	noun.body
+noun	phallus ravenelii	noun.plant
+noun	gyromitra gigas	noun.plant
+noun	passive matrix display	noun.artifact
+noun	zydeco	noun.communication
+noun	dog show	noun.act
+noun	hypermedia	noun.communication
+noun	cd-r	noun.artifact
+noun	hornist	noun.person
+noun	trumpeter	noun.person
+noun	durian	noun.plant
+noun	hypertext system	noun.communication
+noun	graphical user interface	noun.communication
+noun	printing unit	noun.quantity
+noun	collect call	noun.communication
+noun	duffel coat	noun.artifact
+noun	butternut	noun.plant
+noun	applet	noun.communication
+noun	anglo-german concertina	noun.artifact
+noun	boletus luridus	noun.plant
+noun	double reed	noun.artifact
+noun	knee brace	noun.artifact
+noun	boletus variipes	noun.plant
+noun	appliance	noun.artifact
+noun	american organ	noun.artifact
+noun	gymnastics	noun.act
+noun	hindenburg	noun.person
+noun	tennis lesson	noun.act
+noun	cynara	noun.plant
+noun	lutist	noun.person
+noun	transdermal patch	noun.artifact
+noun	blowgun	noun.artifact
+noun	basset horn	noun.artifact
+noun	boletus subvelutipes	noun.plant
+noun	mexican hat	noun.plant
+noun	badminton	noun.act
+noun	information gathering	noun.act
+noun	sharpener	noun.artifact
+noun	tricholoma pardinum	noun.plant
+noun	unicyclist	noun.person
+noun	badminton racket	noun.artifact
+noun	knowledge domain	noun.cognition
+noun	browser	noun.communication
+noun	interface	noun.artifact
+noun	boletellus russellii	noun.plant
+noun	flat coat	noun.artifact
+noun	boletus edulis	noun.plant
+noun	pole vault	noun.event
+noun	fuselage	noun.artifact
+noun	hygrophorus russula	noun.plant
+noun	muezzin	noun.person
+noun	bathing cap	noun.artifact
+noun	library catalog	noun.communication
+noun	hygrophorus inocybiformis	noun.plant
+noun	navratilova	noun.person
+noun	billiard player	noun.person
+noun	pallium	noun.artifact
+noun	boletus pulcherrimus	noun.plant
+noun	listening watch	noun.act
+noun	motor scooter	noun.artifact
+noun	basket	noun.act
+noun	instrument	noun.act
+noun	sax	noun.artifact
+noun	masjid	noun.artifact
+noun	false morel	noun.plant
+noun	concertinist	noun.person
+noun	in-basket	noun.artifact
+noun	gas oven	noun.artifact
+noun	tricholoma venenata	noun.plant
+noun	xerox	noun.artifact
+noun	high-level formatting	noun.communication
+noun	bass horn	noun.artifact
+noun	cornerstone	noun.artifact
+noun	sewing basket	noun.artifact
+noun	bushel basket	noun.artifact
+noun	sackbut	noun.artifact
+noun	koto player	noun.person
+noun	bugler	noun.person
+noun	procyon	noun.object
+noun	beekeeper	noun.person
+noun	purdah	noun.artifact
+noun	commemorative	noun.object
+noun	guitar	noun.artifact
+noun	time clock	noun.artifact
+noun	siamese	noun.artifact
+noun	helmet	noun.artifact
+noun	database	noun.communication
+noun	canavanine	noun.substance
+noun	airmailer	noun.artifact
+noun	yellow marrow	noun.body
+noun	minisub	noun.artifact
+noun	oscillograph	noun.artifact
+noun	kassite	noun.communication
+noun	book fair	noun.act
+noun	movie projector	noun.artifact
+noun	squash racket	noun.artifact
+noun	recorder	noun.artifact
+noun	fur-piece	noun.artifact
+noun	goniometer	noun.artifact
+noun	tennis elbow	noun.state
+noun	coatdress	noun.artifact
+noun	power saw	noun.artifact
+noun	saxophonist	noun.person
+noun	volley	noun.act
+noun	handspring	noun.act
+noun	pommel horse	noun.artifact
+noun	trench	noun.artifact
+noun	submitter	noun.person
+noun	entoloma	noun.plant
+noun	sealed instrument	noun.communication
+noun	shirring	noun.act
+noun	brass hat	noun.person
+noun	toolbox	noun.artifact
+noun	russula	noun.plant
+noun	chat room	noun.communication
+noun	tricholoma	noun.plant
+noun	cuirassier	noun.person
+noun	winter squash	noun.plant
+noun	anthoceros	noun.plant
+noun	alpha-beta brass	noun.substance
+noun	digital communication	noun.communication
+noun	cannon cracker	noun.artifact
+noun	baton	noun.artifact
+noun	guardsman	noun.person
+noun	academic costume	noun.artifact
+noun	sable coat	noun.artifact
+noun	freeware	noun.communication
+noun	pestle	noun.artifact
+noun	hauberk	noun.artifact
+noun	wicker	noun.artifact
+noun	subdirectory	noun.communication
+noun	platform rocker	noun.artifact
+noun	portable circular saw	noun.artifact
+noun	bearskin	noun.artifact
+noun	compression bandage	noun.artifact
+noun	niqab	noun.artifact
+noun	television equipment	noun.artifact
+noun	measuring instrument	noun.artifact
+noun	alto saxophonist	noun.person
+noun	desktop publishing	noun.act
+noun	lyre	noun.artifact
+noun	pillar box	noun.artifact
+noun	oilskin	noun.artifact
+noun	course catalog	noun.communication
+noun	match point	noun.quantity
+noun	sheet web	noun.artifact
+noun	shaggy dog story	noun.communication
+noun	merry-go-round	noun.event
+noun	national technical information service	noun.group
+noun	epaulet	noun.artifact
+noun	cd drive	noun.artifact
+noun	bugle	noun.artifact
+noun	search engine	noun.communication
+noun	lancet arch	noun.artifact
+noun	corner pocket	noun.artifact
+noun	alsatian	noun.person
+noun	annunciator	noun.artifact
+noun	acoustic modem	noun.artifact
+noun	thigh pad	noun.artifact
+noun	inscription	noun.act
+noun	shirt	noun.artifact
+noun	jigsaw	noun.artifact
+noun	recorder player	noun.person
+noun	camera lucida	noun.artifact
+noun	oilseed	noun.plant
+noun	pasteboard	noun.substance
+noun	short sleeve	noun.artifact
+noun	tricholoma aurantium	noun.plant
+noun	ascot	noun.artifact
+noun	bowed stringed instrument	noun.artifact
+noun	multimedia	noun.communication
+noun	tenor saxophonist	noun.person
+noun	helvella acetabulum	noun.plant
+noun	point-and-shoot camera	noun.artifact
+noun	amauropelta	noun.plant
+noun	naval gun	noun.artifact
+noun	bonduc	noun.plant
+noun	gourd	noun.artifact
+noun	book	noun.artifact
+noun	raffia	noun.plant
+noun	software error	noun.event
+noun	bandage	noun.artifact
+noun	milk thistle	noun.plant
+noun	fischer's slime mushroom	noun.plant
+noun	tiered seat	noun.artifact
+noun	gasteromycete	noun.plant
+noun	cabbage bark	noun.plant
+noun	cobweb	noun.artifact
+noun	street cleaner	noun.person
+noun	bell book	noun.communication
+noun	work-shirt	noun.artifact
+noun	spinet	noun.artifact
+noun	head shop	noun.artifact
+noun	crossbow	noun.artifact
+noun	domain name	noun.communication
+noun	bicycling	noun.act
+noun	world wide web	noun.artifact
+noun	spiral bandage	noun.artifact
+noun	drum brake	noun.artifact
+noun	basidiocarp	noun.plant
+noun	leccinum fibrillosum	noun.plant
+noun	television monitor	noun.artifact
+noun	pteropsida	noun.plant
+noun	electrometer	noun.artifact
+noun	resonator	noun.artifact
+noun	helvella	noun.plant
+noun	dog breeding	noun.act
+noun	greatcoat	noun.artifact
+noun	waxycap	noun.plant
+noun	watch	noun.act
+noun	pluteus magnus	noun.plant
+noun	inverted hang	noun.act
+noun	hard disc	noun.artifact
+noun	lumbermill	noun.artifact
+noun	psychrometer	noun.artifact
+noun	elbow pad	noun.artifact
+noun	geisha	noun.person
+noun	newfoundland dwarf birch	noun.plant
+noun	electroencephalograph	noun.artifact
+noun	orb web	noun.artifact
+noun	krummhorn	noun.artifact
+noun	toy soldier	noun.artifact
+noun	hussar	noun.person
+noun	disk brake	noun.artifact
+noun	bibliomania	noun.attribute
+noun	eudiometer	noun.artifact
+noun	brake disk	noun.artifact
+noun	solar dish	noun.artifact
+noun	casque	noun.artifact
+noun	quinacrine	noun.artifact
+noun	cortinarius semisanguineus	noun.plant
+noun	adhesive tape	noun.artifact
+noun	suillus albivelatus	noun.plant
+noun	style sheet	noun.communication
+noun	hair care	noun.act
+noun	trichoceros	noun.plant
+noun	fire engine	noun.artifact
+noun	stropharia	noun.plant
+noun	digital camera	noun.artifact
+noun	hearse	noun.artifact
+noun	minibike	noun.artifact
+noun	cathedra	noun.artifact
+noun	amphibious operation	noun.act
+noun	paperback book	noun.artifact
+noun	carper	noun.person
+noun	canon	noun.communication
+noun	volvaria bombycina	noun.plant
+noun	centaurea	noun.plant
+noun	roofing	noun.act
+noun	roofing material	noun.substance
+noun	lighthouse keeper	noun.person
+noun	cortinarius subfoetidus	noun.plant
+noun	organ loft	noun.artifact
+noun	gymnopilus ventricosus	noun.plant
+noun	shooting stick	noun.artifact
+noun	home appliance	noun.artifact
+noun	formalwear	noun.artifact
+noun	post horn	noun.artifact
+noun	slide projector	noun.artifact
+noun	sallet	noun.artifact
+noun	test equipment	noun.artifact
+noun	pari-mutuel machine	noun.artifact
+noun	scooter	noun.artifact
+noun	drumming	noun.act
+noun	submarine torpedo	noun.artifact
+noun	foul	noun.act
+noun	talking book	noun.artifact
+noun	high jump	noun.act
+noun	soloist	noun.person
+noun	skier	noun.person
+noun	wordnet	noun.communication
+noun	hubbard squash	noun.plant
+noun	echinus	noun.artifact
+noun	fruit machine	noun.artifact
+noun	dresser	noun.artifact
+noun	leccinum	noun.plant
+noun	patch test	noun.cognition
+noun	polo ball	noun.artifact
+noun	bodywork	noun.act
+noun	ladder truck	noun.artifact
+noun	curriculum vitae	noun.communication
+noun	pruner	noun.artifact
+noun	call-board	noun.artifact
+noun	buffalo	noun.location
+noun	indian lettuce	noun.plant
+noun	wordnet3.1"	noun.communication
+noun	dar al-islam	noun.location
+noun	nightwear	noun.artifact
+noun	cellist	noun.person
+noun	information technology	noun.cognition
+noun	compact-disk burner	noun.artifact
+noun	belfry	noun.artifact
+noun	postage meter	noun.artifact
+noun	computer graphics	noun.artifact
+noun	monograph	noun.communication
+noun	air-to-air missile	noun.artifact
+noun	screen font	noun.communication
+noun	navigability	noun.attribute
+noun	sideboard	noun.artifact
+noun	cassock	noun.artifact
+noun	buttercup squash	noun.plant
+noun	monitor program	noun.communication
+noun	cucurbitaceae	noun.plant
+noun	caprifig	noun.plant
+noun	digital plethysmograph	noun.artifact
+noun	cursor	noun.artifact
+noun	model t	noun.artifact
+noun	bus	noun.artifact
+noun	franking machine	noun.artifact
+noun	zither	noun.artifact
+noun	boxcars	noun.quantity
+noun	carom	noun.act
+noun	viol	noun.artifact
+noun	norfolk jacket	noun.artifact
+noun	shin guard	noun.artifact
+noun	rocket propulsion	noun.phenomenon
+noun	deck tennis	noun.act
+noun	theme	noun.cognition
+noun	bullet train	noun.artifact
+noun	chronometer	noun.artifact
+noun	cover	noun.act
+noun	chair of state	noun.artifact
+noun	digital voltmeter	noun.artifact
+noun	trumpet arch	noun.artifact
+noun	by-line	noun.communication
+noun	video ipod	noun.artifact
+noun	calisthenics	noun.act
+noun	billiard ball	noun.artifact
+noun	trainload	noun.quantity
+noun	pike	noun.artifact
+noun	cummerbund	noun.artifact
+noun	tie	noun.artifact
+noun	header	noun.act
+noun	davis cup	noun.artifact
+noun	barber	noun.person
+noun	fake book	noun.artifact
+noun	manhole	noun.artifact
+noun	baize	noun.artifact
+noun	percussion instrument	noun.artifact
+noun	pillory	noun.artifact
+noun	codpiece	noun.artifact
+noun	price list	noun.communication
+noun	suillus	noun.plant
+noun	sheepskin coat	noun.artifact
+noun	book agent	noun.person
+noun	sapiential book	noun.communication
+noun	disentangler	noun.person
+noun	pony cart	noun.artifact
+noun	ohmmeter	noun.artifact
+noun	public works	noun.artifact
+noun	machine-readable text	noun.communication
+noun	cruise missile	noun.artifact
+noun	electrograph	noun.artifact
+noun	glockenspiel	noun.artifact
+noun	trucking company	noun.group
+noun	air transportation	noun.act
+noun	khimar	noun.artifact
+noun	gasmask	noun.artifact
+noun	horn	noun.artifact
+noun	seeded player	noun.person
+noun	tennis camp	noun.artifact
+noun	church tower	noun.artifact
+noun	helvella sulcata	noun.plant
+noun	nuclear rocket	noun.artifact
+noun	fuel filter	noun.artifact
+noun	sieve	noun.artifact
+noun	cabinetwork	noun.act
+noun	responsiveness	noun.attribute
+noun	loungewear	noun.artifact
+noun	used-car	noun.artifact
+noun	basketweaver	noun.person
+noun	gasoline gauge	noun.artifact
+noun	ski binding	noun.artifact
+noun	bookshelf	noun.artifact
+noun	site	noun.location
+noun	brown root rot fungus	noun.plant
+noun	wig	noun.artifact
+noun	orff	noun.person
+noun	tensor tympani	noun.body
+noun	sanitation department	noun.group
+noun	barber's pole	noun.communication
+noun	magnetic tape	noun.artifact
+noun	folderol	noun.communication
+noun	three-point landing	noun.act
+noun	tramway	noun.artifact
+noun	haymaking	noun.act
+noun	dinette	noun.artifact
+noun	psaltery	noun.artifact
+noun	hay bale	noun.artifact
+noun	armet	noun.artifact
+noun	closed-circuit television	noun.artifact
+noun	publication	noun.act
+noun	bunker buster	noun.artifact
+noun	laver	noun.artifact
+noun	semitrailer	noun.artifact
+noun	ecclesiastical attire	noun.artifact
+noun	club car	noun.artifact
+noun	morris chair	noun.artifact
+noun	american football	noun.act
+noun	slime mold	noun.plant
+noun	directional microphone	noun.artifact
+noun	washer	noun.artifact
+noun	iowa crab	noun.plant
+noun	aigrette	noun.artifact
+noun	tachymeter	noun.artifact
+noun	vasoconstrictor	noun.artifact
+noun	toilet roll	noun.substance
+noun	flagon	noun.artifact
+noun	body armor	noun.artifact
+noun	hockey player	noun.person
+noun	rangefinder	noun.artifact
+noun	electronic text	noun.communication
+noun	white mustard	noun.plant
+noun	carpenter's kit	noun.artifact
+noun	crab	noun.act
+noun	cittern	noun.artifact
+noun	captain's chair	noun.artifact
+noun	spacecraft clock time	noun.time
+noun	page printer	noun.artifact
+noun	diamine	noun.substance
+noun	amphisbaena	noun.person
+noun	arm guard	noun.artifact
+noun	club fungus	noun.plant
+noun	cravat	noun.artifact
+noun	shift key	noun.artifact
+noun	clock	noun.artifact
+noun	stored program	noun.communication
+noun	amphibious assault	noun.act
+noun	neckwear	noun.artifact
+noun	thistle	noun.plant
+noun	quadraphony	noun.artifact
+noun	wheeled vehicle	noun.artifact
+noun	clock tower	noun.artifact
+noun	milkcap	noun.plant
+noun	prairie gourd	noun.plant
+noun	apparel	noun.artifact
+noun	photographic equipment	noun.artifact
+noun	dot-com	noun.group
+noun	squirting cucumber	noun.plant
+noun	guinea	noun.location
+noun	musk thistle	noun.plant
+noun	papule	noun.state
+noun	multistage rocket	noun.artifact
+noun	sports implement	noun.artifact
+noun	nuclear weapon	noun.artifact
+noun	piccolo	noun.artifact
+noun	honorary degree	noun.communication
+noun	bull thistle	noun.plant
+noun	pressure cooker	noun.artifact
+noun	fur	noun.artifact
+noun	frontispiece	noun.artifact
+noun	shouldered arch	noun.artifact
+noun	vibist	noun.person
+noun	paddlewheel	noun.artifact
+noun	tape cartridge	noun.artifact
+noun	pajama	noun.artifact
+noun	katharometer	noun.artifact
+noun	boatswain's chair	noun.artifact
+noun	portfolio	noun.act
+noun	skiing	noun.act
+noun	pennywhistle	noun.artifact
+noun	clinometer	noun.artifact
+noun	pigmy talinum	noun.plant
+noun	cirsium	noun.plant
+noun	arabesque	noun.artifact
+noun	rededication	noun.event
+noun	newsletter	noun.communication
+noun	sailing warship	noun.artifact
+noun	hygrophorus caeruleus	noun.plant
+noun	windsor chair	noun.artifact
+noun	altarpiece	noun.artifact
+noun	jute	noun.person
+noun	lexical database	noun.communication
+noun	cliff dweller	noun.person
+noun	badminton equipment	noun.artifact
+noun	condenser microphone	noun.artifact
+noun	tennis coach	noun.person
+noun	crabbiness	noun.attribute
+noun	electronic communication	noun.communication
+noun	standard-bearer	noun.person
+noun	microwave bomb	noun.artifact
+noun	american parasol	noun.plant
+noun	aghan	noun.time
+noun	gymnopilus	noun.plant
+noun	deer mushroom	noun.plant
+noun	entoloma lividum	noun.plant
+noun	death cap	noun.plant
+noun	router	noun.artifact
+noun	serve	noun.act
+noun	pommel	noun.artifact
+noun	book of knowledge	noun.communication
+noun	baby grand	noun.artifact
+noun	palanquin	noun.artifact
+noun	angling	noun.act
+noun	honey mushroom	noun.plant
+noun	stinky squid	noun.plant
+noun	niqaabi	noun.person
+noun	parcel post	noun.communication
+noun	spike microphone	noun.artifact
+noun	venus' slipper	noun.plant
+noun	broom grass	noun.plant
+noun	baby buggy	noun.artifact
+noun	gill fungus	noun.plant
+noun	caftan	noun.artifact
+noun	kepi	noun.artifact
+noun	coat	noun.artifact
+noun	breaststroker	noun.person
+noun	ismaili	noun.person
+noun	post-office box	noun.artifact
+noun	trapeze	noun.artifact
+noun	suggester	noun.person
+noun	timepiece	noun.artifact
+noun	beer barrel	noun.artifact
+noun	thatch palm	noun.plant
+noun	bighorn	noun.object
+noun	white tie	noun.artifact
+noun	electronic converter	noun.artifact
+noun	lardizabalaceae	noun.plant
+noun	memorial	noun.artifact
+noun	true slime mold	noun.plant
+noun	burqa	noun.artifact
+noun	hippo	noun.location
+noun	gyrocompass	noun.artifact
+noun	sloth	noun.act
+noun	artillery fire	noun.act
+noun	cupola	noun.artifact
+noun	haystack	noun.group
+noun	newfoundland	noun.location
+noun	ilama	noun.plant
+noun	eryngo	noun.plant
+noun	throwing stick	noun.artifact
+noun	hijab	noun.act
+noun	darner	noun.person
+noun	bandsman	noun.person
+noun	plotter	noun.artifact
+noun	guard's van	noun.artifact
+noun	hookworm	noun.state
+noun	column	noun.artifact
+noun	bank-depositor relation	noun.relation
+noun	coursing	noun.act
+noun	common morel	noun.plant
+noun	electronic mail	noun.communication
+noun	gastrocybe lateritia	noun.plant
+noun	straight chair	noun.artifact
+noun	acrobatic stunt	noun.act
+noun	american rock brake	noun.plant
+noun	digital display	noun.artifact
+noun	round arch	noun.artifact
+noun	quaker gun	noun.artifact
+noun	steeple	noun.artifact
+noun	mushroom poisoning	noun.state
+noun	etagere	noun.artifact
+noun	artillery	noun.artifact
+noun	caparison	noun.artifact
+noun	weigher	noun.person
+noun	visconti	noun.person
+noun	slot	noun.artifact
+noun	outerwear	noun.artifact
+noun	horse cart	noun.artifact
+noun	hygrophorus marzuolus	noun.plant
+noun	brassica	noun.plant
+noun	horizontal parallax	noun.phenomenon
+noun	mangifera	noun.plant
+noun	elastic tissue	noun.body
+noun	tobogganing	noun.act
+noun	box camera	noun.artifact
+noun	tape drive	noun.artifact
+noun	incline bench press	noun.act
+noun	winepress	noun.artifact
+noun	pogonia	noun.plant
+noun	stanley steamer	noun.artifact
+noun	graphic design	noun.communication
+noun	bandmaster	noun.person
+noun	stringed instrument	noun.artifact
+noun	printer's devil	noun.person
+noun	cenotaph	noun.artifact
+noun	dentaria	noun.plant
+noun	proscenium	noun.artifact
+noun	source book	noun.communication
+noun	overlay	noun.artifact
+noun	cochlea	noun.body
+noun	chanter	noun.artifact
+noun	snooker	noun.act
+noun	beagling	noun.act
+noun	cassiope	noun.plant
+noun	oligoporus leucospongia	noun.plant
+noun	alpaca	noun.artifact
+noun	gasoline station	noun.artifact
+noun	percussion section	noun.group
+noun	dining area	noun.artifact
+noun	pruning saw	noun.artifact
+noun	organza	noun.artifact
+noun	confectionery	noun.act
+noun	hydroelectric turbine	noun.artifact
+noun	text-matching	noun.communication
+noun	sounding rocket	noun.artifact
+noun	kitchen appliance	noun.artifact
+noun	heavier-than-air craft	noun.artifact
+noun	mercury program	noun.cognition
+noun	analytical balance	noun.artifact
+noun	hatmaker	noun.person
+noun	sieve tube	noun.plant
+noun	lighter-than-air craft	noun.artifact
+noun	neckcloth	noun.artifact
+noun	tricolor television tube	noun.artifact
+noun	cupid's bow	noun.artifact
+noun	tea-strainer	noun.artifact
+noun	acrobat	noun.person
+noun	jazz musician	noun.person
+noun	fusilier	noun.person
+noun	micrometer	noun.artifact
+noun	rocketry	noun.cognition
+noun	surgical dressing	noun.artifact
+noun	bell cote	noun.artifact
+noun	tennis club	noun.group
+noun	refrigerator car	noun.artifact
+noun	dressmaking	noun.act
+noun	visual communication	noun.communication
+noun	sledder	noun.person
+noun	celtuce	noun.plant
+noun	bottle gourd	noun.plant
+noun	dressing case	noun.artifact
+noun	motion-picture camera	noun.artifact
+noun	hygrophorus sordidus	noun.plant
+noun	navigation	noun.act
+noun	prickliness	noun.attribute
+noun	foreshore	noun.object
+noun	mug	noun.artifact
+noun	bari	noun.location
+noun	khukuri	noun.artifact
+noun	collard	noun.plant
+noun	hygrophorus turundus	noun.plant
+noun	netscape	noun.communication
+noun	shell	noun.artifact
+noun	lounging pajama	noun.artifact
+noun	taxis	noun.act
+noun	gongora	noun.person
+noun	bombacaceae	noun.plant
+noun	clock time	noun.time
+noun	amphora	noun.artifact
+noun	encoding	noun.act
+noun	sunhat	noun.artifact
+noun	lepiotaceae	noun.plant
+noun	fata morgana	noun.phenomenon
+noun	yataghan	noun.artifact
+noun	capricornus	noun.object
+noun	piano	noun.artifact
+noun	travel iron	noun.artifact
+noun	shoestring fungus	noun.plant
+noun	bibliography	noun.communication
+noun	acoustic	noun.artifact
+noun	surface mail	noun.communication
+noun	boulle	noun.artifact
+noun	electric chair	noun.artifact
+noun	metadata	noun.group
+noun	browse	noun.act
+noun	coal car	noun.artifact
+noun	gatling gun	noun.artifact
+noun	chair	noun.artifact
+noun	uvulariaceae	noun.plant
+noun	archbishopric	noun.location
+noun	pulse generator	noun.artifact
+noun	concert grand	noun.artifact
+noun	augustinian order	noun.group
+noun	nightshirt	noun.artifact
+noun	solomon's-seal	noun.plant
+noun	gathered skirt	noun.artifact
+noun	laser-guided bomb	noun.artifact
+noun	geothermal energy	noun.phenomenon
+noun	pliocene	noun.time
+noun	chimariko	noun.communication
+noun	lhasa	noun.location
+noun	toilet training	noun.act
+noun	remote-control bomb	noun.artifact
+noun	ruler	noun.person
+noun	basketball season	noun.time
+noun	mug's game	noun.act
+noun	nonprofit organization	noun.act
+noun	locomotive	noun.artifact
+noun	wormseed mustard	noun.plant
+noun	ballistic missile defense organization	noun.group
+noun	mileage	noun.attribute
+noun	ochnaceae	noun.plant
+noun	duplicator	noun.artifact
+noun	aconite	noun.plant
+noun	welted thistle	noun.plant
+noun	widegrip pushup	noun.act
+noun	digital-analog converter	noun.artifact
+noun	telephone booth	noun.artifact
+noun	dyer's rocket	noun.plant
+noun	directory	noun.communication
+noun	kreisler	noun.person
+noun	dust bag	noun.artifact
+noun	prosthetist	noun.person
+noun	bugle call	noun.communication
+noun	leap second	noun.time
+noun	puzzle	noun.artifact
+noun	trade book	noun.communication
+noun	protractor	noun.artifact
+noun	hedge trimmer	noun.artifact
+noun	hydroelectricity	noun.phenomenon
+noun	whaling gun	noun.artifact
+noun	water wings	noun.artifact
+noun	marrow	noun.body
+noun	articles of incorporation	noun.communication
+noun	asteridae	noun.plant
+noun	naval engineering	noun.cognition
+noun	portrait camera	noun.artifact
+noun	naval brass	noun.substance
+noun	crystal microphone	noun.artifact
+noun	pikestaff	noun.artifact
+noun	tenor	noun.attribute
+noun	carduus	noun.plant
+noun	sidebar	noun.communication
+noun	lepiota rhacodes	noun.plant
+noun	tambour	noun.artifact
+noun	recursive routine	noun.communication
+noun	auditorium	noun.artifact
+noun	lepiota rubrotincta	noun.plant
+noun	tool bag	noun.artifact
+noun	bank withdrawal	noun.act
+noun	parasol	noun.artifact
+noun	scrub plane	noun.artifact
+noun	reflectometer	noun.artifact
+noun	glissando	noun.communication
+noun	helvella crispa	noun.plant
+noun	stropharia ambigua	noun.plant
+noun	brake drum	noun.artifact
+noun	reaumur thermometer	noun.artifact
+noun	booklet	noun.communication
+noun	book token	noun.communication
+noun	cortinarius atkinsonianus	noun.plant
+noun	drawers	noun.artifact
+noun	psophocarpus	noun.plant
+noun	hygrophorus purpurascens	noun.plant
+noun	pencil box	noun.artifact
+noun	peacock-throne	noun.artifact
+noun	barrage balloon	noun.artifact
+noun	pendulum clock	noun.artifact
+noun	lawn chair	noun.artifact
+noun	whaler	noun.artifact
+noun	merchandise	noun.artifact
+noun	air mail	noun.communication
+noun	three-centered arch	noun.artifact
+noun	black root rot fungus	noun.plant
+noun	push-bike	noun.artifact
+noun	high-definition television	noun.communication
+noun	maxim gun	noun.artifact
+noun	surface search radar	noun.artifact
+noun	plagiarism	noun.act
+noun	ciliary body	noun.body
+noun	blessed thistle	noun.plant
+noun	slack suit	noun.artifact
+noun	reference book	noun.communication
+noun	cloth covering	noun.artifact
+noun	novel	noun.artifact
+noun	technology administration	noun.group
+noun	genus helvella	noun.plant
+noun	lendl	noun.person
+noun	diapedesis	noun.phenomenon
+noun	cortinarius gentilis	noun.plant
+noun	coatee	noun.artifact
+noun	alto clef	noun.communication
+noun	postmaster	noun.person
+noun	mail train	noun.artifact
+noun	aspect ratio	noun.relation
+noun	brunch coat	noun.artifact
+noun	twenty-two pistol	noun.artifact
+noun	hypertext transfer protocol	noun.communication
+noun	densitometer	noun.artifact
+noun	buckler mustard	noun.plant
+noun	wigmaker	noun.person
+noun	carrycot	noun.artifact
+noun	yahoo	noun.communication
+noun	jacob's rod	noun.plant
+noun	bread knife	noun.artifact
+noun	toilet	noun.act
+noun	fortissimo	noun.communication
+noun	parka	noun.artifact
+noun	high brass	noun.substance
+noun	aerobiosis	noun.phenomenon
+noun	locator	noun.person
+noun	daisywheel printer	noun.artifact
+noun	arterial plaque	noun.body
+noun	breechloader	noun.artifact
+noun	stock car	noun.artifact
+noun	casquet	noun.artifact
+noun	background processing	noun.process
+noun	cortinarius corrugatus	noun.plant
+noun	bachelor of divinity	noun.communication
+noun	jellaba	noun.artifact
+noun	araucariaceae	noun.plant
+noun	hygrophorus	noun.plant
+noun	fauteuil	noun.artifact
+noun	dump truck	noun.artifact
+noun	theater stage	noun.artifact
+noun	shuttle bus	noun.artifact
+noun	great yellowcress	noun.plant
+noun	mug file	noun.communication
+noun	cambrian	noun.time
+noun	picture hat	noun.artifact
+noun	steam line	noun.artifact
+noun	cheese press	noun.artifact
+noun	bachelor of theology	noun.communication
+noun	hygrophorus kauffmanii	noun.plant
+noun	cardioid microphone	noun.artifact
+noun	gofer	noun.person
+noun	gnetaceae	noun.plant
+noun	attache case	noun.artifact
+noun	stropharia hornemannii	noun.plant
+noun	field thistle	noun.plant
+noun	self-service	noun.act
+noun	fighting chair	noun.artifact
+noun	googol	noun.quantity
+noun	cos lettuce	noun.plant
+noun	estradiol patch	noun.artifact
+noun	endospore	noun.plant
+noun	color television	noun.artifact
+noun	home computer	noun.artifact
+noun	derringer	noun.artifact
+noun	summer squash	noun.plant
+noun	sleigh bell	noun.artifact
+noun	ammonia clock	noun.artifact
+noun	onomastics	noun.cognition
+noun	swatch	noun.artifact
+noun	trainband	noun.group
+noun	schema	noun.cognition
+noun	oven	noun.artifact
+noun	mandolin	noun.artifact
+noun	sarcoscypha coccinea	noun.plant
+noun	endive	noun.plant
+noun	resting spore	noun.plant
+noun	guided missile	noun.artifact
+noun	library routine	noun.communication
+noun	pool player	noun.person
+noun	gateleg table	noun.artifact
+noun	air-to-ground missile	noun.artifact
+noun	bandoleer	noun.artifact
+noun	drop-down menu	noun.communication
+noun	great solomon's-seal	noun.plant
+noun	computer system	noun.artifact
+noun	camper	noun.artifact
+noun	fair copy	noun.communication
+noun	dryer	noun.artifact
+noun	curtain lecture	noun.communication
+noun	archer	noun.person
+noun	ophioglossales	noun.plant
+noun	type slug	noun.artifact
+noun	trucking industry	noun.group
+noun	atomic warhead	noun.artifact
+noun	camera	noun.artifact
+noun	nabu	noun.person
+noun	basketball team	noun.group
+noun	baritone	noun.artifact
+noun	shades	noun.cognition
+noun	yellow squash	noun.plant
+noun	box coat	noun.artifact
+noun	neuromarketing	noun.act
+noun	roman architecture	noun.cognition
+noun	clerical collar	noun.artifact
+noun	reed pipe	noun.artifact
+noun	bowsprit	noun.artifact
+noun	stave	noun.artifact
+noun	hobnail	noun.artifact
+noun	musical instrument digital interface	noun.communication
+noun	squirrel	noun.substance
+noun	afro-wig	noun.artifact
+noun	freight	noun.act
+noun	hutment	noun.artifact
+noun	big board	noun.artifact
+noun	sheepskin	noun.substance
+noun	steam engine	noun.artifact
+noun	camel's hair	noun.artifact
+noun	trolley line	noun.artifact
+noun	layout	noun.act
+noun	solar thermal system	noun.artifact
+noun	gun microphone	noun.artifact
+noun	artificial horizon	noun.artifact
+noun	acrasiomycetes	noun.plant
+noun	cucurbita	noun.plant
+noun	high church	noun.group
+noun	highboy	noun.artifact
+noun	uxoriousness	noun.attribute
+noun	casebook	noun.communication
+noun	trilliaceae	noun.plant
+noun	dulcimer	noun.artifact
+noun	aerophile	noun.person
+noun	doctor of arts	noun.communication
+noun	lavalava	noun.artifact
+noun	auto racing	noun.act
+noun	arch	noun.artifact
+noun	billiard room	noun.artifact
+noun	stationery	noun.communication
+noun	snap-brim hat	noun.artifact
+noun	badgering	noun.act
+noun	cleansing agent	noun.artifact
+noun	cotton thistle	noun.plant
+noun	hawaiian guitar	noun.artifact
+noun	schmidt telescope	noun.artifact
+noun	automobile insurance	noun.possession
+noun	strum	noun.event
+noun	wild cabbage	noun.plant
+noun	incisure	noun.shape
+noun	fraxinella	noun.plant
+noun	activating agent	noun.substance
+noun	stockpot	noun.artifact
+noun	drop-leaf table	noun.artifact
+noun	cab	noun.artifact
+noun	automatic pistol	noun.artifact
+noun	ground bass	noun.communication
+noun	hairdressing	noun.artifact
+noun	gymnopilus validipes	noun.plant
+noun	disability insurance	noun.act
+noun	digital communications technology	noun.act
+noun	index fossil	noun.object
+noun	madrasa	noun.group
+noun	picovolt	noun.quantity
+noun	mat	noun.artifact
+noun	muslimah	noun.person
+noun	syndication	noun.act
+noun	linguistic profiling	noun.communication
+noun	liturgics	noun.cognition
+noun	fruiting body	noun.plant
+noun	lay-up	noun.act
+noun	consistory	noun.group
+noun	mantilla	noun.artifact
+noun	shareware	noun.communication
+noun	stereo	noun.artifact
+noun	clitocybe irina	noun.plant
+noun	15 may organization	noun.group
+noun	morel	noun.plant
+noun	nimbus	noun.object
+noun	pianism	noun.communication
+noun	armamentarium	noun.group
+noun	hand lotion	noun.artifact
+noun	library program	noun.communication
+noun	golden fig	noun.plant
+noun	proportional font	noun.communication
+noun	tab	noun.artifact
+noun	vacuum gauge	noun.artifact
+noun	facsimile	noun.artifact
+noun	cup	noun.artifact
+noun	wine cask	noun.artifact
+noun	tetraspore	noun.plant
+noun	ski race	noun.event
+noun	ostinato	noun.communication
+noun	power module	noun.artifact
+noun	echoencephalograph	noun.artifact
+noun	martin v	noun.person
+noun	basketball league	noun.group
+noun	foremast	noun.artifact
+noun	wind tee	noun.artifact
+noun	cabstand	noun.location
+noun	recursion	noun.cognition
+noun	ordering	noun.group
+noun	al-gama'a al-islamiyya	noun.group
+noun	display panel	noun.artifact
+noun	catgut	noun.artifact
+noun	apparel industry	noun.group
+noun	proscenium arch	noun.artifact
+noun	hand mower	noun.artifact
+noun	sporangiophore	noun.plant
+noun	guinea-bissau	noun.location
+noun	sudoku	noun.communication
+noun	crane	noun.artifact
+noun	fret	noun.artifact
+noun	synchroscope	noun.artifact
+noun	agaricus	noun.plant
+noun	shirtdress	noun.artifact
+noun	ice hockey	noun.act
+noun	cannon fodder	noun.person
+noun	black tie	noun.artifact
+noun	natural language	noun.communication
+noun	error correction code	noun.communication
+noun	depositor	noun.person
+noun	ankle brace	noun.artifact
+noun	rowlock arch	noun.artifact
+noun	spore	noun.plant
+noun	austereness	noun.attribute
+noun	head covering	noun.artifact
+noun	teaspoon	noun.artifact
+noun	battle dress	noun.artifact
+noun	deck chair	noun.artifact
+noun	leiden jar	noun.artifact
+noun	morion	noun.artifact
+noun	avifauna	noun.group
+noun	stereoscope	noun.artifact
+noun	bibliotics	noun.cognition
+noun	rufous rubber cup	noun.plant
+noun	internal drive	noun.artifact
+noun	radiation pyrometer	noun.artifact
+noun	amphibrach	noun.communication
+noun	dolmen	noun.artifact
+noun	muztag	noun.object
+noun	internode	noun.plant
+noun	strobilomyces	noun.plant
+noun	thrust stage	noun.artifact
+noun	bird of paradise	noun.plant
+noun	anemonella	noun.plant
+noun	pedestal table	noun.artifact
+noun	brazier	noun.artifact
+noun	spherometer	noun.artifact
+noun	clavichord	noun.artifact
+noun	galleon	noun.artifact
+noun	royal agaric	noun.plant
+noun	circus acrobat	noun.person
+noun	nautilus	noun.artifact
+noun	bass fiddle	noun.artifact
+noun	brimstone	noun.substance
+noun	heterodyne receiver	noun.artifact
+noun	single-breasted jacket	noun.artifact
+noun	canine chorea	noun.state
+noun	fungal infection	noun.state
+noun	pachinko	noun.act
+noun	object-oriented database	noun.communication
+noun	toiler	noun.person
+noun	baedeker	noun.communication
+noun	accordance	noun.act
+noun	clock radio	noun.artifact
+noun	measuring unit	noun.quantity
+noun	hovercraft	noun.artifact
+noun	ticker	noun.artifact
+noun	orthography	noun.communication
+noun	surgical knife	noun.artifact
+noun	rock brake	noun.plant
+noun	matriculate	noun.person
+noun	toller	noun.person
+noun	racquetball	noun.act
+noun	digitalization	noun.act
+noun	crosscut saw	noun.artifact
+noun	writing ink	noun.substance
+noun	eastern church	noun.group
+noun	masthead	noun.artifact
+noun	table-tennis table	noun.artifact
+noun	basketball clinic	noun.communication
+noun	drawstring bag	noun.artifact
+noun	brass section	noun.group
+noun	scheduler	noun.artifact
+noun	insignia of rank	noun.communication
+noun	bank robber	noun.person
+noun	placeholder	noun.communication
+noun	neolentinus	noun.plant
+noun	legibility	noun.attribute
+noun	public domain	noun.possession
+noun	shoemaking	noun.act
+noun	hygrophorus tennesseensis	noun.plant
+noun	gymnopilus spectabilis	noun.plant
+noun	cathode ray	noun.phenomenon
+noun	hairsplitter	noun.person
+noun	hockey league	noun.group
+noun	breadbasket	noun.artifact
+noun	artillery shell	noun.artifact
+noun	molluga	noun.plant
+noun	tugboat	noun.artifact
+noun	tumble-dryer	noun.artifact
+noun	bezel	noun.artifact
+noun	sloop	noun.artifact
+noun	ad	noun.communication
+noun	pedicab	noun.artifact
+noun	minaret	noun.artifact
+noun	shuttle	noun.artifact
+noun	passenger car	noun.artifact
+noun	rampant arch	noun.artifact
+noun	materials handling	noun.act
+noun	spillway	noun.artifact
+noun	treasure ship	noun.artifact
+noun	suiting	noun.artifact
+noun	lawn bowling	noun.act
+noun	field corn	noun.plant
+noun	codification	noun.act
+noun	postage	noun.communication
+noun	arminian church	noun.group
+noun	reverse hang	noun.act
+noun	computer accessory	noun.artifact
+noun	basket hilt	noun.artifact
+noun	oscillator	noun.artifact
+noun	regiment	noun.group
+noun	floor lamp	noun.artifact
+noun	shuha shinto	noun.group
+noun	doctor of humanities	noun.communication
+noun	bootstrap	noun.artifact
+noun	toilet bowl	noun.artifact
+noun	brachycephalic	noun.person
+noun	single-breasted suit	noun.artifact
+noun	rocket	noun.artifact
+noun	trackball	noun.artifact
+noun	sports equipment	noun.artifact
+noun	glassware	noun.artifact
+noun	tea chest	noun.artifact
+noun	cafeteria tray	noun.artifact
+noun	escutcheon	noun.artifact
+noun	right of search	noun.attribute
+noun	kitchen table	noun.artifact
+noun	toggle bolt	noun.artifact
+noun	paper toweling	noun.substance
+noun	jinrikisha	noun.artifact
+noun	range pole	noun.artifact
+noun	raw wool	noun.substance
+noun	fox-trot	noun.act
+noun	rhizophoraceae	noun.plant
+noun	gift shop	noun.artifact
+noun	user	noun.person
+noun	greyhound racing	noun.act
+noun	textile screw pine	noun.plant
+noun	inverted pleat	noun.artifact
+noun	string tie	noun.artifact
+noun	davalliaceae	noun.plant
+noun	cosmetology	noun.act
+noun	conchology	noun.act
+noun	rapier	noun.artifact
+noun	onion dome	noun.artifact
+noun	christian church	noun.group
+noun	signpost	noun.communication
+noun	brake system	noun.artifact
+noun	clog	noun.artifact
+noun	wind tunnel	noun.artifact
+noun	lomariopsidaceae	noun.plant
+noun	curling iron	noun.artifact
+noun	scoinson arch	noun.artifact
+noun	garden trowel	noun.artifact
+noun	sheath	noun.artifact
+noun	smart bomb	noun.artifact
+noun	echinococcosis	noun.state
+noun	indiaman	noun.artifact
+noun	lactarius	noun.plant
+noun	overhead projector	noun.artifact
+noun	mesa verde national park	noun.location
+noun	colutea	noun.plant
+noun	authorship	noun.act
+noun	natural language processing	noun.cognition
+noun	baggage car	noun.artifact
+noun	lay reader	noun.person
+noun	lizard's-tail	noun.plant
+noun	ninepin ball	noun.artifact
+noun	professional organization	noun.group
+noun	opacity	noun.attribute
+noun	tallow oil	noun.substance
+noun	theravada	noun.cognition
+noun	golf equipment	noun.artifact
+noun	neroli oil	noun.substance
+noun	cellular slime mold	noun.plant
+noun	sound hole	noun.artifact
+noun	disk drive	noun.artifact
+noun	restriction site	noun.location
+noun	landing net	noun.artifact
+noun	laundry cart	noun.artifact
+noun	latent content	noun.communication
+noun	pavo	noun.object
+noun	acromyotonia	noun.state
+noun	steinway	noun.person
+noun	minelayer	noun.artifact
+noun	stonewalling	noun.act
+noun	millivoltmeter	noun.artifact
+noun	shoulder holster	noun.artifact
+noun	telephone unit	noun.quantity
+noun	adder	noun.artifact
+noun	social organization	noun.group
+noun	electronic instrument	noun.artifact
+noun	terabyte	noun.quantity
+noun	stamp mill	noun.artifact
+noun	angler	noun.person
+noun	freight liner	noun.artifact
+noun	registrant	noun.person
+noun	watch glass	noun.artifact
+noun	phoenicophorium	noun.plant
+noun	toxic site	noun.location
+noun	masquerader	noun.person
+noun	automobile race	noun.event
+noun	tie clip	noun.artifact
+noun	bell metal	noun.substance
+noun	watchband	noun.artifact
+noun	polymethyl methacrylate	noun.substance
+noun	magnetic recorder	noun.artifact
+noun	street address	noun.location
+noun	signalization	noun.communication
+noun	photostat	noun.artifact
+noun	folio	noun.artifact
+noun	spanish bayonet	noun.plant
+noun	amanita	noun.plant
+noun	quarterstaff	noun.artifact
+noun	frost's bolete	noun.plant
+noun	nuclear propulsion	noun.phenomenon
+noun	thurifer	noun.person
+noun	colophon	noun.artifact
+noun	positive pole	noun.artifact
+noun	fox	noun.communication
+noun	brick trowel	noun.artifact
+noun	baronetcy	noun.communication
+noun	reliquary	noun.artifact
+noun	cucurbit	noun.plant
+noun	established church	noun.group
+noun	foredeck	noun.artifact
+noun	raptus hemorrhagicus	noun.state
+noun	chassis	noun.artifact
+noun	fast break	noun.act
+noun	motor aphasia	noun.state
+noun	fire department	noun.group
+noun	television camera	noun.artifact
+noun	dinner jacket	noun.artifact
+noun	acrobatics	noun.act
+noun	omnibus	noun.communication
+noun	documentation	noun.act
+noun	root cap	noun.plant
+noun	circular saw	noun.artifact
+noun	laptop	noun.artifact
+noun	drop curtain	noun.artifact
+noun	pomaderris	noun.plant
+noun	gallows	noun.artifact
+noun	japan trench	noun.object
+noun	data converter	noun.artifact
+noun	beta test	noun.cognition
+noun	laminator	noun.person
+noun	fore-topmast	noun.artifact
+noun	lag screw	noun.artifact
+noun	prismoid	noun.shape
+noun	vibrator	noun.artifact
+noun	raceme	noun.plant
+noun	gasoline engine	noun.artifact
+noun	genus bocconia	noun.plant
+noun	soleus	noun.body
+noun	graphic designer	noun.person
+noun	semantic error	noun.event
+noun	humeral veil	noun.artifact
+noun	molluscum	noun.state
+noun	plowboy	noun.person
+noun	coffee-table book	noun.artifact
+noun	vambrace	noun.artifact
+noun	vulpecula	noun.object
+noun	telephone system	noun.artifact
+noun	dishwashing	noun.act
+noun	font	noun.communication
+noun	cycadopsida	noun.plant
+noun	sunken arch	noun.body
+noun	bed linen	noun.artifact
+noun	information bulletin	noun.communication
+noun	corm	noun.plant
+noun	treatise	noun.communication
+noun	auger	noun.artifact
+noun	catboat	noun.artifact
+noun	trireme	noun.artifact
+noun	mycotoxin	noun.substance
+noun	cricket	noun.act
+noun	cortinarius	noun.plant
+noun	psilotaceae	noun.plant
+noun	fruit of the poisonous tree	noun.communication
+noun	garment	noun.artifact
+noun	eye-lotion	noun.artifact
+noun	polaroid	noun.artifact
+noun	sound camera	noun.artifact
+noun	fiberscope	noun.artifact
+noun	fish species	noun.group
+noun	sweat suit	noun.artifact
+noun	town gas	noun.substance
+noun	volgaic	noun.communication
+noun	pruning shears	noun.artifact
+noun	tank car	noun.artifact
+noun	motorcycling	noun.act
+noun	bottom rot fungus	noun.plant
+noun	dashboard	noun.artifact
+noun	cartridge belt	noun.artifact
+noun	dwarf golden chinkapin	noun.plant
+noun	naval underwater warfare center	noun.group
+noun	refectory table	noun.artifact
+noun	mercy seat	noun.artifact
+noun	armillaria zelleri	noun.plant
+noun	cripple	noun.person
+noun	ceratopteris	noun.plant
+noun	fish knife	noun.artifact
+noun	wardress	noun.person
+noun	freight train	noun.artifact
+noun	butyl rubber	noun.substance
+noun	koto	noun.artifact
+noun	rail-splitter	noun.person
+noun	subcutaneous injection	noun.act
+noun	phytolaccaceae	noun.plant
+noun	winter mushroom	noun.plant
+noun	chestnut blight	noun.state
+noun	conductance unit	noun.quantity
+noun	watch case	noun.artifact
+noun	augustinian canons	noun.group
+noun	advertorial	noun.communication
+noun	carving knife	noun.artifact
+noun	farthingale	noun.artifact
+noun	camp chair	noun.artifact
+noun	cycling	noun.act
+noun	hypertrophy	noun.state
+noun	propellant explosive	noun.artifact
+noun	myonecrosis	noun.phenomenon
+noun	high-angle gun	noun.artifact
+noun	mailing list	noun.communication
+noun	shoe industry	noun.group
+noun	radiophotograph	noun.artifact
+noun	dysuria	noun.state
+noun	safe-deposit	noun.artifact
+noun	organist	noun.person
+noun	umbrellawort	noun.plant
+noun	tramcar	noun.artifact
+noun	polo shirt	noun.artifact
+noun	seabag	noun.artifact
+noun	spyware	noun.communication
+noun	adhesive material	noun.substance
+noun	cocked hat	noun.artifact
+noun	soft soap	noun.artifact
+noun	tooth fungus	noun.plant
+noun	garcinia	noun.plant
+noun	endoscope	noun.artifact
+noun	griddle	noun.artifact
+noun	segmental arch	noun.artifact
+noun	heat-seeking missile	noun.artifact
+noun	title bar	noun.communication
+noun	nepenthaceae	noun.plant
+noun	penknife	noun.artifact
+noun	frill	noun.artifact
+noun	fishing rod	noun.artifact
+noun	funnel web	noun.artifact
+noun	pyramidal tent	noun.artifact
+noun	lepiota naucina	noun.plant
+noun	mail car	noun.artifact
+noun	telephone	noun.artifact
+noun	trumpet section	noun.group
+noun	grunter	noun.person
+noun	metric linear unit	noun.quantity
+noun	finger-roll	noun.act
+noun	urnula craterium	noun.plant
+noun	kirpan	noun.artifact
+noun	e-commerce	noun.act
+noun	mast	noun.artifact
+noun	optical pyrometer	noun.artifact
+noun	brass	noun.artifact
+noun	taximeter	noun.artifact
+noun	detective novel	noun.communication
+noun	pendulum watch	noun.artifact
+noun	machete	noun.artifact
+noun	handcart	noun.artifact
+noun	flushless toilet	noun.artifact
+noun	automobile loan	noun.possession
+noun	wolof	noun.communication
+noun	sirdar	noun.person
+noun	contras	noun.group
+noun	phylloporus	noun.plant
+noun	router plane	noun.artifact
+noun	arthrocentesis	noun.act
+noun	double-breasted suit	noun.artifact
+noun	frock coat	noun.artifact
+noun	queensland nut	noun.plant
+noun	bonnet	noun.artifact
+noun	spaceflight	noun.act
+noun	telethermometer	noun.artifact
+noun	pith hat	noun.artifact
+noun	body bag	noun.artifact
+noun	congress boot	noun.artifact
+noun	beta software	noun.communication
+noun	butcher knife	noun.artifact
+noun	campstool	noun.artifact
+noun	backhander	noun.act
+noun	shot tower	noun.artifact
+noun	personal care	noun.act
+noun	guarneri	noun.person
+noun	full-wave rectifier	noun.artifact
+noun	jump suit	noun.artifact
+noun	pelisse	noun.artifact
+noun	temperature unit	noun.quantity
+noun	absorbent cotton	noun.substance
+noun	armchair	noun.artifact
+noun	postal rate commission	noun.group
+noun	observatory	noun.artifact
+noun	silo	noun.artifact
+noun	landing craft	noun.artifact
+noun	urge incontinence	noun.process
+noun	pageboy	noun.body
+noun	internationalization	noun.act
+noun	nitrogen mustard	noun.substance
+noun	busload	noun.quantity
+noun	canary	noun.person
+noun	postmark	noun.communication
+noun	chop shop	noun.artifact
+noun	threshing	noun.act
+noun	superscript	noun.communication
+noun	nutmeg hickory	noun.plant
+noun	musher	noun.person
+noun	coiffeur	noun.person
+noun	sweet calabash	noun.plant
+noun	hydrothorax	noun.state
+noun	beer mug	noun.artifact
+noun	busywork	noun.act
+noun	cosmetologist	noun.person
+noun	gamebag	noun.artifact
+noun	sewer	noun.artifact
+noun	jampan	noun.artifact
+noun	mitrula elegans	noun.plant
+noun	palm nut	noun.plant
+noun	notepaper	noun.communication
+noun	letter case	noun.artifact
+noun	potamogetonaceae	noun.plant
+noun	potato fungus	noun.plant
+noun	sword cane	noun.artifact
+noun	commemoration	noun.event
+noun	macebearer	noun.person
+noun	skunkweed	noun.plant
+noun	broadcloth	noun.artifact
+noun	table	noun.artifact
+noun	onoclea	noun.plant
+noun	antiperspirant	noun.artifact
+noun	measurer	noun.person
+noun	olympian games	noun.act
+noun	armored car	noun.artifact
+noun	ovenware	noun.artifact
+noun	wheelbase	noun.attribute
+noun	nigroporus vinosus	noun.plant
+noun	caryocar	noun.plant
+noun	lesquerella	noun.plant
+noun	sea serpent	noun.person
+noun	gamelan	noun.group
+noun	totem	noun.artifact
+noun	miocene	noun.time
+noun	esaki	noun.person
+noun	tableware	noun.artifact
+noun	surface gauge	noun.artifact
+noun	kerchief	noun.artifact
+noun	pyrolaceae	noun.plant
+noun	credit application	noun.communication
+noun	worsted	noun.artifact
+noun	plethysmograph	noun.artifact
+noun	workbasket	noun.artifact
+noun	airmail	noun.communication
+noun	jabot	noun.artifact
+noun	sternpost	noun.artifact
+noun	grille	noun.artifact
+noun	bench press	noun.act
+noun	amygdalaceae	noun.plant
+noun	publishing conglomerate	noun.group
+noun	cuckoopint	noun.plant
+noun	keratoiritis	noun.state
+noun	mainmast	noun.artifact
+noun	viewgraph	noun.artifact
+noun	labrador	noun.location
+noun	computer screen	noun.artifact
+noun	power brake	noun.artifact
+noun	bibliopole	noun.person
+noun	electronic data processing	noun.process
+noun	refrigeration	noun.act
+noun	object-oriented database management system	noun.communication
+noun	pressure gauge	noun.artifact
+noun	plasmodiophoraceae	noun.plant
+noun	eminence grise	noun.person
+noun	darning needle	noun.artifact
+noun	winter crookneck	noun.plant
+noun	gauge	noun.artifact
+noun	cabinet wood	noun.substance
+noun	squash ball	noun.artifact
+noun	asynchronous transfer mode	noun.communication
+noun	cheval-de-frise	noun.artifact
+noun	serialization	noun.act
+noun	pruning knife	noun.artifact
+noun	teakettle	noun.artifact
+noun	roller towel	noun.artifact
+noun	eriodictyon	noun.plant
+noun	common corn salad	noun.plant
+noun	pillar of islam	noun.cognition
+noun	taboret	noun.artifact
+noun	viola da gamba	noun.artifact
+noun	trailer	noun.artifact
+noun	text editor	noun.communication
+noun	catoptrics	noun.cognition
+noun	base on balls	noun.act
+noun	ataxia	noun.state
+noun	first degree	noun.cognition
+noun	orleanist	noun.person
+noun	horseless carriage	noun.artifact
+noun	cohune nut	noun.plant
+noun	partygoer	noun.person
+noun	floccose chanterelle	noun.plant
+noun	drain	noun.act
+noun	keratin	noun.substance
+noun	screen door	noun.artifact
+noun	harmonium	noun.artifact
+noun	easy chair	noun.artifact
+noun	streetcar	noun.artifact
+noun	shelfful	noun.quantity
+noun	compass point	noun.relation
+noun	al-hakim	noun.person
+noun	work-clothing	noun.artifact
+noun	hydatid mole	noun.state
+noun	enceliopsis	noun.plant
+noun	ski tow	noun.artifact
+noun	caravanning	noun.act
+noun	pyrometer	noun.artifact
+noun	cortinarius mutabilis	noun.plant
+noun	pillar	noun.cognition
+noun	electromyograph	noun.artifact
+noun	body plethysmograph	noun.artifact
+noun	registered mail	noun.communication
+noun	lending library	noun.artifact
+noun	stoup	noun.artifact
+noun	hardball	noun.act
+noun	frontlet	noun.artifact
+noun	actinomeris	noun.plant
+noun	rhizomorph	noun.plant
+noun	double dribble	noun.act
+noun	square-dance music	noun.communication
+noun	catalog	noun.communication
+noun	checking program	noun.communication
+noun	redcoat	noun.person
+noun	psilocybin	noun.artifact
+noun	libration	noun.process
+noun	virtual memory	noun.artifact
+noun	horse pistol	noun.artifact
+noun	serial port	noun.artifact
+noun	memory image	noun.cognition
+noun	electric organ	noun.artifact
+noun	court game	noun.act
+noun	shank's mare	noun.body
+noun	colander	noun.artifact
+noun	dot matrix printer	noun.artifact
+noun	mutinus	noun.plant
+noun	electroplater	noun.person
+noun	flatbed	noun.artifact
+noun	specialty store	noun.artifact
+noun	trunk hose	noun.artifact
+noun	specifier	noun.person
+noun	machine-displayable text	noun.communication
+noun	ballistocardiograph	noun.artifact
+noun	anacardium	noun.plant
+noun	spiracle	noun.body
+noun	double bar	noun.communication
+noun	interlingua	noun.communication
+noun	trilby	noun.person
+noun	erect bugle	noun.plant
+noun	single-spacing	noun.communication
+noun	aponeurosis	noun.body
+noun	gateway	noun.artifact
+noun	septobasidiaceae	noun.plant
+noun	bar printer	noun.artifact
+noun	cladode	noun.plant
+noun	saucepan	noun.artifact
+noun	guidebook	noun.communication
+noun	masked ball	noun.event
+noun	bedstead	noun.artifact
+noun	set gun	noun.artifact
+noun	epikeratophakia	noun.act
+noun	transshipment	noun.act
+noun	face guard	noun.artifact
+noun	pool ball	noun.artifact
+noun	donkey jacket	noun.artifact
+noun	gas system	noun.artifact
+noun	musician	noun.person
+noun	variometer	noun.artifact
+noun	commercial paper	noun.possession
+noun	pillion	noun.artifact
+noun	dado plane	noun.artifact
+noun	lambskin	noun.substance
+noun	shinto	noun.cognition
+noun	deferral	noun.state
+noun	gypsy cab	noun.artifact
+noun	shortwave diathermy machine	noun.artifact
+noun	serger	noun.artifact
+noun	territorial army	noun.group
+noun	black mustard	noun.plant
+noun	bubble jet printer	noun.artifact
+noun	shelver	noun.person
+noun	dissemination	noun.attribute
+noun	brake cylinder	noun.artifact
+noun	lycophyta	noun.plant
+noun	pot	noun.artifact
+noun	levi-strauss	noun.person
+noun	bier	noun.artifact
+noun	safety belt	noun.artifact
+noun	oleo oil	noun.substance
+noun	bulletin	noun.communication
+noun	disk harrow	noun.artifact
+noun	sneak preview	noun.communication
+noun	dunker	noun.person
+noun	permanent press	noun.artifact
+noun	oilpaper	noun.substance
+noun	visualizer	noun.person
+noun	violist	noun.person
+noun	dyslogia	noun.state
+noun	moccasin flower	noun.plant
+noun	nucellus	noun.plant
+noun	wolf	noun.person
+noun	farm machine	noun.artifact
+noun	folding door	noun.artifact
+noun	brim	noun.artifact
+noun	sewing	noun.act
+noun	massager	noun.person
+noun	genus canella	noun.plant
+noun	marumi	noun.plant
+noun	hot jazz	noun.communication

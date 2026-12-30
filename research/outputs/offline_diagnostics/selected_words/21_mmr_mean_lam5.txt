@@ -1,0 +1,2000 @@
+adj	undefeated	adj.all
+adj	trifid	adj.all
+adj	cumulous	adj.all
+adj	noctilucent	adj.all
+adj	wheaten	adj.pert
+adj	caecilian	adj.pert
+adj	gibbous	adj.all
+adj	polydactyl	adj.pert
+adj	allegiant	adj.all
+adj	dendritic	adj.pert
+adj	cytopathogenic	adj.all
+adj	umbelliform	adj.pert
+adj	nacreous	adj.pert
+adj	brachiopod	adj.pert
+adj	thistlelike	adj.all
+adj	titanic	adj.all
+adj	cracker-barrel	adj.all
+adj	ossicular	adj.pert
+adj	moon-splashed	adj.all
+adj	oddish	adj.all
+adj	monkish	adj.all
+adj	triple-crown	adj.all
+adj	galactic	adj.pert
+adj	legendary	adj.all
+adj	crinoid	adj.pert
+adj	baboonish	adj.pert
+adj	rhodesian	adj.pert
+adj	prosthodontic	adj.pert
+adj	calorific	adj.all
+adj	locker-room	adj.pert
+adj	[bioluminescent	adj.all
+adj	twiggy	adj.all
+adj	spider-shaped	adj.all
+adj	melanesian	adj.pert
+adj	comate	adj.all
+adj	funicular	adj.pert
+adj	cappadocian	adj.pert
+adj	anhydrous	adj.all
+adj	mitotic	adj.pert
+adj	tipsy	adj.all
+adj	turnip-shaped	adj.all
+adj	unreal	adj.all
+adj	peaked	adj.all
+adj	beardown	adj.all
+adj	infrasonic	adj.all
+adj	maleficent	adj.all
+adj	auroral	adj.pert
+adj	snow-capped	adj.pert
+adj	cosmic	adj.all
+adj	epiphytic	adj.pert
+adj	sorrel	adj.all
+adj	swallow-tailed	adj.all
+adj	cytological	adj.pert
+adj	rose-purple	adj.all
+adj	dysfunctional	adj.all
+adj	anechoic	adj.all
+adj	managerial	adj.pert
+adj	pyrotechnic	adj.all
+adj	fawn-colored	adj.all
+adj	moss-grown	adj.all
+adj	moth-eaten	adj.all
+adj	phenomenal	adj.all
+adj	clannish	adj.all
+adj	autotelic	adj.pert
+adj	poikilothermic	adj.all
+adj	off-the-shoulder	adj.all
+adj	incorrupt	adj.all
+adj	reefy	adj.all
+adj	tajikistani	adj.pert
+adj	calciferous	adj.pert
+adj	porphyritic	adj.pert
+adj	deep-sea	adj.all
+adj	fiery	adj.all
+adj	lyonnaise	adj.all
+adj	iconic	adj.pert
+adj	megakaryocytic	adj.pert
+adj	tidal	adj.pert
+adj	unsociable	adj.all
+adj	epizoan	adj.pert
+adj	trifoliate	adj.all
+adj	generational	adj.pert
+adj	football-shaped	adj.all
+adj	bathymetric	adj.pert
+adj	anaglyphic	adj.pert
+adj	sapphic	adj.all
+adj	air-cooled	adj.all
+adj	insane	adj.all
+adj	glazed	adj.all
+adj	nautical	adj.pert
+adj	dystopian	adj.all
+adj	meteoritic	adj.pert
+adj	oligarchic	adj.pert
+adj	anterograde	adj.all
+adj	batter-fried	adj.all
+adj	cloudlike	adj.all
+adj	[thermal	adj.pert
+adj	excrescent	adj.pert
+adj	wholesome	adj.all
+adj	immaculate	adj.all
+adj	razorback	adj.all
+adj	semestral	adj.all
+adj	hueless	adj.all
+adj	tuxedoed	adj.all
+adj	electrophoretic	adj.pert
+adj	viennese	adj.pert
+adj	tansy-scented	adj.all
+adj	dipylon	adj.pert
+adj	atomistic	adj.all
+adj	auburn	adj.all
+adj	bush-league	adj.all
+adj	four-petaled	adj.all
+adj	anemometric	adj.pert
+adj	nebular	adj.pert
+adj	eucharistic	adj.pert
+adj	unbreakable	adj.all
+adj	interstellar	adj.pert
+adj	westside	adj.all
+adj	ovine	adj.pert
+adj	city-like	adj.all
+adj	molten	adj.all
+adj	all-victorious	adj.all
+adj	macrocosmic	adj.pert
+adj	northeasterly	adj.all
+adj	blessed	adj.all
+adj	pemphigous	adj.pert
+adj	arteriolar	adj.pert
+adj	equestrian	adj.pert
+adj	snow-blind	adj.all
+adj	knitted	adj.all
+adj	freckled	adj.all
+adj	boat-shaped	adj.all
+adj	full-page	adj.all
+adj	incredible	adj.all
+adj	bald-faced	adj.all
+adj	yugoslavian	adj.pert
+adj	cleansing	adj.all
+adj	seismic	adj.all
+adj	dickensian	adj.pert
+adj	intertidal	adj.pert
+adj	toroidal	adj.pert
+adj	hemispheric	adj.pert
+adj	outstanding	adj.all
+adj	anglo-catholic	adj.pert
+adj	disrespectful	adj.all
+adj	ethereal	adj.all
+adj	intercellular	adj.pert
+adj	windswept	adj.all
+adj	anticyclonic	adj.pert
+adj	apocalyptic	adj.all
+adj	rooseveltian	adj.pert
+adj	potty	adj.all
+adj	pharaonic	adj.pert
+adj	icy	adj.all
+adj	aeromedical	adj.pert
+adj	umbelliferous	adj.pert
+adj	hebridean	adj.pert
+adj	breathed	adj.all
+adj	bipartisan	adj.all
+adj	plane-polarized	adj.pert
+adj	hair-shirt	adj.pert
+adj	sisterly	adj.all
+adj	adipose	adj.all
+adj	crosstown	adj.all
+adj	bookish	adj.all
+adj	stomatal	adj.pert
+adj	autographed	adj.all
+adj	punch-drunk	adj.all
+adj	wildcat	adj.all
+adj	australopithecine	adj.pert
+adj	sensational	adj.pert
+adj	pink-collar	adj.all
+adj	wigless	adj.all
+adj	beamy	adj.all
+adj	unleavened	adj.all
+adj	inconsiderable	adj.all
+adj	aniseikonic	adj.pert
+adj	kittenish	adj.all
+adj	crippled	adj.all
+adj	offshore	adj.all
+adj	gandhian	adj.pert
+adj	annoyed	adj.all
+adj	floodlit	adj.all
+adj	berried	adj.all
+adj	snow-clad	adj.all
+adj	icosahedral	adj.pert
+adj	eastbound	adj.all
+adj	stunning	adj.all
+adj	upfield	adj.all
+adj	flawless	adj.all
+adj	bootlicking	adj.all
+adj	prestigious	adj.all
+adj	charismatic	adj.all
+adj	spoon-shaped	adj.all
+adj	unseasoned	adj.all
+adj	prismatic	adj.all
+adj	caramel	adj.all
+adj	fast asleep	adj.all
+adj	epigastric	adj.pert
+adj	incomparable	adj.all
+adj	grape-sized	adj.all
+adj	uneducated	adj.all
+adj	butterfly-shaped	adj.all
+adj	nephritic	adj.pert
+adj	blunt	adj.all
+adj	hydrophobic	adj.all
+adj	choragic	adj.pert
+adj	biogeographic	adj.pert
+adj	misty	adj.all
+adj	polytheistic	adj.all
+adj	aerolitic	adj.pert
+adj	puppyish	adj.all
+adj	fruity	adj.all
+adj	purse-proud	adj.all
+adj	big-ticket	adj.all
+adj	rock-loving	adj.all
+adj	anabolic	adj.pert
+adj	redheaded	adj.all
+adj	thick-haired	adj.all
+adj	spiny-leaved	adj.all
+adj	yeasty	adj.all
+adj	orange-flowered	adj.all
+adj	stark	adj.all
+adj	tight-knit	adj.all
+adj	uninebriated	adj.all
+adj	uncoordinated	adj.all
+adj	colloidal	adj.pert
+adj	lunar	adj.pert
+adj	bloodshot	adj.all
+adj	asteroidal	adj.pert
+adj	heartwarming	adj.all
+adj	steam-powered	adj.all
+adj	jesuitical	adj.pert
+adj	sleeveless	adj.all
+adj	corpuscular	adj.pert
+adj	branchiopod	adj.pert
+adj	acetabular	adj.all
+adj	bundled-up	adj.all
+adj	sober	adj.all
+adj	cherty	adj.pert
+adj	polar	adj.all
+adj	mediocre	adj.all
+adj	soft	adj.all
+adj	red-hot	adj.all
+adj	pro tem	adj.all
+adj	orchestral	adj.pert
+adj	avenged	adj.ppl
+adj	national socialist	adj.pert
+adj	glorious	adj.all
+adj	autumn-flowering	adj.all
+adj	radially symmetrical	adj.all
+adj	golden	adj.all
+adj	wavy	adj.all
+adj	muggy	adj.all
+adj	electron microscopic	adj.pert
+adj	scorching	adj.all
+adj	polarographic	adj.pert
+adj	arresting	adj.all
+adj	microbial	adj.pert
+adj	thronged	adj.all
+adj	cloud-covered	adj.all
+adj	lunisolar	adj.pert
+adj	unpresidential	adj.all
+adj	unbeaten	adj.all
+adj	breathless	adj.all
+adj	condemnable	adj.all
+adj	armor-clad	adj.all
+adj	slurred	adj.all
+adj	flowery	adj.all
+adj	bean-shaped	adj.all
+adj	pigeon-breasted	adj.all
+adj	semi-climbing	adj.all
+adj	unbuttoned	adj.all
+adj	granulomatous	adj.pert
+adj	pugilistic	adj.pert
+adj	fewer	adj.all
+adj	epic	adj.all
+adj	sleepy	adj.all
+adj	torrential	adj.all
+adj	midwestern	adj.all
+adj	athletic	adj.all
+adj	classy	adj.all
+adj	broody	adj.all
+adj	superb	adj.all
+adj	pyroelectric	adj.pert
+adj	unforgettable	adj.all
+adj	turbaned	adj.all
+adj	antisocial	adj.all
+adj	totaled	adj.all
+adj	extraordinary	adj.all
+adj	gnarled	adj.all
+adj	clean-shaven	adj.all
+noun	fringed loosestrife	noun.plant
+noun	ponte 25 de abril	noun.artifact
+noun	lycoperdales	noun.plant
+noun	night-blooming cereus	noun.plant
+noun	dwarf-white trillium	noun.plant
+noun	black-stem spleenwort	noun.plant
+noun	fringed poppy mallow	noun.plant
+noun	scarlet wisteria tree	noun.plant
+noun	fringed orchis	noun.plant
+noun	stinking hellebore	noun.plant
+noun	timgad	noun.location
+noun	organ stop	noun.artifact
+noun	bladder campion	noun.plant
+noun	meadow cranesbill	noun.plant
+noun	common stinkhorn	noun.plant
+noun	genus lithops	noun.plant
+noun	woodland oxeye	noun.plant
+noun	genus masdevallia	noun.plant
+noun	petronas towers	noun.artifact
+noun	fall-blooming hydrangea	noun.plant
+noun	broad-leaved twayblade	noun.plant
+noun	fringed grass of parnassus	noun.plant
+noun	purple chinese houses	noun.plant
+noun	prairie bird's-foot trefoil	noun.plant
+noun	thyme-leaved speedwell	noun.plant
+noun	cinnabar chanterelle	noun.plant
+noun	capitol reef national park	noun.location
+noun	weeping spruce	noun.plant
+noun	red shrubby penstemon	noun.plant
+noun	caledonian canal	noun.artifact
+noun	scarlet fritillary	noun.plant
+noun	frost's bolete	noun.plant
+noun	climbing bird's nest fern	noun.plant
+noun	bastard feverfew	noun.plant
+noun	yellow mariposa tulip	noun.plant
+noun	yellow mountain saxifrage	noun.plant
+noun	fan vaulting	noun.artifact
+noun	cooper union	noun.artifact
+noun	florist's gloxinia	noun.plant
+noun	mendenhall glacier	noun.object
+noun	zodiacal light	noun.phenomenon
+noun	elegant habenaria	noun.plant
+noun	virginian witch hazel	noun.plant
+noun	false rue anemone	noun.plant
+noun	lombard street	noun.location
+noun	tickseed sunflower	noun.plant
+noun	jowett	noun.person
+noun	tremella foliacea	noun.plant
+noun	susan b anthony dollar	noun.possession
+noun	perennial salt marsh aster	noun.plant
+noun	plains lemon monarda	noun.plant
+noun	prairie white-fringed orchid	noun.plant
+noun	chartres cathedral	noun.artifact
+noun	swamp fly honeysuckle	noun.plant
+noun	fingal's cave	noun.object
+noun	jade vine	noun.plant
+noun	ragged robin	noun.plant
+noun	cytologic specimen	noun.body
+noun	dripping pan	noun.artifact
+noun	common wood sorrel	noun.plant
+noun	wild medlar	noun.plant
+noun	dwarf astilbe	noun.plant
+noun	moss campion	noun.plant
+noun	yellow adder's tongue	noun.plant
+noun	bee orchid	noun.plant
+noun	pleurothallis	noun.plant
+noun	loddon pondweed	noun.plant
+noun	thalictrum	noun.plant
+noun	wulfenite	noun.substance
+noun	white dead nettle	noun.plant
+noun	helenium	noun.plant
+noun	turban squash	noun.plant
+noun	de kooning	noun.person
+noun	bristlecone pine	noun.plant
+noun	hedge bindweed	noun.plant
+noun	mullein pink	noun.plant
+noun	banksia rose	noun.plant
+noun	mackerel sky	noun.object
+noun	salad burnet	noun.plant
+noun	temple of artemis	noun.artifact
+noun	common grape hyacinth	noun.plant
+noun	common spindle tree	noun.plant
+noun	stapelia	noun.plant
+noun	crab nebula	noun.object
+noun	blue-eyed african daisy	noun.plant
+noun	flowering wintergreen	noun.plant
+noun	yellow clintonia	noun.plant
+noun	peruvian lily	noun.plant
+noun	penthouse	noun.artifact
+noun	hoary puccoon	noun.plant
+noun	marsh marigold	noun.plant
+noun	common staghorn fern	noun.plant
+noun	mouse-ear hawkweed	noun.plant
+noun	three-cornered leek	noun.plant
+noun	flowering maple	noun.plant
+noun	schizopetalon	noun.plant
+noun	astrantia	noun.plant
+noun	gymnocalycium	noun.plant
+noun	epipactis helleborine	noun.plant
+noun	bog rein orchid	noun.plant
+noun	faroe islands	noun.location
+noun	independence hall	noun.artifact
+noun	snake's head fritillary	noun.plant
+noun	siskiyou lewisia	noun.plant
+noun	dwarf flowering almond	noun.plant
+noun	gyromitra gigas	noun.plant
+noun	magellanic cloud	noun.object
+noun	pholiota astragalina	noun.plant
+noun	pink calla	noun.plant
+noun	purple loosestrife	noun.plant
+noun	purple saxifrage	noun.plant
+noun	blue-eyed grass	noun.plant
+noun	prince albert yew	noun.plant
+noun	bletilla striata	noun.plant
+noun	little golden zinnia	noun.plant
+noun	redstem storksbill	noun.plant
+noun	hippeastrum	noun.plant
+noun	cortinarius armillatus	noun.plant
+noun	jewel orchid	noun.plant
+noun	fragrant agrimony	noun.plant
+noun	purple trillium	noun.plant
+noun	paphiopedilum	noun.plant
+noun	glacier lily	noun.plant
+noun	broad beech fern	noun.plant
+noun	cape flattery	noun.location
+noun	leopard plant	noun.plant
+noun	common vetchling	noun.plant
+noun	white-leaved rockrose	noun.plant
+noun	slender knapweed	noun.plant
+noun	tacoma narrows bridge	noun.artifact
+noun	ribbon-leaved water plantain	noun.plant
+noun	spathiphyllum	noun.plant
+noun	churchill downs	noun.artifact
+noun	grindelia robusta	noun.plant
+noun	purple clematis	noun.plant
+noun	white fringed orchis	noun.plant
+noun	white false indigo	noun.plant
+noun	dead sea	noun.object
+noun	blue toadflax	noun.plant
+noun	false dragonhead	noun.plant
+noun	old world hop hornbeam	noun.plant
+noun	american falls	noun.object
+noun	uncompahgre peak	noun.object
+noun	psychopsis krameriana	noun.plant
+noun	star magnolia	noun.plant
+noun	gooseneck loosestrife	noun.plant
+noun	striped coral root	noun.plant
+noun	chagall	noun.person
+noun	hash house	noun.artifact
+noun	router plane	noun.artifact
+noun	utrillo	noun.person
+noun	boston ivy	noun.plant
+noun	solar prominence	noun.phenomenon
+noun	early spider orchid	noun.plant
+noun	common ageratum	noun.plant
+noun	ramalina	noun.plant
+noun	pride of barbados	noun.plant
+noun	rattlesnake plantain	noun.plant
+noun	caladium bicolor	noun.plant
+noun	carlsbad caverns	noun.object
+noun	antonine wall	noun.artifact
+noun	helvella crispa	noun.plant
+noun	large-flowered fiddleneck	noun.plant
+noun	tufted centaury	noun.plant
+noun	purslane speedwell	noun.plant
+noun	hairy willowherb	noun.plant
+noun	hooded ladies' tresses	noun.plant
+noun	balmoral castle	noun.location
+noun	heliamphora	noun.plant
+noun	flowering quince	noun.plant
+noun	narrow-leaved white-topped aster	noun.plant
+noun	sternwheeler	noun.artifact
+noun	tooth fungus	noun.plant
+noun	cape jasmine	noun.plant
+noun	coralbells	noun.plant
+noun	rattlesnake master	noun.plant
+noun	butterfly pea	noun.plant
+noun	climbing corydalis	noun.plant
+noun	blanket flower	noun.plant
+noun	witches' butter	noun.plant
+noun	winter aconite	noun.plant
+noun	andromeda galaxy	noun.group
+noun	bog rosemary	noun.plant
+noun	northern dune tansy	noun.plant
+noun	maidenhair spleenwort	noun.plant
+noun	bush nasturtium	noun.plant
+noun	creeping st john's wort	noun.plant
+noun	tufted vetch	noun.plant
+noun	fort ticonderoga	noun.act
+noun	phyllostachys	noun.plant
+noun	skunk cabbage	noun.plant
+noun	haitian creole	noun.communication
+noun	corn marigold	noun.plant
+noun	cryptocoryne	noun.plant
+noun	brittlebush	noun.plant
+noun	green manure	noun.substance
+noun	trailing arbutus	noun.plant
+noun	soapwort gentian	noun.plant
+noun	easter cactus	noun.plant
+noun	common comfrey	noun.plant
+noun	herculaneum	noun.location
+noun	auricula	noun.body
+noun	catharanthus	noun.plant
+noun	circle of willis	noun.body
+noun	genus caladenia	noun.plant
+noun	celosia	noun.plant
+noun	guadalupe island	noun.location
+noun	high altar	noun.artifact
+noun	wild spurge	noun.plant
+noun	aeonium	noun.plant
+noun	rocky mountain dogbane	noun.plant
+noun	hybrid tuberous begonia	noun.plant
+noun	clustered lady's slipper	noun.plant
+noun	white fritillary	noun.plant
+noun	wild teasel	noun.plant
+noun	sea kale	noun.plant
+noun	thyme-leaved sandwort	noun.plant
+noun	alhambra	noun.artifact
+noun	butterfly weed	noun.plant
+noun	blue columbine	noun.plant
+noun	glen canyon dam	noun.artifact
+noun	autumn sneezeweed	noun.plant
+noun	flowering raspberry	noun.plant
+noun	brugmansia	noun.plant
+noun	stitchwort	noun.plant
+noun	stemless carline thistle	noun.plant
+noun	oregon grape	noun.plant
+noun	catalpa bignioides	noun.plant
+noun	jack-in-the-pulpit	noun.plant
+noun	toad lily	noun.plant
+noun	yellow loosestrife	noun.plant
+noun	broad-leaved everlasting pea	noun.plant
+noun	gasherbrum	noun.object
+noun	sydney harbor bridge	noun.artifact
+noun	jet bridge	noun.artifact
+noun	chickweed phlox	noun.plant
+noun	miltonia	noun.plant
+noun	nacreous cloud	noun.object
+noun	meadow saxifrage	noun.plant
+noun	white hellebore	noun.plant
+noun	salpiglossis	noun.plant
+noun	pyromorphite	noun.substance
+noun	kohleria	noun.plant
+noun	weeping beech	noun.plant
+noun	impala lily	noun.plant
+noun	rhodochrosite	noun.substance
+noun	haemanthus	noun.plant
+noun	welsh poppy	noun.plant
+noun	butterwort	noun.plant
+noun	vuillard	noun.person
+noun	ljubljana	noun.location
+noun	seashore mallow	noun.plant
+noun	gomphrena	noun.plant
+noun	wild hollyhock	noun.plant
+noun	meadow salsify	noun.plant
+noun	hawaii volcanoes national park	noun.location
+noun	red clintonia	noun.plant
+noun	staghorn sumac	noun.plant
+noun	red campion	noun.plant
+noun	green adder's mouth	noun.plant
+noun	platte river penstemon	noun.plant
+noun	common evening primrose	noun.plant
+noun	epidendron	noun.plant
+noun	yellow sand verbena	noun.plant
+noun	bearded iris	noun.plant
+noun	horseshoe vetch	noun.plant
+noun	pearly everlasting	noun.plant
+noun	meadow clary	noun.plant
+noun	podophyllum	noun.plant
+noun	eustoma	noun.plant
+noun	california single-leaf pinyon	noun.plant
+noun	genus hoya	noun.plant
+noun	royal poinciana	noun.plant
+noun	lesser butterfly orchid	noun.plant
+noun	blue fleabane	noun.plant
+noun	loch linnhe	noun.object
+noun	east turkistan islamic movement	noun.group
+noun	stemless hymenoxys	noun.plant
+noun	mackinac bridge	noun.artifact
+noun	pyracantha	noun.plant
+noun	clinch river	noun.object
+noun	yellow henbane	noun.plant
+noun	epidendrum	noun.plant
+noun	japanese angelica tree	noun.plant
+noun	red angel's trumpet	noun.plant
+noun	moss agate	noun.substance
+noun	calliandra	noun.plant
+noun	western pasqueflower	noun.plant
+noun	hottentot fig	noun.plant
+noun	geum	noun.plant
+noun	oxydendrum	noun.plant
+noun	variegated horsetail	noun.plant
+noun	genus clianthus	noun.plant
+noun	olduvai gorge	noun.object
+noun	grand teton national park	noun.location
+noun	hemp agrimony	noun.plant
+noun	wild parsnip	noun.plant
+noun	clustered poppy mallow	noun.plant
+noun	maxim gun	noun.artifact
+noun	myriophyllum	noun.plant
+noun	granadilla tree	noun.plant
+noun	erythronium	noun.plant
+noun	signal box	noun.artifact
+noun	golden polypody	noun.plant
+noun	american sycamore	noun.plant
+noun	mesa verde national park	noun.location
+noun	white campion	noun.plant
+noun	genus calceolaria	noun.plant
+noun	bullfinch	noun.person
+noun	field scabious	noun.plant
+noun	hagia sophia	noun.artifact
+noun	silky wisteria	noun.plant
+noun	vasarely	noun.person
+noun	orange hawkweed	noun.plant
+noun	nettle-leaved goosefoot	noun.plant
+noun	bookplate	noun.communication
+noun	taxodium	noun.plant
+noun	swamp sunflower	noun.plant
+noun	yellow water lily	noun.plant
+noun	spanish moss	noun.plant
+noun	golden-beard penstemon	noun.plant
+noun	sea dahlia	noun.plant
+noun	germander speedwell	noun.plant
+noun	trafalgar square	noun.location
+noun	streptocarpus	noun.plant
+noun	caloosahatchee canal	noun.artifact
+noun	common laburnum	noun.plant
+noun	arches national park	noun.location
+noun	common allamanda	noun.plant
+noun	prairie coneflower	noun.plant
+noun	new river gorge bridge	noun.artifact
+noun	late purple aster	noun.plant
+noun	american twinflower	noun.plant
+noun	monstera	noun.plant
+noun	bellwort	noun.plant
+noun	heuchera	noun.plant
+noun	purple-fringed orchid	noun.plant
+noun	olympian zeus	noun.artifact
+noun	katsura tree	noun.plant
+noun	climbing hydrangea	noun.plant
+noun	grass-leaved golden aster	noun.plant
+noun	red trillium	noun.plant
+noun	common cotton grass	noun.plant
+noun	nemophila	noun.plant
+noun	shining clubmoss	noun.plant
+noun	white snapdragon	noun.plant
+noun	jovian planet	noun.object
+noun	bee balm	noun.plant
+noun	phlomis	noun.plant
+noun	genus chlorophyllum	noun.plant
+noun	badlands national park	noun.location
+noun	red bryony	noun.plant
+noun	common matrimony vine	noun.plant
+noun	pleione	noun.plant
+noun	arabidopsis thaliana	noun.plant
+noun	desert willow	noun.plant
+noun	houses of parliament	noun.location
+noun	green spleenwort	noun.plant
+noun	crater lake national park	noun.location
+noun	daumier	noun.person
+noun	matilija poppy	noun.plant
+noun	chinese evergreen	noun.plant
+noun	tussock bellflower	noun.plant
+noun	monterey cypress	noun.plant
+noun	virginia snakeroot	noun.plant
+noun	motherwort	noun.plant
+noun	genus pleurothallis	noun.plant
+noun	agapanthus	noun.plant
+noun	san juan mountains	noun.object
+noun	cypress vine	noun.plant
+noun	korchnoi	noun.person
+noun	siris	noun.plant
+noun	gates of the arctic national park	noun.location
+noun	mausoleum at halicarnasus	noun.artifact
+noun	asarum	noun.plant
+noun	skeleton fork fern	noun.plant
+noun	california fuchsia	noun.plant
+noun	kandinsky	noun.person
+noun	whorled loosestrife	noun.plant
+noun	cross-leaved heath	noun.plant
+noun	leycesteria	noun.plant
+noun	mcguffey eclectic readers	noun.communication
+noun	bead tree	noun.plant
+noun	globe amaranth	noun.plant
+noun	jack-o-lantern fungus	noun.plant
+noun	tulip bed	noun.artifact
+noun	silvery spleenwort	noun.plant
+noun	fawn lily	noun.plant
+noun	white zinnia	noun.plant
+noun	red-flowered silky oak	noun.plant
+noun	cape cod canal	noun.location
+noun	burweed marsh elder	noun.plant
+noun	epiphyllum	noun.plant
+noun	endogeny	noun.phenomenon
+noun	polemonium	noun.plant
+noun	winter heliotrope	noun.plant
+noun	desert pea	noun.plant
+noun	copper beech	noun.plant
+noun	cape gooseberry	noun.plant
+noun	blewits	noun.plant
+noun	lenten rose	noun.plant
+noun	sagebrush mariposa tulip	noun.plant
+noun	yellow twining snapdragon	noun.plant
+noun	columnea	noun.plant
+noun	hohenzollern empire	noun.group
+noun	european bog asphodel	noun.plant
+noun	icelandic krona	noun.quantity
+noun	cuckoopint	noun.plant
+noun	seychelles	noun.location
+noun	united states air force academy	noun.group
+noun	red alder	noun.plant
+noun	islamabad	noun.location
+noun	maianthemum	noun.plant
+noun	hoary golden bush	noun.plant
+noun	charlestown navy yard	noun.artifact
+noun	calycanthus	noun.plant
+noun	genus hepatica	noun.plant
+noun	bird's foot trefoil	noun.plant
+noun	acadia national park	noun.location
+noun	havasupai	noun.communication
+noun	pulasan	noun.plant
+noun	genus vanda	noun.plant
+noun	maxillaria	noun.plant
+noun	globe thistle	noun.plant
+noun	aran islands	noun.location
+noun	orange-blossom orchid	noun.plant
+noun	american arborvitae	noun.plant
+noun	ligularia	noun.plant
+noun	tillandsia	noun.plant
+noun	bronx-whitestone bridge	noun.artifact
+noun	hemerocallis	noun.plant
+noun	giant sunflower	noun.plant
+noun	polyanthus	noun.plant
+noun	winter jasmine	noun.plant
+noun	ornithogalum	noun.plant
+noun	balsamroot	noun.plant
+noun	hygrocybe acutoconica	noun.plant
+noun	frog orchid	noun.plant
+noun	florida selaginella	noun.plant
+noun	bougainvillea	noun.plant
+noun	bryce canyon national park	noun.location
+noun	gastroboletus scabrosus	noun.plant
+noun	osage orange	noun.plant
+noun	american maidenhair fern	noun.plant
+noun	ajuga	noun.plant
+noun	mies van der rohe	noun.person
+noun	showy orchis	noun.plant
+noun	leatherleaf saxifrage	noun.plant
+noun	common speedwell	noun.plant
+noun	potentilla	noun.plant
+noun	lobed spleenwort	noun.plant
+noun	chao phraya	noun.object
+noun	olive-tree agaric	noun.plant
+noun	silverweed	noun.plant
+noun	beefsteak fungus	noun.plant
+noun	diffuse nebula	noun.object
+noun	cow parsley	noun.plant
+noun	mossy saxifrage	noun.plant
+noun	athyrium	noun.plant
+noun	osaka bay	noun.object
+noun	sobralia	noun.plant
+noun	prime meridian	noun.location
+noun	dubrovnik	noun.location
+noun	squirrel corn	noun.plant
+noun	american feverfew	noun.plant
+noun	colossus of rhodes	noun.artifact
+noun	sod house	noun.artifact
+noun	large white petunia	noun.plant
+noun	orange sneezeweed	noun.plant
+noun	katmai national park	noun.location
+noun	episcia	noun.plant
+noun	mount saint helens	noun.location
+noun	weisshorn	noun.object
+noun	mock orange	noun.plant
+noun	scarlet lychnis	noun.plant
+noun	coral bean tree	noun.plant
+noun	wild potato vine	noun.plant
+noun	epilobium	noun.plant
+noun	genus wyethia	noun.plant
+noun	southern spatterdock	noun.plant
+noun	rose of jericho	noun.plant
+noun	lesser twayblade	noun.plant
+noun	giant sequoia	noun.plant
+noun	lesser spearwort	noun.plant
+noun	common milkwort	noun.plant
+noun	aurora australis	noun.phenomenon
+noun	huarache	noun.artifact
+noun	iceland poppy	noun.plant
+noun	merckx	noun.person
+noun	rudbeckia	noun.plant
+noun	genus coleus	noun.plant
+noun	genus mammillaria	noun.plant
+noun	erysimum	noun.plant
+noun	tree house	noun.artifact
+noun	kwan-yin	noun.person
+noun	hedgehog cactus	noun.plant
+noun	skiffle group	noun.group
+noun	giant scrambling fern	noun.plant
+noun	fringe tree	noun.plant
+noun	pineapple weed	noun.plant
+noun	drosera	noun.plant
+noun	pliny	noun.person
+noun	lake chelan	noun.object
+noun	oncidium	noun.plant
+noun	commodore john barry bridge	noun.artifact
+noun	tower of london	noun.artifact
+noun	leucanthemum	noun.plant
+noun	judas tree	noun.plant
+noun	tansy-leaved rocket	noun.plant
+noun	pershing	noun.person
+noun	chinese cork oak	noun.plant
+noun	chinese parasol tree	noun.plant
+noun	green hellebore	noun.plant
+noun	alstroemeria	noun.plant
+noun	dutchman's breeches	noun.plant
+noun	moth orchid	noun.plant
+noun	wrangell-st. elias national park	noun.location
+noun	trumpet creeper	noun.plant
+noun	white globe lily	noun.plant
+noun	gazania	noun.plant
+noun	celestite	noun.substance
+noun	japanese flowering cherry	noun.plant
+noun	flat-topped white aster	noun.plant
+noun	cardinal flower	noun.plant
+noun	fir cone	noun.plant
+noun	guadalupe mountains national park	noun.location
+noun	lesser celandine	noun.plant
+noun	polyporus squamosus	noun.plant
+noun	japanese maple	noun.plant
+noun	wild senna	noun.plant
+noun	red helleborine	noun.plant
+noun	boltonia	noun.plant
+noun	queensboro bridge	noun.artifact
+noun	moth mullein	noun.plant
+noun	pitcher sage	noun.plant
+noun	climbing fumitory	noun.plant
+noun	hooded pitcher plant	noun.plant
+noun	mountain laurel	noun.plant
+noun	purple poppy mallow	noun.plant
+noun	whorled milkweed	noun.plant
+noun	pillwort	noun.plant
+noun	southern magnolia	noun.plant
+noun	pellitory-of-the-wall	noun.plant
+noun	hepworth	noun.person
+noun	silver tree fern	noun.plant
+noun	canna lily	noun.plant
+noun	billy buttons	noun.plant
+noun	field pennycress	noun.plant
+noun	ragwort	noun.plant
+noun	mouse-ear chickweed	noun.plant
+noun	polypodium	noun.plant
+noun	purple mullein	noun.plant
+noun	red army faction	noun.group
+noun	sears tower	noun.artifact
+noun	eastern poison oak	noun.plant
+noun	coryphantha	noun.plant
+noun	chalcopyrite	noun.substance
+noun	globe mallow	noun.plant
+noun	cornelian cherry	noun.plant
+noun	marsh orchid	noun.plant
+noun	smoke bush	noun.plant
+noun	scauper	noun.artifact
+noun	ohio buckeye	noun.plant
+noun	common gum cistus	noun.plant
+noun	coral-root bittercress	noun.plant
+noun	adenium	noun.plant
+noun	oregon crab apple	noun.plant
+noun	quartermaster general	noun.person
+noun	zion national park	noun.location
+noun	liriope	noun.plant
+noun	bus lane	noun.artifact
+noun	curled leaf pondweed	noun.plant
+noun	nullarbor plain	noun.location
+noun	yellow-leaf sickle pine	noun.plant
+noun	pallasite	noun.object
+noun	veratrum	noun.plant
+noun	planetary nebula	noun.object
+noun	allspice tree	noun.plant
+noun	shrubby penstemon	noun.plant
+noun	callirhoe	noun.plant
+noun	pieris	noun.plant
+noun	masdevallia	noun.plant
+noun	green arrow arum	noun.plant
+noun	russula	noun.plant
+noun	water dropwort	noun.plant
+noun	menai strait	noun.object
+noun	herb robert	noun.plant
+noun	north island edelweiss	noun.plant
+noun	dwarf grey willow	noun.plant
+noun	bloodroot	noun.plant
+noun	astrodome	noun.artifact
+noun	bower actinidia	noun.plant
+noun	salt flat	noun.object
+noun	narrow-leaved flame flower	noun.plant
+noun	yellow foxglove	noun.plant
+noun	custard apple	noun.plant
+noun	formal garden	noun.artifact
+noun	genus coronilla	noun.plant
+noun	calendula	noun.plant
+noun	genus tithonia	noun.plant
+noun	propeller plane	noun.artifact
+noun	genus gaillardia	noun.plant
+noun	ashurbanipal	noun.person
+noun	islamic army of aden	noun.group
+noun	plumeria	noun.plant
+noun	coryanthes	noun.plant
+noun	scarlet clematis	noun.plant
+noun	vanadinite	noun.substance
+noun	iceland spar	noun.substance
+noun	lunar excursion module	noun.artifact
+noun	soutine	noun.person
+noun	lake tahoe	noun.object
+noun	common white dogwood	noun.plant
+noun	white snakeroot	noun.plant
+noun	genus stanhopea	noun.plant
+noun	tulip tree	noun.plant
+noun	yellow honeysuckle	noun.plant
+noun	trondheim fjord	noun.object
+noun	guildhall	noun.artifact
+noun	rabbit brush	noun.plant
+noun	panama canal	noun.artifact
+noun	market cross	noun.location
+noun	common amsinckia	noun.plant
+noun	gulf of aqaba	noun.object
+noun	arisarum	noun.plant
+noun	kidney vetch	noun.plant
+noun	south platte	noun.object
+noun	oxlip	noun.plant
+noun	whitlowwort	noun.plant
+noun	leafy liverwort	noun.plant
+noun	sainfoin	noun.plant
+noun	genus schizanthus	noun.plant
+noun	winter purslane	noun.plant
+noun	ebony spleenwort	noun.plant
+noun	yellow avens	noun.plant
+noun	fragrant sumac	noun.plant
+noun	red silk-cotton tree	noun.plant
+noun	wild garlic	noun.plant
+noun	genus commelina	noun.plant
+noun	lycoperdon	noun.plant
+noun	jimsonweed	noun.plant
+noun	medinilla magnifica	noun.plant
+noun	leadplant	noun.plant
+noun	usnea	noun.plant
+noun	spiderwort	noun.plant
+noun	snow gum	noun.plant
+noun	clustered bellflower	noun.plant
+noun	guelder rose	noun.plant
+noun	schaffneria nigripes	noun.plant
+noun	saucer magnolia	noun.plant
+noun	rocky mountain national park	noun.location
+noun	snowdrop anemone	noun.plant
+noun	mountain spleenwort	noun.plant
+noun	sideritis	noun.plant
+noun	pulsatilla	noun.plant
+noun	waikiki	noun.location
+noun	waxflower	noun.plant
+noun	new york state barge canal	noun.location
+noun	staghorn fern	noun.plant
+noun	large yellow lady's slipper	noun.plant
+noun	great rift valley	noun.object
+noun	encyclia	noun.plant
+noun	genus albuca	noun.plant
+noun	brenner pass	noun.object
+noun	louis xiii	noun.person
+noun	sneezeweed yarrow	noun.plant
+noun	hemimorphite	noun.substance
+noun	sea holly	noun.plant
+noun	nazimova	noun.person
+noun	yellow oleander	noun.plant
+noun	meadow foxtail	noun.plant
+noun	common mallow	noun.plant
+noun	tideway	noun.object
+noun	apalachicola rosemary	noun.plant
+noun	queen charlotte sound	noun.object
+noun	giant coreopsis	noun.plant
+noun	dryopteris	noun.plant
+noun	resurrection plant	noun.plant
+noun	velar	noun.communication
+noun	cataract canyon	noun.object
+noun	flamingo flower	noun.plant
+noun	lipstick plant	noun.plant
+noun	traction engine	noun.artifact
+noun	curlycup gumweed	noun.plant
+noun	sorrel tree	noun.plant
+noun	wisconsin weeping willow	noun.plant
+noun	annual salt-marsh aster	noun.plant
+noun	russian orthodox church	noun.group
+noun	japanese pagoda tree	noun.plant
+noun	leucadendron	noun.plant
+noun	rattlesnake orchid	noun.plant
+noun	bladderwort	noun.plant
+noun	clitoria	noun.plant
+noun	red baneberry	noun.plant
+noun	dead nettle	noun.plant
+noun	japanese apricot	noun.plant
+noun	organ loft	noun.artifact
+noun	golden clematis	noun.plant
+noun	winged spindle tree	noun.plant
+noun	upland white aster	noun.plant
+noun	dacrydium	noun.plant
+noun	crab cactus	noun.plant
+noun	walleye	noun.state
+noun	cappadocia	noun.location
+noun	canary island hare's foot fern	noun.plant
+noun	castor-oil plant	noun.plant
+noun	fritillaria	noun.plant
+noun	fen orchid	noun.plant
+noun	bosporus bridge	noun.artifact
+noun	broad leaved centaury	noun.plant
+noun	temple of apollo	noun.artifact
+noun	metasequoia	noun.plant
+noun	bengal	noun.location
+noun	aswan high dam	noun.artifact
+noun	borago	noun.plant
+noun	peperomia	noun.plant
+noun	pterostylis	noun.plant
+noun	jewelweed	noun.plant
+noun	mexican sunflower	noun.plant
+noun	genus cattleya	noun.plant
+noun	detroit river	noun.object
+noun	american quaking aspen	noun.plant
+noun	meconopsis	noun.plant
+noun	grape arbor	noun.artifact
+noun	genus styrax	noun.plant
+noun	genus maranta	noun.plant
+noun	easter lily	noun.plant
+noun	cladonia	noun.plant
+noun	genus phaius	noun.plant
+noun	genus eriogonum	noun.plant
+noun	plumbago	noun.plant
+noun	mistflower	noun.plant
+noun	boston fern	noun.plant
+noun	lycoperdaceae	noun.plant
+noun	liquidambar	noun.plant
+noun	solar halo	noun.phenomenon
+noun	salmonberry	noun.plant
+noun	spiraea	noun.plant
+noun	guggenheim	noun.person
+noun	hungarian lilac	noun.plant
+noun	ao dai	noun.artifact
+noun	joe-pye weed	noun.plant
+noun	wild angelica	noun.plant
+noun	dashiki	noun.artifact
+noun	bald cypress	noun.plant
+noun	michigan lily	noun.plant
+noun	alpine coltsfoot	noun.plant
+noun	boletus pulcherrimus	noun.plant
+noun	balloon flower	noun.plant
+noun	qatari riyal	noun.quantity
+noun	dwarf iris	noun.plant
+noun	lithops	noun.plant
+noun	schefflera	noun.plant
+noun	yellow lupine	noun.plant
+noun	baptisia	noun.plant
+noun	helleborus	noun.plant
+noun	maryland golden aster	noun.plant
+noun	deadlight	noun.artifact
+noun	rickenbacker	noun.person
+noun	jelly fungus	noun.plant
+noun	musk mallow	noun.plant
+noun	common valerian	noun.plant
+noun	false miterwort	noun.plant
+noun	shenandoah national park	noun.location
+noun	cherokee rose	noun.plant
+noun	meadow rue	noun.plant
+noun	false gromwell	noun.plant
+noun	calystegia	noun.plant
+noun	plume thistle	noun.plant
+noun	chiron	noun.object
+noun	dwarf spurge	noun.plant
+noun	japanese poinsettia	noun.plant
+noun	american frogbit	noun.plant
+noun	genus welwitschia	noun.plant
+noun	zantedeschia	noun.plant
+noun	northern bedstraw	noun.plant
+noun	doronicum	noun.plant
+noun	hoary plantain	noun.plant
+noun	christmas cactus	noun.plant
+noun	parlor car	noun.artifact
+noun	dendrobium	noun.plant
+noun	escalator clause	noun.communication
+noun	celandine poppy	noun.plant
+noun	marston moor	noun.act
+noun	arterial blood gases	noun.act
+noun	trichostema	noun.plant
+noun	hymenophyllum	noun.plant
+noun	aglaonema	noun.plant
+noun	stephanotis	noun.plant
+noun	xylaria	noun.plant
+noun	jerusalem artichoke	noun.plant
+noun	zigzag goldenrod	noun.plant
+noun	round-leaved rein orchid	noun.plant
+noun	white dogtooth violet	noun.plant
+noun	florist's chrysanthemum	noun.plant
+noun	golden saxifrage	noun.plant
+noun	lophophora	noun.plant
+noun	karok	noun.communication
+noun	greater butterfly orchid	noun.plant
+noun	photinia	noun.plant
+noun	wild hydrangea	noun.plant
+noun	tithe barn	noun.artifact
+noun	samovar	noun.artifact
+noun	brahmaputra	noun.object
+noun	golden calla	noun.plant
+noun	ocotillo	noun.plant
+noun	beaufort sea	noun.object
+noun	joss house	noun.artifact
+noun	silver lace vine	noun.plant
+noun	yellow iris	noun.plant
+noun	neolentinus ponderosus	noun.plant
+noun	ommatidium	noun.body
+noun	oast house	noun.artifact
+noun	orange milkwort	noun.plant
+noun	genus impatiens	noun.plant
+noun	grey polypody	noun.plant
+noun	yellow bristlegrass	noun.plant
+noun	polianthes	noun.plant
+noun	canyonlands national park	noun.location
+noun	portulacaceae	noun.plant
+noun	machu picchu	noun.location
+noun	kniphofia	noun.plant
+noun	harlequin opal	noun.substance
+noun	queen's crape myrtle	noun.plant
+noun	water hyacinth	noun.plant
+noun	swamp azalea	noun.plant
+noun	lassen volcanic national park	noun.location
+noun	long beech fern	noun.plant
+noun	atlas cedar	noun.plant
+noun	truck farm	noun.artifact
+noun	musk rose	noun.plant
+noun	black spleenwort	noun.plant
+noun	heliopsis	noun.plant
+noun	leonotis	noun.plant
+noun	adenomatous polyp	noun.state
+noun	wollemi pine	noun.plant
+noun	feverfew	noun.plant
+noun	crimson clover	noun.plant
+noun	genus vernonia	noun.plant
+noun	cudweed	noun.plant
+noun	wavy-leaved aster	noun.plant
+noun	indian pipe	noun.plant
+noun	prairie mallow	noun.plant
+noun	putrajaya	noun.location
+noun	coral vine	noun.plant
+noun	philadelphus	noun.plant
+noun	dutch elm fungus	noun.plant
+noun	hedge violet	noun.plant
+noun	checkerbloom	noun.plant
+noun	tiarella	noun.plant
+noun	lake urmia	noun.object
+noun	harlem river	noun.location
+noun	spider flower	noun.plant
+noun	violet-flowered petunia	noun.plant
+noun	beach house	noun.artifact
+noun	levanter	noun.phenomenon
+noun	love-in-a-mist	noun.plant
+noun	spreading fleabane	noun.plant
+noun	george washington bridge	noun.artifact
+noun	genus brodiaea	noun.plant
+noun	asparagus fern	noun.plant
+noun	dense blazing star	noun.plant
+noun	parkinsonia	noun.plant
+noun	genus arbutus	noun.plant
+noun	bradley's spleenwort	noun.plant
+noun	snow plant	noun.plant
+noun	indian paintbrush	noun.plant
+noun	louvre	noun.artifact
+noun	cos lettuce	noun.plant
+noun	denali national park	noun.location
+noun	ischia	noun.location
+noun	masjid	noun.artifact
+noun	oenothera	noun.plant
+noun	creeping oxalis	noun.plant
+noun	westminster abbey	noun.location
+noun	creeping juniper	noun.plant
+noun	lesser knapweed	noun.plant
+noun	bell tent	noun.artifact
+noun	bird's nest fern	noun.plant
+noun	atomic spectrum	noun.phenomenon
+noun	yellow-eyed grass	noun.plant
+noun	bloodwood tree	noun.plant
+noun	manila bay	noun.act
+noun	chinese lantern plant	noun.plant
+noun	gutierrezia	noun.plant
+noun	creeping zinnia	noun.plant
+noun	boswellia carteri	noun.plant
+noun	ranunculus	noun.plant
+noun	swamp chestnut oak	noun.plant
+noun	rough bindweed	noun.plant
+noun	star jasmine	noun.plant
+noun	verrazano narrows	noun.location
+noun	flannelbush	noun.plant
+noun	railway station	noun.artifact
+noun	greasewood	noun.plant
+noun	false tamarisk	noun.plant
+noun	siberian larch	noun.plant
+noun	birchbark canoe	noun.artifact
+noun	boneset	noun.plant
+noun	purple fringeless orchid	noun.plant
+noun	pelargonium	noun.plant
+noun	kenai fjords national park	noun.location
+noun	yellow globe lily	noun.plant
+noun	genus cymbidium	noun.plant
+noun	genus clintonia	noun.plant
+noun	japanese black pine	noun.plant
+noun	uss cole	noun.artifact
+noun	genus rhizopus	noun.plant
+noun	water avens	noun.plant
+noun	blechnum	noun.plant
+noun	laminar flow clean room	noun.artifact
+noun	mangosteen	noun.plant
+noun	ophrys	noun.plant
+noun	genus cleome	noun.plant
+noun	austin friars	noun.group
+noun	canandaigua lake	noun.object
+noun	socotra begonia	noun.plant
+noun	sanguinaria	noun.plant
+noun	genus anchusa	noun.plant
+noun	pholiota aurea	noun.plant
+noun	genus stapelia	noun.plant
+noun	pelican crossing	noun.artifact
+noun	ellis island	noun.location
+noun	heartleaf manzanita	noun.plant
+noun	wild indigo	noun.plant
+noun	arisaema	noun.plant
+noun	lake powell	noun.artifact
+noun	white dipladenia	noun.plant
+noun	mountain lady's slipper	noun.plant
+noun	pteridium	noun.plant
+noun	fringed gentian	noun.plant
+noun	florest's cineraria	noun.plant
+noun	corn speedwell	noun.plant
+noun	western ladies' tresses	noun.plant
+noun	genus epacris	noun.plant
+noun	tallinn	noun.location
+noun	nurse log	noun.substance
+noun	mayapple	noun.plant
+noun	american agave	noun.plant
+noun	narrow-leaf penstemon	noun.plant
+noun	brazilian pepper tree	noun.plant
+noun	lincoln memorial	noun.artifact
+noun	strawflower	noun.plant
+noun	cambrian mountains	noun.object
+noun	hare's-foot bristle fern	noun.plant
+noun	space station	noun.artifact
+noun	american bugbane	noun.plant
+noun	garlic mustard	noun.plant
+noun	echium	noun.plant
+noun	lady chapel	noun.artifact
+noun	bayonne bridge	noun.artifact
+noun	lombardy poplar	noun.plant
+noun	camellia	noun.plant
+noun	goodenia	noun.plant
+noun	sansevieria	noun.plant
+noun	prairie smoke	noun.plant
+noun	petrified forest national park	noun.location
+noun	epigraph	noun.communication
+noun	dieffenbachia	noun.plant
+noun	gyromitra californica	noun.plant
+noun	habenaria	noun.plant
+noun	hibbertia	noun.plant
+noun	giant timber bamboo	noun.plant
+noun	fly orchid	noun.plant
+noun	gaudi	noun.person
+noun	bismuth	noun.substance
+noun	maldives	noun.location
+noun	large-flowered calamint	noun.plant
+noun	rattail cactus	noun.plant
+noun	sheep sorrel	noun.plant
+noun	aureolaria	noun.plant
+noun	white-berry yew	noun.plant
+noun	genus aerides	noun.plant
+noun	charred pancake cup	noun.plant
+noun	reindeer moss	noun.plant
+noun	namib desert	noun.location
+noun	cephalotus	noun.plant
+noun	moon carrot	noun.plant
+noun	holm oak	noun.plant
+noun	hardenbergia	noun.plant
+noun	tidal basin	noun.object
+noun	kangaroo paw	noun.plant
+noun	tremolite	noun.substance
+noun	hoover dam	noun.artifact
+noun	lanceolate spleenwort	noun.plant
+noun	black spruce	noun.plant
+noun	atreus	noun.person
+noun	southern buckthorn	noun.plant
+noun	orinasal phone	noun.communication
+noun	amaranthus	noun.plant
+noun	avalanche lily	noun.plant
+noun	martello tower	noun.artifact
+noun	plantain-leaved pussytoes	noun.plant
+noun	winter cress	noun.plant
+noun	stokes' aster	noun.plant
+noun	heracleum	noun.plant
+noun	oleander fern	noun.plant
+noun	himalayan rhubarb	noun.plant
+noun	black calla	noun.plant
+noun	golden barrel cactus	noun.plant
+noun	rose mallow	noun.plant
+noun	seabeach sandwort	noun.plant
+noun	himantoglossum	noun.plant
+noun	utricularia	noun.plant
+noun	sweet alyssum	noun.plant
+noun	meadow spikemoss	noun.plant
+noun	pachysandra	noun.plant
+noun	armillary sphere	noun.artifact
+noun	platelet	noun.substance
+noun	compass plant	noun.plant
+noun	camel racing	noun.act
+noun	narrow-leaved water plantain	noun.plant
+noun	mountain sandwort	noun.plant
+noun	flame tree	noun.plant
+noun	central american strap fern	noun.plant
+noun	bush hibiscus	noun.plant
+noun	spider orchid	noun.plant
+noun	giacometti	noun.person
+noun	holy sepulcher	noun.artifact
+noun	matterhorn	noun.object
+noun	old catholic church	noun.group
+noun	purple sage	noun.plant
+noun	english hawthorn	noun.plant
+noun	trillium	noun.plant
+noun	jodhpur	noun.artifact
+noun	hyacinth bean	noun.plant
+noun	marmalade tree	noun.plant
+noun	euphorbia	noun.plant
+noun	giant puffball	noun.plant
+noun	common st john's wort	noun.plant
+noun	hemp nettle	noun.plant
+noun	common foxglove	noun.plant
+noun	convallaria	noun.plant
+noun	genus gloxinia	noun.plant
+noun	london plane	noun.plant
+noun	common morel	noun.plant
+noun	white mangrove	noun.plant
+noun	el greco	noun.person
+noun	boehmeria	noun.plant
+noun	hamamelid dicot family	noun.plant
+noun	st. elias range	noun.object
+noun	armillaria ponderosa	noun.plant
+noun	delphinium	noun.plant
+noun	common barberry	noun.plant
+noun	weeping tree broom	noun.plant
+noun	golden pothos	noun.plant
+noun	malawi kwacha	noun.quantity
+noun	bleeding heart	noun.person
+noun	peshmerga	noun.person
+noun	maypop	noun.plant
+noun	adder's tongue	noun.plant
+noun	dodder	noun.plant
+noun	leafy spurge	noun.plant
+noun	spiral galaxy	noun.group
+noun	amorphophallus	noun.plant
+noun	reykjavik	noun.location
+noun	cog railway	noun.artifact
+noun	mistletoe cactus	noun.plant
+noun	abutilon	noun.plant
+noun	climbing maidenhair	noun.plant
+noun	nepal trumpet flower	noun.plant
+noun	schlumbergera	noun.plant
+noun	mount rainier national park	noun.location
+noun	genus parnassia	noun.plant
+noun	harpers ferry	noun.location
+noun	blarney stone	noun.artifact
+noun	partridge pea	noun.plant
+noun	kentucky coffee tree	noun.plant
+noun	genus malope	noun.plant
+noun	hardstem bulrush	noun.plant
+noun	rue anemone	noun.plant
+noun	big-cone spruce	noun.plant
+noun	grass pink	noun.plant
+noun	blushing mushroom	noun.plant
+noun	lake clark national park	noun.location
+noun	southern harebell	noun.plant
+noun	old bailey	noun.group
+noun	western redbud	noun.plant
+noun	butterweed	noun.plant
+noun	linotype	noun.artifact
+noun	yellow giant hyssop	noun.plant
+noun	camassia	noun.plant
+noun	common burdock	noun.plant
+noun	western mountain ash	noun.plant
+noun	alpine lady fern	noun.plant
+noun	tuileries	noun.artifact
+noun	lunaria	noun.plant
+noun	lychgate	noun.artifact
+noun	shrubby st john's wort	noun.plant
+noun	parasailing	noun.act
+noun	illicium	noun.plant
+noun	licorice fern	noun.plant
+noun	bootblack	noun.person
+noun	pholiota squarrosoides	noun.plant
+noun	dionaea	noun.plant
+noun	goodeniaceae	noun.plant
+noun	stinky squid	noun.plant
+noun	mojave aster	noun.plant
+noun	epimedium	noun.plant
+noun	bracket fungus	noun.plant
+noun	kidney fern	noun.plant
+noun	board of selectmen	noun.group
+noun	muscadine	noun.plant
+noun	cyclamen	noun.plant
+noun	forbidden city	noun.location
+noun	fireweed	noun.plant
+noun	sickleweed golden aster	noun.plant
+noun	helvella sulcata	noun.plant
+noun	national baseball hall of fame	noun.artifact
+noun	squall line	noun.phenomenon
+noun	small-leaved linden	noun.plant
+noun	figwort	noun.plant
+noun	balsam pear	noun.plant
+noun	garden nasturtium	noun.plant
+noun	blue false indigo	noun.plant
+noun	frostweed	noun.plant
+noun	strelitzia	noun.plant
+noun	japanese tree lilac	noun.plant
+noun	galway bay	noun.object
+noun	yalta conference	noun.group
+noun	pinguicula	noun.plant
+noun	helmet orchid	noun.plant
+noun	penobscot bay	noun.object
+noun	antarctic ocean	noun.object
+noun	mycenae	noun.location
+noun	cascade penstemon	noun.plant
+noun	cutleaved coneflower	noun.plant
+noun	suez canal	noun.location
+noun	atlas mountains	noun.object
+noun	hubbard squash	noun.plant
+noun	tesla coil	noun.artifact
+noun	cerastium	noun.plant
+noun	creeping willow	noun.plant
+noun	labrador tea	noun.plant
+noun	salton sea	noun.object
+noun	dovecote	noun.artifact
+noun	persepolis	noun.location
+noun	chanterelle	noun.plant
+noun	linanthus	noun.plant
+noun	american beech	noun.plant
+noun	echinocereus	noun.plant
+noun	parthenocissus	noun.plant
+noun	ephesus	noun.group
+noun	le corbusier	noun.person
+noun	lepidocrocite	noun.substance
+noun	spinacia	noun.plant
+noun	chrysosplenium	noun.plant
+noun	spleenwort	noun.plant
+noun	dianthus	noun.plant
+noun	suriname river	noun.object
+noun	psychopsis papilio	noun.plant
+noun	arctostaphylos	noun.plant
+noun	prairie wake-robin	noun.plant
+noun	nevelson	noun.person
+noun	pin cherry	noun.plant
+noun	agastache	noun.plant
+noun	sow thistle	noun.plant
+noun	blue orchid	noun.plant
+noun	painted desert	noun.location
+noun	bessemer converter	noun.artifact
+noun	isle of skye	noun.location
+noun	scopolia carniolica	noun.plant
+noun	tall cupflower	noun.plant
+noun	ground ivy	noun.plant
+noun	cytisus	noun.plant
+noun	distinguished service cross	noun.communication
+noun	paeonia	noun.plant
+noun	pholiota squarrosa-adiposa	noun.plant
+noun	medicago	noun.plant
+noun	stateroom	noun.artifact
+noun	saponaria	noun.plant
+noun	one-flowered wintergreen	noun.plant
+noun	livingstone daisy	noun.plant
+noun	radial engine	noun.artifact
+noun	cucumber tree	noun.plant
+noun	ricinus	noun.plant
+noun	lake tana	noun.object
+noun	stream orchid	noun.plant
+noun	thar desert	noun.location
+noun	star saxifrage	noun.plant
+noun	hakea	noun.plant
+noun	sarracenia	noun.plant
+noun	catasetum	noun.plant
+noun	sneezeweed	noun.plant
+noun	bromelia	noun.plant
+noun	watteau	noun.person
+noun	soapwort	noun.plant
+noun	chionanthus	noun.plant
+noun	silver quandong	noun.plant
+noun	aeschynanthus	noun.plant
+noun	bruges	noun.location
+noun	spring vetchling	noun.plant
+noun	rattlesnake root	noun.plant
+noun	genus shortia	noun.plant
+noun	shenandoah river	noun.object
+noun	fennel flower	noun.plant
+noun	pluteus magnus	noun.plant
+noun	strait of messina	noun.object
+noun	imperial japanese morning glory	noun.plant
+noun	water crowfoot	noun.plant
+noun	sand dropseed	noun.plant
+noun	christmas begonia	noun.plant
+noun	pholiota squarrosa	noun.plant
+noun	chalice vine	noun.plant
+noun	cambodian monetary unit	noun.quantity
+noun	weigela	noun.plant
+noun	irrigation ditch	noun.artifact
+noun	genus anthurium	noun.plant
+noun	swamp milkweed	noun.plant
+noun	joshua tree	noun.plant
+noun	early coral root	noun.plant
+noun	shard	noun.artifact
+noun	white mullein	noun.plant
+noun	platanthera	noun.plant
+noun	fore edge	noun.artifact
+noun	leopard lily	noun.plant
+noun	common teasel	noun.plant
+noun	common carline thistle	noun.plant
+noun	carnegie mellon university	noun.artifact
+noun	rocky mountain bee plant	noun.plant
+noun	coastal rein orchid	noun.plant
+noun	rittenhouse	noun.person
+noun	meadow buttercup	noun.plant
+noun	city hall	noun.artifact
+noun	speckled alder	noun.plant
+noun	vesalius	noun.person
+noun	lightship	noun.artifact
+noun	machinist's vise	noun.artifact
+noun	seine	noun.artifact
+noun	tassel flower	noun.plant
+noun	gyromitra sphaerospora	noun.plant
+noun	kennesaw mountain	noun.act
+noun	tremella reticulata	noun.plant
+noun	desert sand verbena	noun.plant
+noun	blackberry-lily	noun.plant
+noun	tacoma	noun.location
+noun	yellow spiny daisy	noun.plant
+noun	leucothoe	noun.plant
+noun	delirium tremens	noun.state
+noun	arizona cypress	noun.plant
+noun	hedge nettle	noun.plant
+noun	bermuda maidenhair	noun.plant
+noun	kremlin	noun.artifact
+noun	butterfly orchid	noun.plant
+noun	genus sisymbrium	noun.plant
+noun	salicornia	noun.plant
+noun	toyon	noun.plant
+noun	crested coral root	noun.plant
+noun	liberation tigers of tamil eelam	noun.group
+noun	house of burgesses	noun.group
+noun	pitahaya cactus	noun.plant
+noun	battle of kerbala	noun.act
+noun	kyanite	noun.substance
+noun	nepenthes	noun.plant
+noun	shooting brake	noun.artifact
+noun	daisyleaf grape fern	noun.plant
+noun	african violet	noun.plant
+noun	kobuk valley national park	noun.location
+noun	hairy golden aster	noun.plant
+noun	staffa	noun.location
+noun	toadflax	noun.plant
+noun	pinetum	noun.object
+noun	coeur d'alene lake	noun.object
+noun	white prairie aster	noun.plant
+noun	french marigold	noun.plant
+noun	bog aster	noun.plant
+noun	clethra	noun.plant
+noun	reuben	noun.person
+noun	ladder truck	noun.artifact
+noun	mohawk river	noun.object
+noun	evening-snow	noun.plant
+noun	meadow goldenrod	noun.plant
+noun	butterfly bush	noun.plant
+noun	solway firth	noun.object
+noun	genus coelogyne	noun.plant
+noun	swamp buggy	noun.artifact
+noun	wax plant	noun.plant
+noun	colosseum	noun.artifact
+noun	autogiro	noun.artifact
+noun	polystichum	noun.plant
+noun	blood blister	noun.state
+noun	great solomon's-seal	noun.plant
+noun	schreiber's aster	noun.plant
+noun	southwestern lip fern	noun.plant
+noun	japanese iris	noun.plant
+noun	scarlet bush	noun.plant
+noun	bugloss	noun.plant
+noun	strait of malacca	noun.object
+noun	hornwort	noun.plant
+noun	squirrel's-foot fern	noun.plant
+noun	vaduz	noun.location
+noun	sequoia national park	noun.location
+noun	beech fern	noun.plant
+noun	spindle tree	noun.plant
+noun	bell heather	noun.plant
+noun	sand devil's claw	noun.plant
+noun	twayblade	noun.plant
+noun	kings canyon national park	noun.location
+noun	empire state building	noun.artifact
+noun	magneton	noun.quantity
+noun	genus orchis	noun.plant
+noun	degas	noun.person
+noun	port vila	noun.location
+noun	erigeron	noun.plant
+noun	volcanic crater	noun.object
+noun	smoke tree	noun.plant
+noun	dove's foot geranium	noun.plant
+noun	pine-barren sandwort	noun.plant
+noun	new caledonian yew	noun.plant
+noun	crassula	noun.plant
+noun	common dogbane	noun.plant
+noun	yellow jasmine	noun.plant
+noun	fibrous-rooted begonia	noun.plant
+noun	aristolochiales	noun.plant
+noun	wild hyacinth	noun.plant
+noun	genus maxillaria	noun.plant
+noun	ligustrum obtusifolium	noun.plant
+noun	wild lupine	noun.plant
+noun	adiantum	noun.plant
+noun	bear's-paw fern	noun.plant
+noun	common spotted orchid	noun.plant
+noun	skywriting	noun.communication
+noun	purple locoweed	noun.plant
+noun	sea of okhotsk	noun.object
+noun	pussy willow	noun.plant
+noun	threadleaf groundsel	noun.plant
+noun	papal cross	noun.artifact
+noun	spurge nettle	noun.plant
+noun	european ladies' tresses	noun.plant
+noun	small white aster	noun.plant
+noun	vernal witch hazel	noun.plant
+noun	north cascades national park	noun.location
+noun	schizophragma	noun.plant
+noun	fluorite	noun.substance
+noun	morrigan	noun.person
+noun	helleborine	noun.plant
+noun	grindelia	noun.plant
+noun	alaska range	noun.object
+noun	pahoehoe	noun.substance
+noun	grand canal	noun.location
+noun	foxtail orchid	noun.plant
+noun	velvetleaf	noun.plant
+noun	gymnosperm family	noun.plant
+noun	fragrant orchid	noun.plant
+noun	bullace	noun.plant
+noun	flowering tobacco	noun.plant
+noun	gamelan	noun.group
+noun	breuer	noun.person
+noun	jeroboam	noun.artifact
+noun	jacobean lily	noun.plant
+noun	mammillaria	noun.plant
+noun	autumn crocus	noun.plant
+noun	lateran palace	noun.artifact
+noun	western holly fern	noun.plant
+noun	guided missile frigate	noun.artifact
+noun	vine maple	noun.plant
+noun	sweet woodruff	noun.plant
+noun	wood anemone	noun.plant
+noun	teton range	noun.object
+noun	plectranthus	noun.plant
+noun	continuity irish republican army	noun.group
+noun	trollius	noun.plant
+noun	echinops	noun.plant
+noun	arnica montana	noun.plant
+noun	shortwave diathermy machine	noun.artifact
+noun	bush poppy	noun.plant
+noun	blandfordia	noun.plant
+noun	pin oak	noun.plant
+noun	pansy orchid	noun.plant
+noun	walt whitman bridge	noun.artifact
+noun	black nightshade	noun.plant
+noun	lesser centaury	noun.plant
+noun	stratford-on-avon	noun.location
+noun	arabian jasmine	noun.plant
+noun	seaside centaury	noun.plant
+noun	killarney fern	noun.plant
+noun	crookes radiometer	noun.artifact
+noun	mithras	noun.person
+noun	cliff diving	noun.act
+noun	whitlow grass	noun.plant
+noun	wild tamarind	noun.plant
+noun	nepalese rupee	noun.quantity
+noun	violin family	noun.group
+noun	fothergilla	noun.plant
+noun	anacardium	noun.plant
+noun	yellowknife	noun.location
+noun	fuller's teasel	noun.plant
+noun	okefenokee swamp	noun.object
+noun	hadrian's wall	noun.location
+noun	purple-stemmed aster	noun.plant
+noun	baffin island	noun.location
+noun	peacock-throne	noun.artifact
+noun	common mullein	noun.plant
+noun	silver certificate	noun.possession
+noun	scilly islands	noun.location
+noun	tricholoma aurantium	noun.plant
+noun	lehigh river	noun.object
+noun	viburnum	noun.plant
+noun	rose apple	noun.plant
+noun	european hornbeam	noun.plant
+noun	rhamnus	noun.plant
+noun	scurvy grass	noun.plant
+noun	definite integral	noun.cognition
+noun	salzburg	noun.location
+noun	genus gyromitra	noun.plant
+noun	balsamorhiza	noun.plant
+noun	grand canyon national park	noun.location
+noun	monmouth court house	noun.act
+noun	great salt lake	noun.object
+noun	tarkovsky	noun.person
+noun	sago palm	noun.plant
+noun	chihuahuan desert	noun.location
+noun	pamir mountains	noun.object
+noun	tappan zee bridge	noun.artifact
+noun	nilgiri hills	noun.location
+noun	phragmipedium	noun.plant
+noun	coast rhododendron	noun.plant
+noun	alaska rein orchid	noun.plant
+noun	candytuft	noun.plant
+noun	gloriosa	noun.plant
+noun	corydalis	noun.plant
+noun	polygonatum	noun.plant
+noun	rock sandwort	noun.plant
+noun	rock purslane	noun.plant
+noun	loblolly pine	noun.plant
+noun	cornus	noun.plant
+noun	davidson's penstemon	noun.plant
+noun	flodden	noun.act
+noun	mahonia	noun.plant
+noun	hosta	noun.plant
+noun	rashtriya swayamsevak sangh	noun.group
+noun	flowering ash	noun.plant
+noun	yellow salsify	noun.plant
+noun	mountain hollyhock	noun.plant
+noun	soft tree fern	noun.plant
+noun	goat willow	noun.plant
+noun	lysander	noun.person
+noun	long-head coneflower	noun.plant
+noun	humber bridge	noun.artifact
+noun	philodendron	noun.plant
+noun	pythium	noun.plant
+noun	swamp birch	noun.plant
+noun	stropharia rugoso-annulata	noun.plant
+noun	clathrus	noun.plant
+noun	taconic mountains	noun.object
+noun	grape-leaf begonia	noun.plant
+noun	tudor arch	noun.artifact
+noun	lizard orchid	noun.plant
+noun	madonna lily	noun.plant
+noun	black rock desert	noun.location
+noun	marsh st-john's wort	noun.plant
+noun	wood spurge	noun.plant
+noun	north korean won	noun.quantity
+noun	gyromitra fastigiata	noun.plant
+noun	cellular slime mold	noun.plant
+noun	skagway	noun.location
+noun	haleakala national park	noun.location
+noun	oriental poppy	noun.plant
+noun	phalaenopsis	noun.plant
+noun	modigliani	noun.person
+noun	lake mead	noun.artifact
+noun	port orford cedar	noun.plant
+noun	australian grass tree	noun.plant
+noun	oblation	noun.act
+noun	hairy spurge	noun.plant
+noun	periodic table	noun.group
+noun	swamp dewberry	noun.plant
+noun	basket fern	noun.plant
+noun	winter savory	noun.plant
+noun	aconitum	noun.plant
+noun	monarda	noun.plant
+noun	copper sulfate	noun.substance
+noun	amberboa	noun.plant
+noun	mountain avens	noun.plant
+noun	sparmannia	noun.plant
+noun	genus helianthemum	noun.plant
+noun	seaside alder	noun.plant
+noun	pampas grass	noun.plant
+noun	peach orchard	noun.artifact
+noun	montmartre	noun.location
+noun	flowering almond	noun.plant
+noun	soutache	noun.artifact
+noun	jaboticaba	noun.plant
+noun	ochna	noun.plant
+noun	calochortus	noun.plant
+noun	drimys	noun.plant
+noun	rhodope mountains	noun.object
+noun	hasek	noun.person
+noun	white-topped aster	noun.plant
+noun	freight elevator	noun.artifact
+noun	liatris	noun.plant
+noun	muscovy	noun.location
+noun	marshalling yard	noun.artifact
+noun	spurge laurel	noun.plant
+noun	cottage tulip	noun.plant
+noun	yellow bedstraw	noun.plant
+noun	anise tree	noun.plant
+noun	genus calanthe	noun.plant
+noun	great yellow gentian	noun.plant
+noun	propagation	noun.communication
+noun	parfait glass	noun.artifact
+noun	liberty island	noun.location
+noun	panda car	noun.artifact
+noun	vaccinium	noun.plant
+noun	wild buckwheat	noun.plant
+noun	lepiota clypeolaria	noun.plant
+noun	bowling score	noun.act
+noun	bergenia	noun.plant
+noun	helichrysum	noun.plant
+noun	mayweed	noun.plant
+noun	capparis	noun.plant
+noun	knesset	noun.group
+noun	genus schizopetalon	noun.plant
+noun	nothofagus	noun.plant
+noun	dominican dollar	noun.quantity
+noun	brooklyn bridge	noun.artifact
+noun	coprinaceae	noun.plant
+noun	champs elysees	noun.location
+noun	brunfelsia	noun.plant
+noun	antananarivo	noun.location
+noun	ironweed	noun.plant
+noun	polygala	noun.plant
+noun	common beech	noun.plant
+noun	dulles	noun.person
+noun	goat's rue	noun.plant
+noun	common winterberry holly	noun.plant
+noun	cercidium	noun.plant
+noun	hot-rock penstemon	noun.plant
+noun	banksia	noun.plant
+noun	bird's-nest fungus	noun.plant
+noun	violet wood sorrel	noun.plant
+noun	swamp horsetail	noun.plant
+noun	field bindweed	noun.plant
+noun	mews	noun.artifact
+noun	illinois river	noun.object
+noun	gyromitra esculenta	noun.plant
+noun	dragon arum	noun.plant
+noun	leadwort	noun.plant
+noun	deutzia	noun.plant
+noun	california lady's slipper	noun.plant
+noun	cephalotaxus	noun.plant
+noun	naval surface warfare center	noun.group
+noun	scarlet pimpernel	noun.plant
+noun	gloxinia	noun.plant
+noun	orb web	noun.artifact
+noun	tragus	noun.body
+noun	snake polypody	noun.plant
+noun	forsythia	noun.plant
+noun	genus nigella	noun.plant
+noun	mustang mint	noun.plant
+noun	slender centaury	noun.plant
+noun	hadith	noun.cognition
+noun	tropopause	noun.object
+noun	cholla	noun.plant
+noun	pickerelweed	noun.plant
+noun	broccoli raab	noun.plant
+noun	conopodium	noun.plant
+noun	common lady's-slipper	noun.plant
+noun	drift ice	noun.object
+noun	mechanized cavalry	noun.group
+noun	genus spathiphyllum	noun.plant
+noun	red valerian	noun.plant
+noun	oak-leaved goosefoot	noun.plant
+noun	genus cryptocoryne	noun.plant
+noun	alpine clubmoss	noun.plant
+noun	cairngorm	noun.substance
+noun	stellaria	noun.plant
+noun	autobahn	noun.artifact
+noun	genus monstera	noun.plant
+noun	series circuit	noun.artifact
+noun	gulf of antalya	noun.object
+noun	winning post	noun.communication
+noun	tintoretto	noun.person
+noun	brownstone	noun.artifact
+noun	rough-leaved aster	noun.plant
+noun	cow parsnip	noun.plant
+noun	guinea gold vine	noun.plant
+noun	laelia	noun.plant
+noun	horsehair lichen	noun.plant
+noun	delaware memorial bridge	noun.artifact
+noun	sundew	noun.plant
+noun	foamflower	noun.plant
+noun	sun spurge	noun.plant
+noun	hypericum	noun.plant
+noun	moroccan dirham	noun.quantity
+noun	golden yarrow	noun.plant
+noun	genus abelia	noun.plant
+noun	crown imperial	noun.plant
+noun	spotted coral root	noun.plant
+noun	guadalupe mountains	noun.object
+noun	alocasia	noun.plant
+noun	actaea	noun.plant
+noun	hylocereus	noun.plant
+noun	trabecula	noun.body
+noun	mediterranean snapdragon	noun.plant
+noun	whorled aster	noun.plant
+noun	united nations office for drug control and crime prevention	noun.group
+noun	loquat	noun.plant
+noun	parhelion	noun.phenomenon
+noun	kudzu	noun.plant
+noun	white bryony	noun.plant
+noun	gerbera	noun.plant
+noun	epipactis	noun.plant
+noun	white sweet clover	noun.plant
+noun	sugar snap pea	noun.plant
+noun	celeriac	noun.plant
+noun	galveston bay	noun.object
+noun	qassam brigades	noun.group
+noun	strawberry tree	noun.plant
+noun	microsporophyll	noun.plant
+noun	wisteria	noun.plant
+noun	sweet cicely	noun.plant
+noun	white baneberry	noun.plant
+noun	garden forget-me-not	noun.plant
+noun	mountain hemlock	noun.plant
+noun	minato ohashi bridge	noun.artifact
+noun	mertensia	noun.plant
+noun	swamp ash	noun.plant
+noun	swan orchid	noun.plant
+noun	pipewort	noun.plant
+noun	spanish oyster plant	noun.plant
+noun	genus hippeastrum	noun.plant
+noun	western saxifrage	noun.plant
+noun	lake onega	noun.object
+noun	creeping bellflower	noun.plant
+noun	jacquard loom	noun.artifact
+noun	oak apple	noun.plant
+noun	hawkweed	noun.plant
+noun	genus protea	noun.plant
+noun	large magellanic cloud	noun.object
+noun	blood lily	noun.plant
+noun	dracaena	noun.plant
+noun	moonwort	noun.plant
+noun	kohlrabi	noun.plant
+noun	peristyle	noun.artifact
+noun	byzantine empire	noun.location
+noun	thorny amaranth	noun.plant
+noun	water mill	noun.artifact
+noun	tiffany glass	noun.substance
+noun	norwegian sea	noun.object
+noun	multiple correlation coefficient	noun.cognition
+noun	serratus posterior superior	noun.body
+noun	boulevardier	noun.person
+noun	symphoricarpos	noun.plant
+noun	goose grass	noun.plant
+noun	yellow sweet clover	noun.plant
+noun	ochroma	noun.plant
+noun	athenaeum	noun.artifact
+noun	september elm	noun.plant
+noun	greater new orleans bridge	noun.artifact
+noun	tomatillo	noun.plant
+noun	mess of pottage	noun.possession
+noun	bunny hug	noun.act
+noun	cortinarius violaceus	noun.plant
+noun	hygrophorus russula	noun.plant
+noun	suillus albivelatus	noun.plant
+noun	eastern cottonwood	noun.plant
+noun	western silvery aster	noun.plant
+noun	urubupunga	noun.object
+noun	virginia creeper	noun.plant
+noun	leccinum fibrillosum	noun.plant
+noun	heat lightning	noun.event
+noun	oil refinery	noun.artifact
+noun	selkirk mountains	noun.object
+noun	persoonia	noun.plant
+noun	greek architecture	noun.cognition
+noun	wild red oat	noun.plant
+noun	black poplar	noun.plant
+noun	stemless golden weed	noun.plant
+noun	genus dioon	noun.plant
+noun	philadelphia fleabane	noun.plant
+noun	felucca	noun.artifact
+noun	tawse	noun.artifact
+noun	gaillardia	noun.plant
+noun	tricholomataceae	noun.plant
+noun	asplenium	noun.plant
+noun	lotus tree	noun.plant
+noun	rathskeller	noun.artifact
+noun	elgin marbles	noun.group
+noun	zebra orchid	noun.plant
+noun	canada anemone	noun.plant
+noun	limekiln	noun.artifact
+noun	kanchenjunga	noun.object
+noun	street name	noun.communication
+noun	norfolk island	noun.location
+noun	italian cypress	noun.plant
+noun	incense tree	noun.plant
+noun	prairie cordgrass	noun.plant
+noun	field speedwell	noun.plant
+noun	angel-wing begonia	noun.plant
+noun	beefsteak begonia	noun.plant
+noun	sericea lespedeza	noun.plant
+noun	purple milk vetch	noun.plant
+noun	eastern hop hornbeam	noun.plant
+noun	cherimoya	noun.plant
+noun	heronry	noun.location
+noun	genus litchi	noun.plant
+noun	sun yat-sen	noun.person
+noun	sweet scabious	noun.plant
+noun	few-flowered leek	noun.plant
+noun	cantharellus	noun.plant
+noun	telopea	noun.plant
+noun	old world yew	noun.plant
+noun	belle isle cress	noun.plant
+noun	dyer's woad	noun.plant
+noun	genus osmunda	noun.plant
+noun	wild thyme	noun.plant
+noun	cezanne	noun.person
+noun	purple willow	noun.plant

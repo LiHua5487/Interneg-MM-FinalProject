@@ -8,6 +8,8 @@ import torch.nn.functional as F
 from openood.networks.clip import clip
 from openood.networks.clip.simple_tokenizer import SimpleTokenizer as _Tokenizer
 from openood.networks.clip_for_wordnet_prepare import generate_cossim_idname_wordnet_dedup
+from openood.networks.negative_text_ranking import negative_text_rank_score
+from openood.networks.negative_text_selection import select_negative_indices
 import ipdb
 import pdb
 import json, os
@@ -541,7 +543,11 @@ class FixedCLIP_OODPrompt(nn.Module):
             return logits
 
 
-def get_selected_ood_text_list(model, dataset='imagenet', total_ood_num=1000, class_img=None, backbone=None):
+def get_selected_ood_text_list(model, dataset='imagenet', total_ood_num=1000,
+                               class_img=None, backbone=None, negative_ranking='mean',
+                               dedup_tau_adj=None, dedup_tau_noun=None,
+                               static_mmr_alpha=None,
+                               noun_template='The nice {}.', dedup_cache_path=None):
     print('the ID dataset is:', dataset)
     print('total_ood_num is:', total_ood_num)
     #######################################
@@ -585,8 +591,8 @@ def get_selected_ood_text_list(model, dataset='imagenet', total_ood_num=1000, cl
     adj_num = int(total_ood_num * (len(can_list_adj) / (len(can_list_adj) + len(can_list_noun))))
     noun_num  = total_ood_num - adj_num
 
-    value_cos_adj = (can_cos_id - selected_value_cos_adj).mean(dim=1) 
-    value_cos_noun = (can_cos_id - selected_value_cos_noun).mean(dim=1)
+    value_cos_adj = negative_text_rank_score(can_cos_id - selected_value_cos_adj, negative_ranking)
+    value_cos_noun = negative_text_rank_score(can_cos_id - selected_value_cos_noun, negative_ranking)
 
     value_sim_adj, indice_sim_adj= value_cos_adj.sort(descending=True) ## larger to smaller
     value_sim_noun, indice_sim_noun = value_cos_noun.sort(descending=True) 
@@ -614,8 +620,23 @@ def get_selected_ood_text_list(model, dataset='imagenet', total_ood_num=1000, cl
 
     # pdb.set_trace()
     ## selected the ood can with smaller cos sim to ID, far from ID
-    selected_adj_text = [can_list_adj[i] for i in indice_sim_adj[:adj_num]]
-    selected_noun_text = [can_list_noun[i] for i in indice_sim_noun[:noun_num]]
+    if dedup_tau_adj is None and dedup_tau_noun is None and static_mmr_alpha is None:
+        selected_adj_text = [can_list_adj[i] for i in indice_sim_adj[:adj_num]]
+        selected_noun_text = [can_list_noun[i] for i in indice_sim_noun[:noun_num]]
+    else:
+        default_cache = dedup_cache_path or '../research/cache/text_candidates_vitb16.pt'
+        sel_adj_idx = select_negative_indices(
+            value_cos_adj, can_list_adj, 'This is a {} photo.', model, adj_num,
+            pos_key='adj', dedup_tau=dedup_tau_adj, mmr_alpha=static_mmr_alpha,
+            cache_path=default_cache,
+        )
+        sel_noun_idx = select_negative_indices(
+            value_cos_noun, can_list_noun, noun_template, model, noun_num,
+            pos_key='noun', dedup_tau=dedup_tau_noun, mmr_alpha=static_mmr_alpha,
+            cache_path=default_cache,
+        )
+        selected_adj_text = [can_list_adj[i] for i in sel_adj_idx]
+        selected_noun_text = [can_list_noun[i] for i in sel_noun_idx]
 
     adj_num2 = int(total_ood_num * (len(_can_list_adj) / (len(_can_list_adj) + len(_can_list_noun))))
     noun_num2  = total_ood_num - adj_num2
@@ -641,7 +662,10 @@ def get_selected_ood_text_list(model, dataset='imagenet', total_ood_num=1000, cl
 
 
 # https://github.com/openai/CLIP/blob/main/notebooks/Prompt_Engineering_for_ImageNet.ipynb
-def get_text_features_neg(model, dataset, text_prompt, text_center, ood_number, class_img, backbone, neglabel=False):
+def get_text_features_neg(model, dataset, text_prompt, text_center, ood_number,
+                          class_img, backbone, neglabel=False, negative_ranking='mean',
+                          dedup_tau_adj=None, dedup_tau_noun=None,
+                          static_mmr_alpha=None, dedup_cache_path=None):
     classnames = get_class_names(dataset) # imagenet --> imagenet class names
     templates = get_templates(text_prompt) # simple --> text prompt for each classes. 
     print('the noun template is set as:', templates)
@@ -669,7 +693,13 @@ def get_text_features_neg(model, dataset, text_prompt, text_center, ood_number, 
     # mean_text = - text_features.mean(1) # use the mean directly | or the inverse mean.
     # mean_text /= mean_text.norm()
     # mean_text = mean_text.view(-1, 1) 
-    selected_adj_text_ours, selected_noun_text_ours,_class_img,selected_adj_text_neglabel, selected_noun_text_neglabel = get_selected_ood_text_list(model, dataset=dataset, total_ood_num=ood_number, class_img = class_img, backbone=backbone)
+    selected_adj_text_ours, selected_noun_text_ours,_class_img,selected_adj_text_neglabel, selected_noun_text_neglabel = get_selected_ood_text_list(
+        model, dataset=dataset, total_ood_num=ood_number, class_img=class_img,
+        backbone=backbone, negative_ranking=negative_ranking,
+        dedup_tau_adj=dedup_tau_adj, dedup_tau_noun=dedup_tau_noun,
+        static_mmr_alpha=static_mmr_alpha,
+        noun_template=templates[0], dedup_cache_path=dedup_cache_path,
+    )
     if neglabel:
         selected_adj_text = selected_adj_text_neglabel
         selected_noun_text = selected_noun_text_neglabel
@@ -807,8 +837,15 @@ class FixedCLIP_InterNegOODPrompt(nn.Module):
         else:   
             self.class_img = None
         # self.ood_classnames for case study
-        self.text_features, self.text_features_unselected, self.class_img,self.ood_classnames = get_text_features_neg(self.model, cfg.backbone.dataset, cfg.backbone.text_prompt, \
-                                                        cfg.backbone.text_center, cfg.backbone.ood_number, self.class_img, self.backbone)
+        self.text_features, self.text_features_unselected, self.class_img, self.ood_classnames = get_text_features_neg(
+            self.model, cfg.backbone.dataset, cfg.backbone.text_prompt,
+            cfg.backbone.text_center, cfg.backbone.ood_number, self.class_img, self.backbone,
+            negative_ranking=cfg.backbone.get('negative_ranking', 'mean'),
+            dedup_tau_adj=cfg.backbone.get('dedup_tau_adj', None),
+            dedup_tau_noun=cfg.backbone.get('dedup_tau_noun', None),
+            static_mmr_alpha=cfg.backbone.get('static_mmr_alpha', None),
+            dedup_cache_path=cfg.backbone.get('dedup_cache_path', None),
+        )
 
         self.text_features_all = torch.cat((self.text_features, self.text_features_unselected), dim=1)  ## 512* (11k + 80k)
 

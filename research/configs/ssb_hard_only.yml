@@ -1,0 +1,3 @@
+ood_dataset:
+  ood:
+    datasets: [ssb_hard]

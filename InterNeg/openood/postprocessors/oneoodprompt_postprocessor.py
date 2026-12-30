@@ -7,6 +7,7 @@ import torch.nn.functional as F
 from tqdm import tqdm
 
 from .base_postprocessor import BasePostprocessor
+from .dynamic_bank_selection import rank_dynamic_bank_with_consensus
 from openood.networks.clip import clip
 import pdb
 
@@ -208,6 +209,11 @@ class OneOodPromptDevelopPostprocessor(BasePostprocessor):
         self.reset = True ## reset after each dataset. 
         self.bank = torch.zeros((0, 512)).half() 
         self.bank_scores = torch.zeros(0).half()  
+        self.dyn_self_score_mode = self.args.get('dyn_self_score_mode', 'orig')
+        self.dyn_consensus_k = self.args.get('dyn_consensus_k', None)
+        self.dyn_consensus_beta = self.args.get('dyn_consensus_beta', None)
+        self._cached_cos_id_key = None
+        self._cached_cos_id = None
     
 
     def reset_memory(self):
@@ -215,10 +221,14 @@ class OneOodPromptDevelopPostprocessor(BasePostprocessor):
 
     # @torch.no_grad()
     def postprocess(self, net: nn.Module, data: Any):
-        foot_path = './data/txtfiles_output/'
-        wordnet_processed_path = foot_path + net.backbone + '_wordnet_' + net.id_dataset + '_cossim_dedup.pth'
-        wordnet_dict = torch.load(wordnet_processed_path)
-        can_cos_id = wordnet_dict['cos_sim_id'] 
+        cos_id_key = (net.backbone, net.id_dataset)
+        if self._cached_cos_id is None or self._cached_cos_id_key != cos_id_key:
+            foot_path = './data/txtfiles_output/'
+            wordnet_processed_path = foot_path + net.backbone + '_wordnet_' + net.id_dataset + '_cossim_dedup.pth'
+            wordnet_dict = torch.load(wordnet_processed_path)
+            self._cached_cos_id = wordnet_dict['cos_sim_id']
+            self._cached_cos_id_key = cos_id_key
+        can_cos_id = self._cached_cos_id
         class_num = net.n_cls
         class_img = net.class_img # class * feature_dim
         
@@ -282,27 +292,52 @@ class OneOodPromptDevelopPostprocessor(BasePostprocessor):
             optimizer = torch.optim.AdamW([oti_pseudo_tokens], lr=2e-2, weight_decay=0.01)
             scaler = torch.cuda.amp.GradScaler()
 
+            oti_chunk = 48
             for _ in range(10): 
                 optimizer.zero_grad()
                 template_indexes = random.choices(range(len(templates)), k=bs)
                 template_oti_texts = [templates[i].format(" $ ") for i in template_indexes]
                 tokenized_template_oti_texts = clip.tokenize(template_oti_texts, truncate=True).cuda()  # tokenize
                 
-                with torch.cuda.amp.autocast():
-                    template_oti_features = encode_with_pseudo_tokens(net.model, tokenized_template_oti_texts,
-                                                                    oti_pseudo_tokens)                                               
-                    cosine_loss = criterion(template_oti_features.cuda(), batch_im_features, criterion_target)
-                    oti_loss = cosine_loss
-            
-                # Backpropagate the loss
-                scaler.scale(oti_loss).backward()
+                if bs <= oti_chunk:
+                    with torch.cuda.amp.autocast():
+                        template_oti_features = encode_with_pseudo_tokens(net.model, tokenized_template_oti_texts,
+                                                                        oti_pseudo_tokens)                                               
+                        cosine_loss = criterion(template_oti_features.cuda(), batch_im_features, criterion_target)
+                        oti_loss = cosine_loss
+                    scaler.scale(oti_loss).backward()
+                else:
+                    # Exact gradient accumulation over micro-chunks to prevent >8GB VRAM paging
+                    for c_s in range(0, bs, oti_chunk):
+                        c_e = min(bs, c_s + oti_chunk)
+                        with torch.cuda.amp.autocast():
+                            oti_f_c = encode_with_pseudo_tokens(
+                                net.model,
+                                tokenized_template_oti_texts[c_s:c_e],
+                                oti_pseudo_tokens[c_s:c_e],
+                            )
+                            oti_loss_c = (1.0 - F.cosine_similarity(oti_f_c.cuda(), batch_im_features[c_s:c_e])).sum() / bs
+                        scaler.scale(oti_loss_c).backward()
                 scaler.step(optimizer)
                 scaler.update()
             
 
             with torch.no_grad():
-                template_oti_features = encode_with_pseudo_tokens(net.model, tokenized_template_oti_texts,
-                                                                        oti_pseudo_tokens)
+                if bs <= oti_chunk:
+                    template_oti_features = encode_with_pseudo_tokens(net.model, tokenized_template_oti_texts,
+                                                                            oti_pseudo_tokens)
+                else:
+                    oti_chunks = []
+                    for c_s in range(0, bs, oti_chunk):
+                        c_e = min(bs, c_s + oti_chunk)
+                        oti_chunks.append(
+                            encode_with_pseudo_tokens(
+                                net.model,
+                                tokenized_template_oti_texts[c_s:c_e],
+                                oti_pseudo_tokens[c_s:c_e],
+                            )
+                        )
+                    template_oti_features = torch.cat(oti_chunks, dim=0)
                 template_oti_features /= template_oti_features.norm(dim=-1, keepdim=True)    
 
                 ##### Inter-based extra negative text ######
@@ -312,47 +347,83 @@ class OneOodPromptDevelopPostprocessor(BasePostprocessor):
                     selected_new_text_features = template_oti_features[mask].detach().cpu()
                     tmp_feature_score = (can_cos_id - new_text_features[mask]).mean(dim=1)
                   
+                    prev_bank_len = self.bank.size(0)
                     combined_features = torch.cat([self.bank, selected_new_text_features], dim=0)
                     combined_scores = torch.cat([self.bank_scores, tmp_feature_score], dim=0)
 
-             
-                    sorted_scores, sorted_indices = torch.sort(combined_scores, descending=True)
-                    sorted_features = combined_features[sorted_indices]
+                    use_consensus = (
+                        self.dyn_consensus_k is not None
+                        and self.dyn_consensus_beta is not None
+                        and int(self.dyn_consensus_k) > 0
+                        and float(self.dyn_consensus_beta) != 0.0
+                        and combined_features.size(0) > self.extra_text_max_length
+                    )
+                    if use_consensus:
+                        sorted_indices = rank_dynamic_bank_with_consensus(
+                            combined_features,
+                            combined_scores,
+                            k=int(self.dyn_consensus_k),
+                            beta=float(self.dyn_consensus_beta),
+                        )
+                        sorted_scores = combined_scores[sorted_indices]
+                        sorted_features = combined_features[sorted_indices]
+                    else:
+                        sorted_scores, sorted_indices = torch.sort(combined_scores, descending=True)
+                        sorted_features = combined_features[sorted_indices]
 
                     self.bank = sorted_features.half()
                     self.bank_scores = sorted_scores.half()
                     self.extra_text_features = torch.cat((text_features.detach().cpu(),self.bank[:self.extra_text_max_length]),dim=0)
                     # print(self.extra_text_features.shape)
 
-                    output = logit_scale * image_features @ self.extra_text_features.cuda().t()  # batch * class.
-                    _, pred_in = torch.max(output[:, :class_num], dim=1)
+                    if self.dyn_self_score_mode != 'causal':
+                        output = logit_scale * image_features @ self.extra_text_features.cuda().t()  # batch * class.
+                        _, pred_in = torch.max(output[:, :class_num], dim=1)
 
-                    pos_logit = output[:, :class_num] ## B*C
-                    neg_logit = output[:, class_num:] ## B*total_neg_num
-                    drop = neg_logit.size(1) % self.group_num
-                    if drop > 0:
-                        neg_logit = neg_logit[:, :-drop]
-                    # print(neg_logit.shape)
+                        pos_logit = output[:, :class_num] ## B*C
+                        neg_logit = output[:, class_num:] ## B*total_neg_num
 
-                    if self.random_permute:
-                        # print('use random permute')
-                        SEED=0
-                        torch.manual_seed(SEED)
-                        torch.cuda.manual_seed(SEED)
-                        idx = torch.randperm(neg_logit.shape[1]).to(output.device)
-                        neg_logit = neg_logit.T ## total_neg_num*B
-                        # pdb.set_trace()
-                        neg_logit = neg_logit[idx].T.reshape(pos_logit.shape[0], self.group_num, -1).contiguous()
-                    else:
-                        neg_logit = neg_logit.reshape(pos_logit.shape[0], self.group_num, -1).contiguous()
-                    scores = []
-                    for i in range(self.group_num):
-                        full_sim = torch.cat([pos_logit, neg_logit[:, i, :]], dim=-1) 
-                        full_sim = full_sim.softmax(dim=-1)
-                        pos_score = full_sim[:, :pos_logit.shape[1]].sum(dim=-1)
-                        scores.append(pos_score.unsqueeze(-1))
-                    scores = torch.cat(scores, dim=-1)
-                    conf_in = scores.mean(dim=-1)
+                        if self.dyn_self_score_mode == 'mask_self' and mask.any():
+                            act_batch_idx = torch.nonzero(activate_indicator, as_tuple=False).squeeze(1).cpu()
+                            passing_batch_idx = act_batch_idx[mask]
+                            combined_origin = torch.cat([
+                                torch.full((prev_bank_len,), -1, dtype=torch.long),
+                                passing_batch_idx,
+                            ])
+                            active_origin = combined_origin[sorted_indices[:self.extra_text_max_length]]
+                            static_neg_num = text_features.size(0) - class_num
+                            self_slots = torch.nonzero(active_origin >= 0, as_tuple=False).squeeze(1)
+                            if self_slots.numel() > 0:
+                                neg_logit = neg_logit.clone()
+                                neg_logit[
+                                    active_origin[self_slots].to(neg_logit.device),
+                                    static_neg_num + self_slots.to(neg_logit.device),
+                                ] = float('-inf')
+
+                        drop = neg_logit.size(1) % self.group_num
+                        if drop > 0:
+                            neg_logit = neg_logit[:, :-drop]
+                        # print(neg_logit.shape)
+
+                        if self.random_permute:
+                            # print('use random permute')
+                            SEED=0
+                            torch.manual_seed(SEED)
+                            torch.cuda.manual_seed(SEED)
+                            idx = torch.randperm(neg_logit.shape[1]).to(output.device)
+                            neg_logit = neg_logit.T ## total_neg_num*B
+                            # pdb.set_trace()
+                            neg_logit = neg_logit[idx].T.reshape(pos_logit.shape[0], self.group_num, -1).contiguous()
+                        else:
+                            neg_logit = neg_logit.reshape(pos_logit.shape[0], self.group_num, -1).contiguous()
+                        scores = []
+                        for i in range(self.group_num):
+                            full_sim = torch.cat([pos_logit, neg_logit[:, i, :]], dim=-1) 
+                            full_sim = full_sim.softmax(dim=-1)
+                            pos_score = full_sim[:, :pos_logit.shape[1]].sum(dim=-1)
+                            scores.append(pos_score.unsqueeze(-1))
+                        scores = torch.cat(scores, dim=-1)
+                        conf_in = scores.mean(dim=-1)
 
 
         # max in prob - max out prob

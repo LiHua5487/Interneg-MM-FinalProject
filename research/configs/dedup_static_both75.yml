@@ -1,0 +1,4 @@
+network:
+  backbone:
+    dedup_tau_adj: 0.75
+    dedup_tau_noun: 0.75

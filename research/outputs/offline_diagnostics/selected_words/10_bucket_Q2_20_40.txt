@@ -1,0 +1,2000 @@
+adj	answering	adj.all
+adj	volumed	adj.all
+adj	ambivalent	adj.all
+adj	thirty-seventh	adj.all
+adj	scalene	adj.pert
+adj	unstudied	adj.all
+adj	chyliferous	adj.pert
+adj	unobservable	adj.all
+adj	unshapely	adj.all
+adj	unifacial	adj.all
+adj	persistent	adj.all
+adj	affectional	adj.all
+adj	prepared	adj.all
+adj	monozygotic	adj.pert
+adj	limpid	adj.all
+adj	drip-dry	adj.all
+adj	repudiative	adj.all
+adj	in gear	adj.all
+adj	parhelic	adj.pert
+adj	scentless	adj.all
+adj	ill-natured	adj.all
+adj	unrhythmical	adj.all
+adj	received	adj.all
+adj	toothlike	adj.all
+adj	cancellate	adj.all
+adj	pronominal	adj.pert
+adj	uncut	adj.all
+adj	shortish	adj.all
+adj	unperceptive	adj.all
+adj	ocellated	adj.pert
+adj	sharpened	adj.all
+adj	air-dried	adj.all
+adj	recriminative	adj.all
+adj	sententious	adj.all
+adj	unfattened	adj.all
+adj	populous	adj.all
+adj	veracious	adj.all
+adj	bestubbled	adj.all
+adj	unbeneficed	adj.all
+adj	blockading	adj.all
+adj	on-the-spot	adj.all
+adj	limbic	adj.pert
+adj	psychogenic	adj.all
+adj	dualistic	adj.pert
+adj	characterless	adj.all
+adj	improvised	adj.all
+adj	sixty-three	adj.all
+adj	squarish	adj.all
+adj	ritzy	adj.all
+adj	vegetative	adj.all
+adj	amethystine	adj.pert
+adj	acold	adj.all
+adj	unexcited	adj.all
+adj	undomesticated	adj.all
+adj	lined	adj.all
+adj	rustless	adj.all
+adj	untrained	adj.all
+adj	commutative	adj.all
+adj	[unbridgeable	adj.all
+adj	contractual	adj.pert
+adj	undeviating	adj.all
+adj	enigmatic	adj.all
+adj	high-grade	adj.all
+adj	unfavorable	adj.all
+adj	sepaloid	adj.pert
+adj	convinced	adj.all
+adj	nociceptive	adj.all
+adj	jangling	adj.all
+adj	rubbishy	adj.all
+adj	revertible	adj.all
+adj	geodetic	adj.pert
+adj	monosyllabic	adj.all
+adj	unwieldy	adj.all
+adj	lesser	adj.all
+adj	confounding	adj.all
+adj	[tusked	adj.all
+adj	capsulate	adj.all
+adj	penetrable	adj.all
+adj	new-made	adj.all
+adj	knocked-out	adj.all
+adj	residential	adj.pert
+adj	pentangular	adj.pert
+adj	interconnected	adj.all
+adj	sixty-six	adj.all
+adj	unclogged	adj.all
+adj	fan-leaved	adj.all
+adj	heady	adj.all
+adj	indrawn	adj.all
+adj	infelicitous	adj.all
+adj	unmeasured	adj.all
+adj	formulated	adj.all
+adj	self-renewing	adj.pert
+adj	courtly	adj.all
+adj	nonviable	adj.all
+adj	attested	adj.all
+adj	aflutter	adj.all
+adj	digressive	adj.all
+adj	perithelial	adj.pert
+adj	nonappointive	adj.all
+adj	free-thinking	adj.all
+adj	arranged	adj.all
+adj	dispassionate	adj.all
+adj	nonconscious	adj.all
+adj	biological	adj.pert
+adj	undisciplined	adj.all
+adj	nameless	adj.all
+adj	atrophic	adj.pert
+adj	uncrossed	adj.all
+adj	partible	adj.all
+adj	fetid	adj.all
+adj	probationary	adj.all
+adj	immobile	adj.all
+adj	ignoble	adj.all
+adj	unformed	adj.all
+adj	conscious	adj.all
+adj	indocile	adj.all
+adj	dutiful	adj.all
+adj	dustlike	adj.all
+adj	synoptic	adj.all
+adj	silver-green	adj.all
+adj	equipped	adj.all
+adj	voluble	adj.all
+adj	unorthodox	adj.all
+adj	packable	adj.pert
+adj	pythagorean	adj.pert
+adj	ailing	adj.all
+adj	flexuous	adj.all
+adj	meritorious	adj.all
+adj	narrow-minded	adj.all
+adj	desensitizing	adj.all
+adj	unvulcanized	adj.all
+adj	oaten	adj.pert
+adj	advantageous	adj.all
+adj	burdenless	adj.all
+adj	foot-shaped	adj.all
+adj	smothering	adj.all
+adj	conditioned	adj.all
+adj	three-dimensional	adj.all
+adj	glandular	adj.pert
+adj	introuvable	adj.all
+adj	ligneous	adj.all
+adj	three-pronged	adj.all
+adj	pragmatic	adj.pert
+adj	copacetic	adj.all
+adj	shifting	adj.all
+adj	chthonian	adj.all
+adj	identical	adj.all
+adj	absent	adj.all
+adj	weakened	adj.all
+adj	elaborate	adj.all
+adj	uninflected	adj.all
+adj	isolated	adj.all
+adj	christianly	adj.all
+adj	comparable to	adj.all
+adj	vivid	adj.all
+adj	undiagnosed	adj.all
+adj	congeneric	adj.pert
+adj	unpillared	adj.all
+adj	malodorous	adj.all
+adj	twenty-eighth	adj.all
+adj	self-assured	adj.all
+adj	anticoagulative	adj.pert
+adj	abrupt	adj.all
+adj	lucid	adj.all
+adj	onshore	adj.all
+adj	parapsychological	adj.all
+adj	unhurried	adj.all
+adj	unabashed	adj.all
+adj	anasarcous	adj.pert
+adj	terrestrial	adj.all
+adj	footsore	adj.all
+adj	anaphoric	adj.pert
+adj	dizygotic	adj.pert
+adj	bodiless	adj.all
+adj	introductory	adj.all
+adj	figured	adj.all
+adj	honeyed	adj.all
+adj	native-born	adj.all
+adj	unfilled	adj.ppl
+adj	admittable	adj.all
+adj	elegiac	adj.all
+adj	unstained	adj.all
+adj	phreatic	adj.pert
+adj	eyelike	adj.all
+adj	angered	adj.all
+adj	differentiable	adj.all
+adj	uncastrated	adj.all
+adj	red-brown	adj.all
+adj	ameliorating	adj.all
+adj	nonnomadic	adj.all
+adj	introvertish	adj.all
+adj	angular	adj.all
+adj	unconnected	adj.all
+adj	rust-colored	adj.all
+adj	pending	adj.all
+adj	accelerated	adj.all
+adj	gerundial	adj.pert
+adj	petitionary	adj.all
+adj	plugged	adj.ppl
+adj	low-grade	adj.all
+adj	heterometabolous	adj.all
+adj	contemporaneous	adj.all
+adj	[unmated	adj.all
+adj	dedifferentiated	adj.all
+adj	rhombohedral	adj.all
+adj	bell-bottomed	adj.all
+adj	topless	adj.all
+adj	unvoiced	adj.all
+adj	apprenticed	adj.all
+adj	commonplace	adj.all
+adj	ulcerative	adj.pert
+adj	intervening	adj.all
+adj	unary	adj.all
+adj	inauthentic	adj.all
+adj	undifferentiated	adj.all
+adj	unpermed	adj.all
+adj	custard-like	adj.pert
+adj	hepatotoxic	adj.all
+adj	one-year-old	adj.all
+adj	preliterate	adj.all
+adj	increasing monotonic	adj.all
+adj	pseudoscientific	adj.all
+adj	scrappy	adj.all
+adj	abscessed	adj.all
+adj	unsugared	adj.all
+adj	dehydrated	adj.all
+adj	chambered	adj.all
+adj	noneffervescent	adj.all
+adj	speakable	adj.all
+adj	on tap	adj.all
+adj	folksy	adj.all
+adj	unlaureled	adj.all
+adj	thirty-eighth	adj.all
+adj	disciplinary	adj.pert
+adj	full-bodied	adj.all
+adj	specialistic	adj.all
+adj	yokel-like	adj.all
+adj	hepatic	adj.pert
+adj	unenlightened	adj.all
+adj	chapleted	adj.all
+adj	overriding	adj.all
+adj	yearlong	adj.all
+adj	imprudent	adj.all
+adj	gingerly	adj.all
+adj	catechistic	adj.pert
+adj	avaricious	adj.all
+adj	combinatorial	adj.all
+adj	illative	adj.all
+adj	french-speaking	adj.all
+adj	wrongheaded	adj.all
+adj	self-forgetful	adj.all
+adj	alleviative	adj.all
+adj	burked	adj.all
+adj	acculturational	adj.pert
+adj	pentatonic	adj.pert
+adj	bedless	adj.all
+adj	amoristic	adj.pert
+adj	elect	adj.all
+adj	permeant	adj.all
+adj	thumbed	adj.all
+adj	amphitheatric	adj.pert
+adj	kindly	adj.all
+adj	saving	adj.all
+adj	individualistic	adj.all
+adj	vacant	adj.all
+adj	categorical	adj.pert
+adj	bladdery	adj.pert
+adj	churlish	adj.all
+adj	hellenic	adj.pert
+adj	northeastward	adj.all
+adj	enhanced	adj.all
+adj	nonpersonal	adj.all
+adj	sustainable	adj.pert
+adj	hyperfine	adj.all
+adj	goodly	adj.all
+adj	unstuck	adj.all
+adj	all-knowing	adj.all
+adj	outboard	adj.all
+adj	oracular	adj.pert
+adj	brown-speckled	adj.all
+adj	meiotic	adj.pert
+adj	overlarge	adj.all
+adj	shaped	adj.all
+adj	unarmed	adj.all
+adj	abdicable	adj.all
+adj	impermanent	adj.all
+adj	redolent	adj.all
+adj	enveloping	adj.all
+adj	daylong	adj.all
+adj	sealed	adj.all
+adj	apperceptive	adj.all
+noun	structural genomics	noun.cognition
+noun	otic ganglion	noun.body
+noun	reburying	noun.act
+noun	out-of-body experience	noun.event
+noun	dramatization	noun.act
+noun	wartime	noun.time
+noun	shirtfront	noun.artifact
+noun	hohhot	noun.location
+noun	lavishness	noun.attribute
+noun	bully pulpit	noun.act
+noun	ballast	noun.artifact
+noun	dwindling	noun.event
+noun	surgical contraception	noun.act
+noun	twinkle	noun.event
+noun	gauge	noun.artifact
+noun	thematic apperception test	noun.act
+noun	william iii	noun.person
+noun	proud flesh	noun.state
+noun	scandal	noun.communication
+noun	mellowing	noun.process
+noun	canebrake	noun.group
+noun	glauber's salt	noun.substance
+noun	sting	noun.act
+noun	disheartenment	noun.communication
+noun	curiousness	noun.cognition
+noun	shooting	noun.act
+noun	slinger	noun.person
+noun	trachoma	noun.state
+noun	heat of vaporization	noun.phenomenon
+noun	reversible	noun.artifact
+noun	spinning frame	noun.artifact
+noun	complementary angles	noun.shape
+noun	albuginea	noun.body
+noun	preemptor	noun.person
+noun	gold digger	noun.person
+noun	oliver	noun.person
+noun	relational database	noun.communication
+noun	snicker	noun.communication
+noun	chromatid	noun.body
+noun	natural order	noun.object
+noun	care	noun.act
+noun	affected role	noun.communication
+noun	clomiphene	noun.artifact
+noun	exfoliation	noun.phenomenon
+noun	lignin	noun.substance
+noun	tact	noun.attribute
+noun	slaveholder	noun.person
+noun	amplitude	noun.attribute
+noun	thickening	noun.act
+noun	pectin	noun.substance
+noun	calcium lactate	noun.substance
+noun	sense	noun.cognition
+noun	siberia	noun.location
+noun	jacking off	noun.act
+noun	distributor housing	noun.artifact
+noun	lethargy	noun.state
+noun	delphinus	noun.object
+noun	diethylstilbestrol	noun.substance
+noun	magnifier	noun.artifact
+noun	union representative	noun.person
+noun	telethermometer	noun.artifact
+noun	gala	noun.act
+noun	rollover	noun.act
+noun	natural immunity	noun.state
+noun	cambrian	noun.time
+noun	adverse opinion	noun.communication
+noun	adrenocorticotropic hormone	noun.body
+noun	sociologist	noun.person
+noun	upper limit	noun.location
+noun	pacifist	noun.person
+noun	antagonist	noun.artifact
+noun	buxaceae	noun.plant
+noun	menotti	noun.person
+noun	embryonal carcinoma	noun.state
+noun	ferrimagnetism	noun.phenomenon
+noun	brake band	noun.artifact
+noun	lygodium	noun.plant
+noun	squawk	noun.event
+noun	minesweeper	noun.artifact
+noun	male internal reproductive organ	noun.body
+noun	lamasery	noun.artifact
+noun	bromic acid	noun.substance
+noun	stratum	noun.cognition
+noun	franklin	noun.person
+noun	traineeship	noun.possession
+noun	circulatory failure	noun.state
+noun	body plethysmograph	noun.artifact
+noun	pattern	noun.cognition
+noun	mechanism	noun.act
+noun	copulative conjunction	noun.relation
+noun	waite	noun.person
+noun	witching	noun.act
+noun	market analysis	noun.act
+noun	chimariko	noun.communication
+noun	scrawler	noun.person
+noun	reaumur scale	noun.relation
+noun	sephardi	noun.person
+noun	metaproterenol	noun.artifact
+noun	additive inverse	noun.relation
+noun	cyclops	noun.person
+noun	godown	noun.artifact
+noun	modesty	noun.attribute
+noun	dragnet	noun.group
+noun	toff	noun.person
+noun	intercept	noun.cognition
+noun	damages	noun.possession
+noun	vocational program	noun.cognition
+noun	by-election	noun.act
+noun	silver screen	noun.communication
+noun	ozone	noun.substance
+noun	high-muck-a-muck	noun.person
+noun	beating	noun.act
+noun	scofflaw	noun.person
+noun	depravity	noun.act
+noun	nasofrontal vein	noun.body
+noun	box spring	noun.artifact
+noun	anhedonia	noun.state
+noun	hard right	noun.group
+noun	hot stuff	noun.attribute
+noun	hillel	noun.person
+noun	magnetization	noun.attribute
+noun	prebendary	noun.person
+noun	plunge	noun.event
+noun	eucarya	noun.plant
+noun	culdoscopy	noun.act
+noun	flyweight	noun.person
+noun	isolation	noun.act
+noun	webster	noun.person
+noun	sango	noun.communication
+noun	smack	noun.act
+noun	exoskeleton	noun.body
+noun	veterinary medicine	noun.cognition
+noun	monster	noun.person
+noun	gather	noun.act
+noun	tilt	noun.attribute
+noun	luciferin	noun.substance
+noun	spinal column	noun.body
+noun	dillenia	noun.plant
+noun	count noun	noun.communication
+noun	second nature	noun.act
+noun	ballistics	noun.cognition
+noun	wagonwright	noun.person
+noun	fingerprinting	noun.act
+noun	solid geometry	noun.cognition
+noun	mudra	noun.act
+noun	combined operation	noun.act
+noun	clement iii	noun.person
+noun	irreligionist	noun.person
+noun	lure	noun.attribute
+noun	incumbency	noun.act
+noun	subpoena duces tecum	noun.communication
+noun	banishment	noun.act
+noun	walloon	noun.communication
+noun	jacobs	noun.person
+noun	trickery	noun.act
+noun	effigy	noun.artifact
+noun	spark gap	noun.artifact
+noun	dias	noun.person
+noun	auditory agnosia	noun.state
+noun	phonetics	noun.cognition
+noun	holy roller	noun.person
+noun	woodcarving	noun.artifact
+noun	crecy	noun.act
+noun	legitimacy	noun.attribute
+noun	prey	noun.person
+noun	scratch	noun.attribute
+noun	committal service	noun.act
+noun	trekker	noun.person
+noun	graafian follicle	noun.body
+noun	middleton	noun.person
+noun	opacification	noun.process
+noun	cephalic vein	noun.body
+noun	crawford	noun.person
+noun	bruno	noun.person
+noun	omission	noun.act
+noun	maleate	noun.substance
+noun	orthochorea	noun.state
+noun	gueridon	noun.artifact
+noun	hair trigger	noun.artifact
+noun	haywood	noun.person
+noun	repertory	noun.artifact
+noun	tardiness	noun.attribute
+noun	lobar pneumonia	noun.state
+noun	aluminum chloride	noun.substance
+noun	private foundation	noun.group
+noun	lithium	noun.substance
+noun	clever dick	noun.person
+noun	daemon	noun.person
+noun	fart	noun.act
+noun	bill of lading	noun.communication
+noun	shiloh	noun.act
+noun	crammer	noun.communication
+noun	phenylbutazone	noun.artifact
+noun	nagami	noun.plant
+noun	mendacity	noun.attribute
+noun	gehenna	noun.cognition
+noun	zone	noun.body
+noun	cooling system	noun.artifact
+noun	shaft	noun.artifact
+noun	regent	noun.person
+noun	emulsion	noun.artifact
+noun	gossamer	noun.artifact
+noun	tort	noun.act
+noun	deipnosophist	noun.person
+noun	frown line	noun.shape
+noun	geb	noun.person
+noun	parathion	noun.substance
+noun	poke	noun.plant
+noun	brake	noun.artifact
+noun	columniation	noun.attribute
+noun	forward	noun.act
+noun	orthodoxy	noun.attribute
+noun	chewa	noun.person
+noun	cossack	noun.person
+noun	melancholic	noun.person
+noun	foremanship	noun.act
+noun	porosity	noun.attribute
+noun	exosphere	noun.object
+noun	human waste	noun.substance
+noun	crosstalk	noun.event
+noun	michaelmas	noun.time
+noun	ekman	noun.person
+noun	play	noun.act
+noun	carib wood	noun.plant
+noun	cycnoches	noun.plant
+noun	alloy	noun.substance
+noun	beats per minute	noun.time
+noun	hernia	noun.state
+noun	adjudication	noun.act
+noun	regina	noun.location
+noun	bligh	noun.person
+noun	prenanthes	noun.plant
+noun	hughes	noun.person
+noun	leonidas	noun.person
+noun	methyl salicylate	noun.substance
+noun	loneliness	noun.state
+noun	tenzing norgay	noun.person
+noun	manganate	noun.substance
+noun	counteroffensive	noun.act
+noun	polish	noun.attribute
+noun	surface	noun.artifact
+noun	iodine	noun.substance
+noun	lateral thinking	noun.cognition
+noun	immortality	noun.attribute
+noun	eskimo-aleut	noun.communication
+noun	retina	noun.body
+noun	glandular disease	noun.state
+noun	prologue	noun.communication
+noun	musa	noun.plant
+noun	diffusion	noun.event
+noun	mandela	noun.person
+noun	cheyenne	noun.communication
+noun	tobagonian	noun.person
+noun	cloth cap	noun.artifact
+noun	octoroon	noun.person
+noun	tecumseh	noun.person
+noun	sayeret matkal	noun.group
+noun	tempest	noun.phenomenon
+noun	treachery	noun.act
+noun	bad temper	noun.feeling
+noun	type	noun.artifact
+noun	yodeller	noun.person
+noun	mara	noun.person
+noun	exchangeability	noun.attribute
+noun	reset button	noun.artifact
+noun	jeremiad	noun.communication
+noun	cyclothymia	noun.state
+noun	illegitimacy	noun.attribute
+noun	contras	noun.group
+noun	power dive	noun.act
+noun	process	noun.Tops
+noun	seeded player	noun.person
+noun	colour supplement	noun.communication
+noun	conventionalization	noun.act
+noun	blow	noun.act
+noun	uplifting	noun.event
+noun	adenomegaly	noun.state
+noun	wells	noun.person
+noun	cotonou	noun.location
+noun	immunosuppressant	noun.artifact
+noun	gansu	noun.location
+noun	magnitude relation	noun.relation
+noun	conjunctiva	noun.body
+noun	salt rush	noun.plant
+noun	respiratory distress syndrome	noun.state
+noun	bondsman	noun.person
+noun	sag	noun.shape
+noun	credence	noun.cognition
+noun	henroost	noun.artifact
+noun	essex	noun.location
+noun	tin can	noun.artifact
+noun	suffocation	noun.act
+noun	rochambeau	noun.person
+noun	alimentary canal	noun.body
+noun	con	noun.communication
+noun	masher	noun.artifact
+noun	graft	noun.act
+noun	louis v	noun.person
+noun	pilate	noun.person
+noun	noise level	noun.attribute
+noun	color scheme	noun.group
+noun	corokia	noun.plant
+noun	materialism	noun.cognition
+noun	hypothetical imperative	noun.communication
+noun	stealth	noun.act
+noun	artifact	noun.Tops
+noun	weekend warrior	noun.person
+noun	epsilon toxin	noun.substance
+noun	dimwit	noun.person
+noun	presumption	noun.act
+noun	lamentations	noun.communication
+noun	ochs	noun.person
+noun	exercise device	noun.artifact
+noun	cardinality	noun.quantity
+noun	jerk	noun.act
+noun	soluble glass	noun.substance
+noun	vaginitis	noun.state
+noun	know-how	noun.cognition
+noun	saint johns	noun.object
+noun	septicemic plague	noun.state
+noun	immigrant	noun.person
+noun	botanical	noun.artifact
+noun	sete quedas	noun.object
+noun	marattiaceae	noun.plant
+noun	first offender	noun.person
+noun	open frame	noun.act
+noun	lippi	noun.person
+noun	low status	noun.state
+noun	french canadian	noun.person
+noun	barrister	noun.person
+noun	structural member	noun.artifact
+noun	salve	noun.act
+noun	failure	noun.act
+noun	great grandchild	noun.person
+noun	mustard gas	noun.substance
+noun	closure	noun.act
+noun	regulatory agency	noun.group
+noun	skin care	noun.act
+noun	regimen	noun.cognition
+noun	enucleation	noun.act
+noun	cross-question	noun.communication
+noun	liberian	noun.person
+noun	sharing	noun.act
+noun	streisand	noun.person
+noun	south american	noun.person
+noun	neurodermatitis	noun.state
+noun	bank failure	noun.state
+noun	black operation	noun.act
+noun	aposiopesis	noun.communication
+noun	baa	noun.event
+noun	postimpressionist	noun.person
+noun	complicatedness	noun.attribute
+noun	gametoecium	noun.plant
+noun	silicide	noun.substance
+noun	deflector	noun.artifact
+noun	somali	noun.communication
+noun	pardoner	noun.person
+noun	slammer	noun.person
+noun	honoring	noun.act
+noun	amyotrophic lateral sclerosis	noun.state
+noun	one-dimensional language	noun.communication
+noun	mediastinum	noun.body
+noun	letters testamentary	noun.communication
+noun	momism	noun.act
+noun	lubber's hole	noun.artifact
+noun	rh antibody	noun.substance
+noun	flavone	noun.substance
+noun	schizachyrium	noun.plant
+noun	conidium	noun.plant
+noun	crazy	noun.person
+noun	macarthur	noun.person
+noun	delicacy	noun.attribute
+noun	aristocrat	noun.person
+noun	hypertrophy	noun.state
+noun	dimness	noun.attribute
+noun	etiology	noun.cognition
+noun	druze	noun.person
+noun	menagerie	noun.artifact
+noun	shoal	noun.object
+noun	feeding	noun.act
+noun	marut	noun.person
+noun	cellulose triacetate	noun.substance
+noun	refrain	noun.communication
+noun	pore	noun.body
+noun	yamamoto	noun.person
+noun	jargoon	noun.substance
+noun	television equipment	noun.artifact
+noun	private line	noun.artifact
+noun	observer	noun.person
+noun	fluid	noun.substance
+noun	deviationism	noun.act
+noun	deafness	noun.state
+noun	mania	noun.motive
+noun	middle ear	noun.body
+noun	dumpiness	noun.attribute
+noun	trunk line	noun.artifact
+noun	x-axis	noun.cognition
+noun	ex-husband	noun.person
+noun	interoceptor	noun.body
+noun	bitterness	noun.attribute
+noun	ranvier's nodes	noun.body
+noun	lipectomy	noun.act
+noun	underdog	noun.person
+noun	lahu	noun.communication
+noun	miserliness	noun.attribute
+noun	east germanic	noun.communication
+noun	digitization	noun.cognition
+noun	undescended testis	noun.body
+noun	pitchfork	noun.artifact
+noun	distress	noun.act
+noun	case officer	noun.person
+noun	shirodkar's operation	noun.act
+noun	kinesiology	noun.cognition
+noun	protege	noun.person
+noun	wiggle	noun.act
+noun	firing line	noun.group
+noun	health hazard	noun.state
+noun	faint	noun.event
+noun	baldwin	noun.person
+noun	copying	noun.act
+noun	imprisonment	noun.act
+noun	gentianopsis	noun.plant
+noun	wilt	noun.act
+noun	collaboration	noun.act
+noun	resuscitation	noun.act
+noun	nesting place	noun.location
+noun	jobber	noun.person
+noun	periodic breathing	noun.act
+noun	corespondent	noun.person
+noun	caster	noun.artifact
+noun	isocrates	noun.person
+noun	hemeralopia	noun.state
+noun	differential	noun.attribute
+noun	notary	noun.person
+noun	smoothbark	noun.plant
+noun	paleornithology	noun.cognition
+noun	individual retirement account	noun.cognition
+noun	bit part	noun.cognition
+noun	anus	noun.body
+noun	acrobat	noun.person
+noun	ananias	noun.person
+noun	noma	noun.state
+noun	thread	noun.artifact
+noun	supertwister	noun.phenomenon
+noun	croatian	noun.person
+noun	opium	noun.artifact
+noun	fortieth	noun.relation
+noun	contemplation	noun.act
+noun	gaucher's disease	noun.state
+noun	workbasket	noun.artifact
+noun	automobile horn	noun.artifact
+noun	snot	noun.body
+noun	linux	noun.communication
+noun	leto	noun.person
+noun	troy pound	noun.quantity
+noun	lithium carbonate	noun.substance
+noun	charmer	noun.person
+noun	adam's needle	noun.plant
+noun	faberge	noun.person
+noun	custom	noun.act
+noun	shahadah	noun.cognition
+noun	drawl	noun.communication
+noun	nimby	noun.person
+noun	tripling	noun.process
+noun	kongo	noun.communication
+noun	graverobber	noun.person
+noun	closed-circuit television	noun.artifact
+noun	weakling	noun.person
+noun	garden tool	noun.artifact
+noun	hypoglycemic agent	noun.substance
+noun	telefilm	noun.communication
+noun	destroyer	noun.artifact
+noun	clone	noun.group
+noun	dry season	noun.time
+noun	bittersweet	noun.plant
+noun	mispronunciation	noun.communication
+noun	perimeter	noun.shape
+noun	seaborgium	noun.substance
+noun	forte	noun.artifact
+noun	jericho	noun.location
+noun	defiance	noun.act
+noun	graphic art	noun.artifact
+noun	nark	noun.person
+noun	atrazine	noun.substance
+noun	gigahertz	noun.time
+noun	rubiales	noun.plant
+noun	rusher	noun.person
+noun	ground loop	noun.event
+noun	irritability	noun.feeling
+noun	cytopenia	noun.state
+noun	solresol	noun.communication
+noun	usurpation	noun.act
+noun	psychomotor epilepsy	noun.state
+noun	studentship	noun.act
+noun	semicircle	noun.shape
+noun	pap	noun.communication
+noun	sheath	noun.artifact
+noun	algebraist	noun.person
+noun	markup	noun.communication
+noun	clonidine	noun.artifact
+noun	valuelessness	noun.attribute
+noun	quarter-century	noun.time
+noun	welfare work	noun.act
+noun	loki	noun.person
+noun	adobe	noun.artifact
+noun	kicksorter	noun.artifact
+noun	forced feeding	noun.act
+noun	vitalist	noun.person
+noun	o'brien	noun.person
+noun	angling	noun.act
+noun	easing	noun.act
+noun	quadruple	noun.cognition
+noun	catchall	noun.artifact
+noun	liquid air	noun.substance
+noun	occupational safety and health administration	noun.group
+noun	vigna	noun.plant
+noun	value	noun.attribute
+noun	monotheist	noun.person
+noun	photoelectric emission	noun.process
+noun	brahma	noun.person
+noun	mastalgia	noun.state
+noun	arthritis	noun.state
+noun	chronic renal failure	noun.state
+noun	iconoscope	noun.artifact
+noun	cultivator	noun.artifact
+noun	coral	noun.attribute
+noun	hydrobromic acid	noun.substance
+noun	sexual immorality	noun.act
+noun	caudal anesthesia	noun.state
+noun	dejection	noun.state
+noun	cavity	noun.body
+noun	lisp	noun.communication
+noun	training program	noun.cognition
+noun	napier's bones	noun.artifact
+noun	double time	noun.possession
+noun	wisp	noun.group
+noun	immoderation	noun.attribute
+noun	antares	noun.object
+noun	eleven-plus	noun.act
+noun	orthoptics	noun.act
+noun	sidewinder	noun.artifact
+noun	time constant	noun.relation
+noun	ponce	noun.person
+noun	ploce	noun.communication
+noun	stitch	noun.artifact
+noun	organic brain syndrome	noun.state
+noun	skeet	noun.act
+noun	bonnet	noun.artifact
+noun	greek	noun.communication
+noun	seventh	noun.communication
+noun	gold miner	noun.person
+noun	fineness	noun.attribute
+noun	divorcee	noun.person
+noun	handspike	noun.artifact
+noun	pandeism	noun.cognition
+noun	fantasist	noun.person
+noun	nonpartisan	noun.person
+noun	territorialization	noun.act
+noun	biochip	noun.artifact
+noun	hemizygos vein	noun.body
+noun	bilge well	noun.artifact
+noun	whiplash	noun.state
+noun	shannon	noun.person
+noun	wollaston	noun.person
+noun	niggard	noun.person
+noun	chump	noun.person
+noun	fathom	noun.quantity
+noun	res ipsa loquitur	noun.communication
+noun	hack	noun.artifact
+noun	source	noun.artifact
+noun	unenlightenment	noun.cognition
+noun	grainger	noun.person
+noun	set-back	noun.artifact
+noun	nicol prism	noun.artifact
+noun	clitoridectomy	noun.act
+noun	araucariaceae	noun.plant
+noun	sapindaceae	noun.plant
+noun	at home	noun.group
+noun	face recognition	noun.cognition
+noun	perspiration	noun.body
+noun	diaspora	noun.attribute
+noun	victimizer	noun.person
+noun	poison ash	noun.plant
+noun	backup	noun.artifact
+noun	anglo-american	noun.person
+noun	melodrama	noun.communication
+noun	periodic motion	noun.event
+noun	mary	noun.person
+noun	ion pump	noun.artifact
+noun	gratefulness	noun.feeling
+noun	convention	noun.act
+noun	dry-gulching	noun.act
+noun	casualty	noun.event
+noun	lion's foot	noun.plant
+noun	waddle	noun.act
+noun	penis	noun.body
+noun	conversion	noun.act
+noun	pesewa	noun.quantity
+noun	ebony	noun.plant
+noun	syncope	noun.communication
+noun	equivalent	noun.attribute
+noun	phase change	noun.process
+noun	hybrid	noun.cognition
+noun	lawrence	noun.location
+noun	cryophobia	noun.state
+noun	marginality	noun.attribute
+noun	spoor	noun.object
+noun	export	noun.artifact
+noun	catastrophic illness	noun.state
+noun	n-type semiconductor	noun.artifact
+noun	spellbinder	noun.person
+noun	dichloride	noun.substance
+noun	honours	noun.communication
+noun	hassle	noun.act
+noun	arming	noun.act
+noun	idyll	noun.event
+noun	tirich mir	noun.object
+noun	distribution channel	noun.act
+noun	bling	noun.artifact
+noun	sleaziness	noun.attribute
+noun	ophthalmectomy	noun.act
+noun	debs	noun.person
+noun	section eight	noun.act
+noun	neuralgia	noun.state
+noun	cercidiphyllum	noun.plant
+noun	ferritin	noun.substance
+noun	fob	noun.artifact
+noun	orderliness	noun.attribute
+noun	objectivity	noun.attribute
+noun	human genome project	noun.act
+noun	spasmolysis	noun.act
+noun	deviationist	noun.person
+noun	tuatha de danann	noun.person
+noun	misleader	noun.person
+noun	insubordination	noun.act
+noun	episcopacy	noun.group
+noun	revised version	noun.communication
+noun	echolocation	noun.act
+noun	dioxide	noun.substance
+noun	negative identification	noun.communication
+noun	milline	noun.quantity
+noun	upper respiratory tract	noun.body
+noun	loan	noun.possession
+noun	googolplex	noun.quantity
+noun	tramontane	noun.phenomenon
+noun	right-hand man	noun.person
+noun	microcosmic salt	noun.substance
+noun	psychosis	noun.state
+noun	spasm	noun.act
+noun	solitary pussytoes	noun.plant
+noun	age-related macular degeneration	noun.state
+noun	payoff	noun.possession
+noun	riser	noun.artifact
+noun	fundus	noun.body
+noun	staginess	noun.attribute
+noun	wove paper	noun.substance
+noun	surveillance	noun.act
+noun	fructose	noun.substance
+noun	program	noun.act
+noun	neuroethics	noun.cognition
+noun	commercial finance company	noun.group
+noun	brinell number	noun.quantity
+noun	plastics industry	noun.group
+noun	ancestry	noun.attribute
+noun	ethelred	noun.person
+noun	lethal gene	noun.body
+noun	carpel	noun.plant
+noun	montagu	noun.person
+noun	graphics	noun.artifact
+noun	mennonitism	noun.cognition
+noun	ductility	noun.attribute
+noun	imprint	noun.artifact
+noun	suppository	noun.artifact
+noun	meaningfulness	noun.attribute
+noun	verlaine	noun.person
+noun	techno	noun.communication
+noun	farthingale	noun.artifact
+noun	trend setting	noun.act
+noun	major fast day	noun.time
+noun	silicic acid	noun.substance
+noun	tamponade	noun.state
+noun	pod	noun.artifact
+noun	interpenetration	noun.act
+noun	crash landing	noun.act
+noun	narcotic	noun.artifact
+noun	richelieu	noun.person
+noun	tracker	noun.person
+noun	hitch	noun.act
+noun	duple time	noun.time
+noun	ebenaceae	noun.plant
+noun	demoniac	noun.person
+noun	cellulose tape	noun.artifact
+noun	old gold	noun.attribute
+noun	anglo-saxon	noun.person
+noun	consumer credit	noun.possession
+noun	waggery	noun.communication
+noun	lithuanian	noun.communication
+noun	acid-base indicator	noun.substance
+noun	active transport	noun.process
+noun	humanness	noun.attribute
+noun	miri	noun.communication
+noun	bereaved	noun.person
+noun	dislodgment	noun.act
+noun	dowager	noun.person
+noun	selaginellaceae	noun.plant
+noun	optical instrument	noun.artifact
+noun	widower	noun.person
+noun	stimulation	noun.act
+noun	verdict	noun.act
+noun	mismatch	noun.cognition
+noun	lust	noun.act
+noun	cat's-ear	noun.plant
+noun	extrados	noun.shape
+noun	immolation	noun.act
+noun	headdress	noun.artifact
+noun	symbolatry	noun.act
+noun	viscosity	noun.attribute
+noun	amended return	noun.communication
+noun	cue ball	noun.artifact
+noun	ease	noun.attribute
+noun	blasting cap	noun.artifact
+noun	roble	noun.plant
+noun	pointillism	noun.artifact
+noun	taurine	noun.substance
+noun	listed security	noun.possession
+noun	impeccability	noun.attribute
+noun	shaggymane	noun.plant
+noun	rip	noun.event
+noun	debut	noun.communication
+noun	mossad	noun.group
+noun	centesimo	noun.quantity
+noun	carving	noun.act
+noun	mckinley	noun.object
+noun	dust contamination	noun.act
+noun	sob	noun.act
+noun	burgess	noun.person
+noun	jejunostomy	noun.act
+noun	compulsory process	noun.attribute
+noun	briarwood	noun.plant
+noun	collins	noun.person
+noun	chokehold	noun.act
+noun	casing	noun.artifact
+noun	carver	noun.person
+noun	omen	noun.event
+noun	reid	noun.person
+noun	fortune hunter	noun.person
+noun	machinery	noun.artifact
+noun	sos	noun.communication
+noun	gooseneck	noun.shape
+noun	covariance	noun.cognition
+noun	infectious agent	noun.object
+noun	convener	noun.person
+noun	coffer	noun.artifact
+noun	ptyalism	noun.process
+noun	erica	noun.plant
+noun	peroneus	noun.body
+noun	redskin	noun.person
+noun	banning-order	noun.communication
+noun	governor's plum	noun.plant
+noun	sulk	noun.feeling
+noun	fingermark	noun.attribute
+noun	master	noun.artifact
+noun	parameter	noun.cognition
+noun	muzzler	noun.person
+noun	tobramycin	noun.artifact
+noun	sentience	noun.attribute
+noun	stead	noun.act
+noun	inner resource	noun.attribute
+noun	leu	noun.quantity
+noun	tracheitis	noun.state
+noun	shoji	noun.artifact
+noun	psychotic depression	noun.state
+noun	mayoralty	noun.act
+noun	complicity	noun.state
+noun	baht	noun.quantity
+noun	nosebag	noun.artifact
+noun	richard iii	noun.person
+noun	flagellation	noun.act
+noun	settling	noun.event
+noun	hyperion	noun.person
+noun	centime	noun.quantity
+noun	beta iron	noun.substance
+noun	iphigenia	noun.person
+noun	acid head	noun.person
+noun	first trimester	noun.time
+noun	pointillist	noun.person
+noun	cursor	noun.artifact
+noun	blitz	noun.act
+noun	safebreaker	noun.person
+noun	company	noun.group
+noun	julian	noun.person
+noun	wernicke's area	noun.body
+noun	protectionist	noun.person
+noun	gastric lavage	noun.act
+noun	favor	noun.act
+noun	triangularity	noun.attribute
+noun	addict	noun.person
+noun	densitometry	noun.act
+noun	dare	noun.communication
+noun	four-part harmony	noun.communication
+noun	root cap	noun.plant
+noun	motor nerve	noun.body
+noun	comb-out	noun.act
+noun	ptolemy	noun.group
+noun	tumefaction	noun.process
+noun	grass roots	noun.group
+noun	oxidation-reduction	noun.process
+noun	brass monkey	noun.artifact
+noun	abukir	noun.object
+noun	aneurysm	noun.state
+noun	penology	noun.cognition
+noun	show time	noun.time
+noun	balance-of-payments problem	noun.state
+noun	fibrous tissue	noun.body
+noun	barthelme	noun.person
+noun	metallic element	noun.substance
+noun	iodoprotein	noun.substance
+noun	brain death	noun.phenomenon
+noun	stocktake	noun.act
+noun	tours	noun.location
+noun	puritan	noun.person
+noun	goliath	noun.person
+noun	afterbirth	noun.body
+noun	general delivery	noun.group
+noun	genus pecopteris	noun.plant
+noun	phalangitis	noun.state
+noun	oilman	noun.person
+noun	debit side	noun.possession
+noun	sexual love	noun.act
+noun	malto	noun.communication
+noun	genetic disease	noun.state
+noun	zodiac	noun.artifact
+noun	oral	noun.communication
+noun	needle blight	noun.state
+noun	zukerman	noun.person
+noun	biu-mandara	noun.communication
+noun	costa rican	noun.person
+noun	tlingit	noun.communication
+noun	fetishist	noun.person
+noun	transformation	noun.act
+noun	transparency	noun.attribute
+noun	customer agent	noun.person
+noun	improvisation	noun.act
+noun	dhobi itch	noun.state
+noun	boodle	noun.possession
+noun	spear	noun.artifact
+noun	phase	noun.attribute
+noun	miscalculation	noun.act
+noun	midas touch	noun.attribute
+noun	rest	noun.act
+noun	shielding	noun.act
+noun	diana	noun.person
+noun	free association	noun.cognition
+noun	housing	noun.artifact
+noun	mulatto	noun.person
+noun	briber	noun.person
+noun	dye-works	noun.artifact
+noun	back matter	noun.communication
+noun	pupil	noun.body
+noun	aide	noun.person
+noun	series	noun.cognition
+noun	handrest	noun.artifact
+noun	mineral deficiency	noun.state
+noun	haydn	noun.communication
+noun	tactical intelligence	noun.act
+noun	cartouche	noun.artifact
+noun	dash	noun.act
+noun	dictate	noun.cognition
+noun	parallel operation	noun.process
+noun	strife	noun.act
+noun	slagheap	noun.group
+noun	cipher	noun.communication
+noun	foot	noun.act
+noun	genotype	noun.attribute
+noun	kook	noun.person
+noun	innocent viii	noun.person
+noun	upturn	noun.act
+noun	healthfulness	noun.attribute
+noun	work of art	noun.artifact
+noun	necessity	noun.object
+noun	target acquisition system	noun.artifact
+noun	trojan	noun.communication
+noun	sociobiology	noun.cognition
+noun	implication	noun.communication
+noun	semantic relation	noun.relation
+noun	inflammatory disease	noun.state
+noun	unconscientiousness	noun.attribute
+noun	net	noun.artifact
+noun	bellyful	noun.attribute
+noun	briar	noun.artifact
+noun	flattery	noun.communication
+noun	fail-safe	noun.artifact
+noun	matchweed	noun.plant
+noun	fifty percent	noun.quantity
+noun	sita	noun.person
+noun	rugged individualism	noun.cognition
+noun	introversion	noun.attribute
+noun	acervulus	noun.plant
+noun	deathblow	noun.act
+noun	contraindication	noun.communication
+noun	hypothesis	noun.cognition
+noun	sound film	noun.artifact
+noun	gapped scale	noun.communication
+noun	infiniteness	noun.attribute
+noun	liston	noun.person
+noun	playboy	noun.person
+noun	chinaman	noun.act
+noun	lepiotaceae	noun.plant
+noun	company union	noun.group
+noun	spontaneity	noun.attribute
+noun	saint martin	noun.location
+noun	holy ghost	noun.person
+noun	short-staple cotton	noun.substance
+noun	ague root	noun.plant
+noun	kinetic theory	noun.cognition
+noun	exporting	noun.act
+noun	telephone jack	noun.artifact
+noun	jacquard	noun.artifact
+noun	inanity	noun.attribute
+noun	dysphagia	noun.state
+noun	patent and trademark office database	noun.group
+noun	epidemiologist	noun.person
+noun	vesey	noun.person
+noun	vellum	noun.substance
+noun	give	noun.attribute
+noun	ricochet	noun.event
+noun	peacekeeping	noun.act
+noun	ball cartridge	noun.artifact
+noun	partitive	noun.communication
+noun	british crown	noun.communication
+noun	fatso	noun.person
+noun	thalamus	noun.body
+noun	ezekiel	noun.communication
+noun	spot price	noun.possession
+noun	dinka	noun.communication
+noun	spastic bladder	noun.state
+noun	keokuk	noun.person
+noun	femtosecond	noun.time
+noun	penelope	noun.person
+noun	tiller	noun.artifact
+noun	bluestocking	noun.person
+noun	angiopteris	noun.plant
+noun	nonsocial infection	noun.state
+noun	megalomaniac	noun.person
+noun	zero tolerance	noun.cognition
+noun	home banking	noun.act
+noun	linstock	noun.artifact
+noun	darling	noun.object
+noun	surface lift	noun.artifact
+noun	superior rectus muscle	noun.body
+noun	pleurisy	noun.state
+noun	invertase	noun.substance
+noun	verbal intelligence	noun.cognition
+noun	troy	noun.location
+noun	kesey	noun.person
+noun	undoer	noun.person
+noun	kendall test	noun.cognition
+noun	varnish	noun.artifact
+noun	attrition rate	noun.time
+noun	hatefulness	noun.attribute
+noun	hemianopia	noun.state
+noun	nyx	noun.person
+noun	object language	noun.communication
+noun	hypnotic trance	noun.cognition
+noun	large integer	noun.quantity
+noun	grainy club	noun.plant
+noun	galena	noun.substance
+noun	procaine	noun.artifact
+noun	sandbagger	noun.person
+noun	chirp	noun.event
+noun	mine detector	noun.artifact
+noun	food additive	noun.artifact
+noun	camera lens	noun.artifact
+noun	hamamelidanthum	noun.plant
+noun	civil action	noun.act
+noun	cholic acid	noun.substance
+noun	spiracle	noun.body
+noun	transient ischemic attack	noun.state
+noun	greeting	noun.communication
+noun	piece of cloth	noun.artifact
+noun	snuffler	noun.person
+noun	cameo	noun.artifact
+noun	noble cane	noun.plant
+noun	deathrate	noun.time
+noun	equilibrium constant	noun.quantity
+noun	beveridge	noun.person
+noun	wrongdoing	noun.act
+noun	cataloger	noun.person
+noun	indian red	noun.attribute
+noun	belshazzar	noun.person
+noun	guinean franc	noun.quantity
+noun	vibrator	noun.artifact
+noun	senility	noun.attribute
+noun	square nut	noun.artifact
+noun	scab	noun.body
+noun	spore	noun.plant
+noun	titian	noun.person
+noun	precognition	noun.communication
+noun	galician	noun.communication
+noun	gulu	noun.location
+noun	small businessman	noun.person
+noun	old faithful	noun.object
+noun	catullus	noun.person
+noun	incisor	noun.body
+noun	inauspiciousness	noun.attribute
+noun	oxyacid	noun.substance
+noun	norris	noun.person
+noun	nota bene	noun.communication
+noun	homonymy	noun.relation
+noun	preemptive bid	noun.communication
+noun	statutory offense	noun.act
+noun	trespass de bonis asportatis	noun.act
+noun	reinsurance	noun.possession
+noun	inside job	noun.act
+noun	disposal	noun.act
+noun	partaker	noun.person
+noun	tyler	noun.location
+noun	viricide	noun.substance
+noun	delibes	noun.person
+noun	adagio	noun.act
+noun	habitual abortion	noun.act
+noun	coxcomb	noun.person
+noun	honduras	noun.location
+noun	invasion of privacy	noun.act
+noun	directivity	noun.attribute
+noun	midst	noun.location
+noun	placeholder	noun.communication
+noun	iambic	noun.communication
+noun	antiphony	noun.communication
+noun	over	noun.time
+noun	paleolithic age	noun.time
+noun	determination	noun.act
+noun	patrol	noun.act
+noun	reagin	noun.substance
+noun	share	noun.possession
+noun	neoconservative	noun.person
+noun	morus	noun.plant
+noun	otology	noun.cognition
+noun	ides	noun.time
+noun	discoloration	noun.act
+noun	simpleton	noun.person
+noun	solid angle	noun.shape
+noun	finger-pointing	noun.communication
+noun	yale	noun.person
+noun	sight gag	noun.communication
+noun	telegraphy	noun.communication
+noun	warburg	noun.person
+noun	feather	noun.act
+noun	dotted line	noun.communication
+noun	standard and poor's	noun.communication
+noun	ampere-hour	noun.quantity
+noun	posttraumatic epilepsy	noun.state
+noun	witness	noun.communication
+noun	isomerization	noun.event
+noun	clifford trust	noun.possession
+noun	blackjack	noun.act
+noun	neckwear	noun.artifact
+noun	smell	noun.act
+noun	sixtus iv	noun.person
+noun	analects	noun.communication
+noun	hematochezia	noun.process
+noun	geomancer	noun.person
+noun	coverage	noun.attribute
+noun	black comedy	noun.communication
+noun	jack-in-the-box	noun.artifact
+noun	pruner	noun.artifact
+noun	seismology	noun.cognition
+noun	pique	noun.artifact
+noun	heckler	noun.person
+noun	supernaturalism	noun.attribute
+noun	glanders	noun.state
+noun	pageant	noun.act
+noun	grisaille	noun.artifact
+noun	monogenic disorder	noun.state
+noun	frazzle	noun.state
+noun	camus	noun.person
+noun	orthoscope	noun.artifact
+noun	concave polygon	noun.shape
+noun	racemic acid	noun.substance
+noun	physic nut	noun.plant
+noun	light arm	noun.artifact
+noun	adhesive tape	noun.artifact
+noun	diatomaceous earth	noun.substance
+noun	interstitial pneumonia	noun.state
+noun	sorcery	noun.cognition
+noun	controversy	noun.communication
+noun	vicia	noun.plant
+noun	cubic millimeter	noun.quantity
+noun	reentrant polygon	noun.shape
+noun	aquitaine	noun.location
+noun	pia	noun.plant
+noun	checkmate	noun.act
+noun	norfolk	noun.location
+noun	kent	noun.location
+noun	prothrombinase	noun.substance
+noun	pyrometer	noun.artifact
+noun	thucydides	noun.person
+noun	surrealism	noun.group
+noun	cruelty	noun.act
+noun	porte	noun.group
+noun	probabilism	noun.cognition
+noun	uncreativeness	noun.cognition
+noun	amerindian	noun.person
+noun	goldman	noun.person
+noun	coefficient	noun.quantity
+noun	hound's-tongue	noun.plant
+noun	levant cotton	noun.plant
+noun	kuhn	noun.person
+noun	humiliation	noun.act
+noun	rupert	noun.person
+noun	pit of the stomach	noun.body
+noun	misopedia	noun.feeling
+noun	extremely low frequency	noun.attribute
+noun	wreckage	noun.artifact
+noun	gulp	noun.act
+noun	recollection	noun.cognition
+noun	shot metal	noun.substance
+noun	dicksonia	noun.plant
+noun	breach of trust	noun.act
+noun	tenant	noun.person
+noun	housemother	noun.person
+noun	septuagenarian	noun.person
+noun	jugular	noun.attribute
+noun	clip artist	noun.person
+noun	pearl	noun.possession
+noun	onslaught	noun.event
+noun	south by west	noun.relation
+noun	merrymaking	noun.act
+noun	memorizer	noun.person
+noun	facer	noun.cognition
+noun	spiral	noun.act
+noun	kellogg	noun.person
+noun	shiksa	noun.person
+noun	vogue	noun.cognition
+noun	flatulence	noun.state
+noun	hypersecretion	noun.process
+noun	keaton	noun.person
+noun	sitwell	noun.person
+noun	paganini	noun.person
+noun	folk art	noun.artifact
+noun	parenchyma	noun.body
+noun	irritable bowel syndrome	noun.state
+noun	swish	noun.event
+noun	carom	noun.act
+noun	olympiad	noun.time
+noun	cadenza	noun.communication
+noun	dishonesty	noun.act
+noun	concerto grosso	noun.communication
+noun	advocate	noun.person
+noun	christ's-thorn	noun.plant
+noun	bijugate leaf	noun.plant
+noun	visual purple	noun.substance
+noun	lost cause	noun.act
+noun	satang	noun.quantity
+noun	combination in restraint of trade	noun.group
+noun	seepage	noun.event
+noun	skepful	noun.quantity
+noun	zeroth law of thermodynamics	noun.cognition
+noun	laurasia	noun.object
+noun	spot check	noun.act
+noun	mechanical mixture	noun.substance
+noun	haute couture	noun.cognition
+noun	familial hypercholesterolemia	noun.state
+noun	liliales	noun.plant
+noun	unction	noun.act
+noun	cadet	noun.person
+noun	outlier	noun.cognition
+noun	antheropeas	noun.plant
+noun	coadjutor	noun.person
+noun	aeolian	noun.group
+noun	pavlov	noun.person
+noun	spinoza	noun.person
+noun	millenary	noun.quantity
+noun	native speaker	noun.person
+noun	thirtieth	noun.relation
+noun	inca	noun.group
+noun	channels	noun.communication
+noun	futtock shroud	noun.artifact
+noun	berkshire	noun.location
+noun	linsey-woolsey	noun.artifact
+noun	regard	noun.communication
+noun	hazardia	noun.plant
+noun	lithography	noun.act
+noun	respighi	noun.person
+noun	muller	noun.artifact
+noun	radioprotection	noun.state
+noun	comfortableness	noun.feeling
+noun	puissance	noun.attribute
+noun	love-in-winter	noun.plant
+noun	equilibrium	noun.cognition
+noun	motley	noun.artifact
+noun	convert	noun.person
+noun	biographer	noun.person
+noun	eugene	noun.location
+noun	revelation	noun.cognition
+noun	kissinger	noun.person
+noun	heat ray	noun.phenomenon
+noun	grecian	noun.person
+noun	generalship	noun.act
+noun	entrapment	noun.act
+noun	blogger	noun.person
+noun	criminologist	noun.person
+noun	donizetti	noun.person
+noun	akinetic epilepsy	noun.state
+noun	federal	noun.person
+noun	antihero	noun.person
+noun	procyon	noun.object
+noun	anagnost	noun.person
+noun	best	noun.act
+noun	patrimony	noun.possession
+noun	anterior synechia	noun.state
+noun	consumer	noun.person
+noun	clout nail	noun.artifact
+noun	quadrilateral	noun.shape
+noun	actiniopteris	noun.plant
+noun	los alamos	noun.location
+noun	adams	noun.object
+noun	craze	noun.attribute
+noun	blinks	noun.plant
+noun	cable	noun.artifact
+noun	semivowel	noun.communication
+noun	jamesonia	noun.plant
+noun	lambda	noun.body
+noun	whole rest	noun.communication
+noun	shiah	noun.group
+noun	tektite	noun.substance
+noun	silicosis	noun.state
+noun	logical positivist	noun.person
+noun	dos	noun.communication
+noun	context	noun.communication
+noun	applewood	noun.plant
+noun	hyperbaton	noun.communication
+noun	gambler	noun.person
+noun	sumo	noun.act
+noun	speaking tube	noun.artifact
+noun	insecticide	noun.substance
+noun	latitude	noun.attribute
+noun	phase-out	noun.act
+noun	cold rubber	noun.substance
+noun	right-hander	noun.person
+noun	tonic solfa	noun.communication
+noun	warhorse	noun.artifact
+noun	confidential adviser-advisee relation	noun.relation
+noun	bdellium	noun.substance
+noun	coefficient of friction	noun.quantity
+noun	virginian stock	noun.plant
+noun	aeschylus	noun.person
+noun	mingling	noun.act
+noun	vagueness	noun.attribute
+noun	stink bomb	noun.artifact
+noun	nyamwezi	noun.communication
+noun	kinanesthesia	noun.cognition
+noun	hiawatha	noun.person
+noun	one-sixth	noun.quantity
+noun	phillyrea	noun.plant
+noun	methane series	noun.substance
+noun	seasonal adjustment	noun.possession
+noun	breadth	noun.cognition
+noun	sadist	noun.person
+noun	anger	noun.feeling
+noun	lowell	noun.person
+noun	malpractice insurance	noun.possession
+noun	infatuation	noun.cognition
+noun	gawker	noun.person
+noun	alibi	noun.communication
+noun	chancellorship	noun.act
+noun	grapeshot	noun.artifact
+noun	framing	noun.act
+noun	tandem	noun.attribute
+noun	ring	noun.artifact
+noun	flame-out	noun.event
+noun	esteem	noun.state
+noun	rescuer	noun.person
+noun	phonetician	noun.person
+noun	bragg	noun.person
+noun	elective course	noun.act
+noun	cavendish	noun.person
+noun	auxiliary operation	noun.process
+noun	fixed-point number	noun.quantity
+noun	musical perception	noun.cognition
+noun	nobel prize	noun.communication
+noun	taka	noun.quantity
+noun	worthlessness	noun.attribute
+noun	tyrocidine	noun.artifact
+noun	verwoerd	noun.person
+noun	sao goncalo	noun.location
+noun	mound builder	noun.person
+noun	keratoscope	noun.artifact
+noun	mauler	noun.person
+noun	natural logarithm	noun.communication
+noun	frame buffer	noun.artifact
+noun	zygoma	noun.body
+noun	yodeling	noun.act
+noun	leone	noun.quantity
+noun	gnetales	noun.plant
+noun	higher cognitive process	noun.cognition
+noun	blephilia	noun.plant
+noun	spying	noun.act
+noun	silver solder	noun.substance
+noun	running away	noun.act
+noun	latency stage	noun.time
+noun	falsetto	noun.attribute
+noun	iron	noun.artifact
+noun	magical ability	noun.attribute
+noun	allergology	noun.cognition
+noun	efficacy	noun.attribute
+noun	paramagnetism	noun.phenomenon
+noun	ostryopsis	noun.plant
+noun	atonement	noun.possession
+noun	fringe benefit	noun.possession
+noun	heavier-than-air craft	noun.artifact
+noun	georgia	noun.location
+noun	test bed	noun.artifact
+noun	dwarf	noun.Tops
+noun	telephone system	noun.artifact
+noun	tallow	noun.substance
+noun	gold	noun.attribute
+noun	conspicuousness	noun.attribute
+noun	peasantry	noun.group
+noun	souring	noun.process
+noun	american	noun.person
+noun	bargaining chip	noun.attribute
+noun	prednisone	noun.substance
+noun	fallaciousness	noun.attribute
+noun	magistrate	noun.person
+noun	insurance claim	noun.act
+noun	rappel	noun.act
+noun	chronic glossitis	noun.state
+noun	strange particle	noun.object
+noun	conscientiousness	noun.attribute
+noun	horror	noun.artifact
+noun	lady-in-waiting	noun.person
+noun	ignition	noun.act
+noun	splenectomy	noun.act
+noun	whit-tuesday	noun.time
+noun	dogtooth	noun.artifact
+noun	bye	noun.communication
+noun	prevailing party	noun.person
+noun	abstractness	noun.attribute
+noun	time	noun.Tops
+noun	duncan	noun.person
+noun	certitude	noun.cognition
+noun	spur	noun.artifact
+noun	oil paint	noun.artifact
+noun	iodocompound	noun.substance
+noun	mediatrix	noun.person
+noun	dynamical system	noun.cognition
+noun	stock-in-trade	noun.artifact
+noun	arquebus	noun.artifact
+noun	trusty	noun.person
+noun	mock-heroic	noun.communication
+noun	headpiece	noun.artifact
+noun	orpine	noun.plant
+noun	patch	noun.artifact
+noun	muggee	noun.person
+noun	mackle	noun.communication
+noun	dilleniid dicot genus	noun.plant
+noun	controlled substance	noun.artifact
+noun	air hole	noun.artifact
+noun	tellurium	noun.substance
+noun	polonaise	noun.artifact
+noun	hormone	noun.body
+noun	schlepper	noun.person
+noun	nice	noun.location
+noun	picket	noun.act
+noun	y-axis	noun.cognition
+noun	bacterial toxin	noun.substance
+noun	twentieth century	noun.time
+noun	flaccid bladder	noun.state
+noun	no-par-value stock	noun.possession
+noun	heavy hitter	noun.person
+noun	norman	noun.person
+noun	leg	noun.act
+noun	licensee	noun.person
+noun	induction	noun.act
+noun	pilgrim's progress	noun.communication
+noun	plowshare	noun.artifact
+noun	vitiation	noun.act
+noun	confutation	noun.cognition
+noun	supremacism	noun.cognition
+noun	irrational motive	noun.motive
+noun	waxycap	noun.plant
+noun	upsetter	noun.person
+noun	cleanthes	noun.person
+noun	abomination	noun.act
+noun	peruvian	noun.person
+noun	urania	noun.person
+noun	ways and means	noun.possession
+noun	melville	noun.person
+noun	wailing	noun.act
+noun	preceptorship	noun.act
+noun	clapper	noun.artifact
+noun	reinforcing stimulus	noun.cognition
+noun	sleep terror disorder	noun.state
+noun	sacral vein	noun.body
+noun	artois	noun.location
+noun	abdominal	noun.body
+noun	snap roll	noun.act
+noun	involvement	noun.relation
+noun	acorn tube	noun.artifact
+noun	rod	noun.artifact
+noun	rocker	noun.artifact
+noun	eleventh	noun.relation
+noun	sabbat	noun.group
+noun	mover	noun.group
+noun	exposure	noun.act
+noun	data conversion	noun.cognition
+noun	subdivider	noun.person
+noun	monotony	noun.attribute
+noun	meanie	noun.person
+noun	tonegawa susumu	noun.person
+noun	tour	noun.act
+noun	chronic obstructive pulmonary disease	noun.state
+noun	output file	noun.communication
+noun	brownian movement	noun.phenomenon
+noun	bank-depositor relation	noun.relation
+noun	rawness	noun.state
+noun	self-improvement	noun.act
+noun	idleness	noun.act
+noun	goldmine	noun.artifact
+noun	nidulariaceae	noun.plant
+noun	o'flaherty	noun.person
+noun	johns	noun.person
+noun	fret	noun.artifact
+noun	walkover	noun.act
+noun	obsoleteness	noun.attribute
+noun	cellulose acetate	noun.substance
+noun	thanks	noun.act
+noun	thrombolytic therapy	noun.act
+noun	null set	noun.group
+noun	vagina	noun.body
+noun	tuning	noun.act
+noun	basic training	noun.act
+noun	scribble	noun.artifact
+noun	overhang	noun.artifact
+noun	carina fornicis	noun.body
+noun	strength	noun.attribute
+noun	triplet code	noun.group
+noun	tums	noun.substance
+noun	macon	noun.location
+noun	indurated clay	noun.substance
+noun	participle	noun.communication
+noun	psychosomatic disorder	noun.state
+noun	deoxythymidine	noun.substance
+noun	naturalization	noun.act
+noun	stile	noun.artifact
+noun	deconstructivism	noun.group
+noun	western	noun.communication
+noun	earth-received time	noun.time
+noun	vassal	noun.person
+noun	subnormality	noun.state
+noun	phonophobia	noun.state
+noun	zealot	noun.person
+noun	colostomy	noun.act
+noun	pronator	noun.body
+noun	death instinct	noun.motive
+noun	patriarch	noun.person
+noun	alternative energy	noun.phenomenon
+noun	chime	noun.artifact
+noun	papist	noun.person
+noun	law of diminishing returns	noun.cognition
+noun	harlequin	noun.person
+noun	renal colic	noun.state
+noun	terce	noun.time
+noun	spanker	noun.artifact
+noun	quadrangular prism	noun.shape
+noun	abstractionist	noun.person
+noun	hoary alison	noun.plant
+noun	metallized dye	noun.substance
+noun	norman-french	noun.communication
+noun	clinton	noun.location
+noun	neuropil	noun.body
+noun	sorter	noun.artifact
+noun	hydrazo group	noun.substance
+noun	molt	noun.process
+noun	ampulla	noun.artifact
+noun	fly in the ointment	noun.attribute
+noun	lactase	noun.substance
+noun	social group	noun.group
+noun	tiddlywinks	noun.act
+noun	eczema vaccinatum	noun.state
+noun	breeder	noun.person
+noun	saver	noun.person
+noun	pick	noun.act
+noun	convexity	noun.attribute
+noun	ukase	noun.communication
+noun	composure	noun.attribute
+noun	joiner	noun.person
+noun	nonprofit organization	noun.act
+noun	lymph vessel	noun.body
+noun	brokerage	noun.group
+noun	o'casey	noun.person
+noun	parochialism	noun.cognition
+noun	edo	noun.person
+noun	velleity	noun.cognition
+noun	highjacker	noun.person
+noun	coefficient of elasticity	noun.quantity
+noun	soliton	noun.event
+noun	travel allowance	noun.possession
+noun	neutral	noun.person
+noun	danger zone	noun.location
+noun	bartholin's gland	noun.body
+noun	reclassification	noun.act
+noun	mesoamerican	noun.person
+noun	penicillin g	noun.artifact
+noun	prime factor	noun.quantity
+noun	absolute threshold	noun.cognition
+noun	intercostal vein	noun.body
+noun	masonite	noun.artifact
+noun	cardiopulmonary exercise	noun.act
+noun	visiting	noun.act
+noun	gasman	noun.person
+noun	serendipity	noun.phenomenon
+noun	bicentennial	noun.time
+noun	saddle seat	noun.artifact
+noun	mourning	noun.state
+noun	crevice	noun.shape
+noun	polygon	noun.shape
+noun	acidimetry	noun.act
+noun	type ii diabetes	noun.state
+noun	traumatophobia	noun.state
+noun	radio observation	noun.act
+noun	follicle	noun.body
+noun	right hemisphere	noun.body
+noun	plantagenet	noun.group
+noun	quadrant	noun.artifact
+noun	tableau	noun.cognition
+noun	vowel	noun.communication
+noun	case	noun.artifact
+noun	editor	noun.person
+noun	identifier	noun.communication
+noun	houyhnhnms	noun.cognition
+noun	stock trader	noun.person
+noun	lasalle	noun.person
+noun	vespers	noun.time
+noun	guaiacum	noun.plant
+noun	segregate	noun.person
+noun	information gathering	noun.act
+noun	community property	noun.possession
+noun	telerobotics	noun.cognition
+noun	acrocentric chromosome	noun.body
+noun	battalion	noun.group
+noun	tyrosine	noun.substance
+noun	ecumenical movement	noun.group
+noun	period piece	noun.artifact
+noun	immortal	noun.person
+noun	tolmetin sodium	noun.artifact
+noun	usage	noun.communication
+noun	princeton	noun.location
+noun	macular degeneration	noun.state
+noun	pittance	noun.possession
+noun	bowel movement	noun.process
+noun	thermostatics	noun.cognition
+noun	method	noun.cognition
+noun	restriction endonuclease	noun.substance
+noun	devil's tongue	noun.plant
+noun	paralysis agitans	noun.state
+noun	king post	noun.artifact
+noun	landowner	noun.person
+noun	diagonalization	noun.cognition
+noun	well point	noun.artifact
+noun	exclamation mark	noun.communication
+noun	sentimentalization	noun.act
+noun	phosphoprotein	noun.substance
+noun	immediate constituent	noun.communication
+noun	neurofibroma	noun.state
+noun	deliberate defense	noun.act
+noun	masterstroke	noun.act
+noun	barbiturate	noun.artifact
+noun	finn	noun.person
+noun	oral sex	noun.act
+noun	antigenic determinant	noun.substance
+noun	pleochroism	noun.phenomenon
+noun	subtlety	noun.attribute
+noun	manta	noun.artifact
+noun	sex offender	noun.person
+noun	nail hole	noun.artifact
+noun	doctor of dental surgery	noun.communication
+noun	collimator	noun.artifact
+noun	supergiant	noun.object
+noun	rifle ball	noun.artifact
+noun	hospitalization insurance	noun.possession
+noun	topaz	noun.substance
+noun	akhbari	noun.group
+noun	hedonism	noun.cognition
+noun	salviniaceae	noun.plant
+noun	conic section	noun.shape
+noun	fluoride	noun.substance
+noun	unconscious mind	noun.cognition
+noun	vested interest	noun.group
+noun	ferromagnetism	noun.phenomenon
+noun	cd-r	noun.artifact
+noun	reductionism	noun.cognition
+noun	body armor	noun.artifact
+noun	monetarist	noun.person
+noun	day of the week	noun.time
+noun	growth stock	noun.possession
+noun	plainness	noun.attribute
+noun	resolution	noun.act
+noun	hypnagogue	noun.substance
+noun	string	noun.artifact
+noun	conidiophore	noun.plant
+noun	venae profundae clitoridis	noun.body
+noun	temperance	noun.act
+noun	dialyzer	noun.artifact
+noun	reallocation	noun.possession
+noun	bioethics	noun.cognition
+noun	arthur	noun.person
+noun	guessing game	noun.act
+noun	jefferson	noun.person
+noun	retronym	noun.communication
+noun	convector	noun.artifact
+noun	actinomycin	noun.artifact
+noun	vendetta	noun.act
+noun	buck sergeant	noun.person
+noun	appreciator	noun.person
+noun	ununpentium	noun.substance
+noun	inky cap	noun.plant
+noun	alienator	noun.person
+noun	pyramidal tract	noun.body
+noun	managership	noun.act
+noun	jus soli	noun.cognition
+noun	polyfoam	noun.substance
+noun	waugh	noun.person
+noun	rift valley fever	noun.state
+noun	cannon cracker	noun.artifact
+noun	social insurance	noun.act
+noun	tragedienne	noun.person
+noun	high colonic	noun.act
+noun	whig	noun.person
+noun	mandamus	noun.communication
+noun	female aristocrat	noun.person
+noun	marlowe	noun.person
+noun	farce	noun.communication
+noun	bronchospasm	noun.act
+noun	on-license	noun.communication
+noun	cant hook	noun.artifact
+noun	mutton tallow	noun.substance
+noun	unit investment trust	noun.group
+noun	liturgy	noun.act
+noun	dirty trick	noun.act
+noun	figurine	noun.artifact
+noun	stonewaller	noun.person
+noun	pyemia	noun.state
+noun	garrison cap	noun.artifact
+noun	operand	noun.cognition
+noun	satirist	noun.person
+noun	magic	noun.cognition
+noun	leasehold	noun.possession
+noun	fleabag	noun.artifact
+noun	arrowroot	noun.plant
+noun	dixie cup	noun.artifact
+noun	al-tawhid	noun.group
+noun	koto	noun.artifact
+noun	kick up	noun.act
+noun	inventory control	noun.act
+noun	suction	noun.phenomenon
+noun	nub	noun.object
+noun	nervous disorder	noun.state
+noun	fluidounce	noun.quantity
+noun	hemorrhoidectomy	noun.act
+noun	photomicrograph	noun.artifact
+noun	incentive program	noun.possession
+noun	tube	noun.artifact
+noun	recipient role	noun.communication
+noun	mythical monster	noun.person
+noun	wilton	noun.artifact
+noun	retrofit	noun.act
+noun	squawk box	noun.artifact
+noun	infernal	noun.person
+noun	orator	noun.person
+noun	vitriol	noun.substance
+noun	coefficient of reflection	noun.quantity
+noun	peck	noun.quantity
+noun	fundamental	noun.cognition
+noun	obovate leaf	noun.plant
+noun	home help	noun.person
+noun	bunsen	noun.person
+noun	urging	noun.act
+noun	moppet	noun.person
+noun	lack	noun.state
+noun	young	noun.group
+noun	means	noun.act
+noun	maintenance	noun.act
+noun	hydremia	noun.state
+noun	faultlessness	noun.attribute
+noun	yawl	noun.artifact
+noun	order arms	noun.act
+noun	nerthus	noun.person
+noun	aerophile	noun.person
+noun	synthesist	noun.person
+noun	pound1	noun.quantity
+noun	gain	noun.possession
+noun	genus buckleya	noun.plant
+noun	brad	noun.artifact
+noun	male sibling	noun.person
+noun	kindliness	noun.attribute
+noun	idealist	noun.person
+noun	caledonia	noun.location
+noun	paranoid schizophrenia	noun.state
+noun	time-out	noun.time
+noun	hafnium	noun.substance
+noun	double bar	noun.communication
+noun	malignity	noun.attribute
+noun	vasodilation	noun.act
+noun	niobium	noun.substance
+noun	skeptic	noun.person
+noun	carbomycin	noun.artifact
+noun	kokka shinto	noun.group

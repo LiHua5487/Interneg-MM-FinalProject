@@ -1,0 +1,89 @@
+{
+  "name": "combo_hard75_D1causal",
+  "config": {
+    "static_mode": "hard75",
+    "d1_mode": "causal",
+    "d2_k": 0,
+    "d2_beta": 0.0,
+    "seed": 0
+  },
+  "AUROC": 85.96,
+  "FPR@95": 59.23,
+  "AUPR_IN": 97.62,
+  "AUPR_OUT": 58.0,
+  "ACC": 66.78,
+  "time_s": 316.1,
+  "trig_id": 13153,
+  "trig_ood": 4794,
+  "pass_id": 8588,
+  "pass_ood": 3531,
+  "bank_total": 12119,
+  "top2k_ood_purity_pct": 23.7,
+  "top2k_nn_cos": 0.7024,
+  "tails": {
+    "all_id": {
+      "n": 45000,
+      "mean": 0.6039,
+      "p05": 0.034,
+      "p50": 0.6925,
+      "p95": 0.9952,
+      "lt035_pct": 29.23
+    },
+    "all_ood": {
+      "n": 5879,
+      "mean": 0.1652,
+      "p05": 0.0001,
+      "p50": 0.0292,
+      "p95": 0.8096,
+      "lt035_pct": 81.54
+    },
+    "trig_id": {
+      "n": 13153,
+      "mean": 0.1458,
+      "p05": 0.0069,
+      "p50": 0.1319,
+      "p95": 0.3247,
+      "lt035_pct": 100.0
+    },
+    "trig_ood": {
+      "n": 4794,
+      "mean": 0.0528,
+      "p05": 0.0,
+      "p50": 0.0142,
+      "p95": 0.2515,
+      "lt035_pct": 100.0
+    }
+  },
+  "q_scores": [
+    {
+      "stage": "Q1",
+      "id_mean": 0.623,
+      "ood_mean": 0.265,
+      "ood_lt035": 67.1
+    },
+    {
+      "stage": "Q2",
+      "id_mean": 0.545,
+      "ood_mean": 0.124,
+      "ood_lt035": 87.0
+    },
+    {
+      "stage": "Q3",
+      "id_mean": 0.591,
+      "ood_mean": 0.12,
+      "ood_lt035": 88.2
+    },
+    {
+      "stage": "Q4",
+      "id_mean": 0.621,
+      "ood_mean": 0.143,
+      "ood_lt035": 85.0
+    },
+    {
+      "stage": "Q5",
+      "id_mean": 0.639,
+      "ood_mean": 0.174,
+      "ood_lt035": 80.4
+    }
+  ]
+}

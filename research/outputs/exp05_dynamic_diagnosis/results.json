@@ -1,0 +1,452 @@
+[
+  {
+    "name": "D0_orig_dynamic",
+    "AUROC": 82.73,
+    "FPR@95": 61.86,
+    "AUPR_IN": 97.09,
+    "AUPR_OUT": 35.3,
+    "ACC": 66.78,
+    "time_s": 264.2,
+    "trig_id": 10983,
+    "trig_ood": 4461,
+    "trig_id_share_pct": 71.1,
+    "pass_id": 7175,
+    "pass_ood": 3249,
+    "bank_active_size": 2000,
+    "bank_active_id_contamination_pct": 72.8,
+    "bank_nn_cos": 0.6999,
+    "ood_tok_margin_mean": 0.1635,
+    "id_tok_margin_mean": 0.1638,
+    "ood_tok_margin_min": 0.0531,
+    "id_tok_margin_min": 0.0482,
+    "q_snapshots": [
+      {
+        "stage": "Q1",
+        "bank_total": 1347,
+        "bank_active": 1347,
+        "active_id_contamination_pct": 65.7
+      },
+      {
+        "stage": "Q2",
+        "bank_total": 4023,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 72.4
+      },
+      {
+        "stage": "Q3",
+        "bank_total": 6396,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 73.2
+      },
+      {
+        "stage": "Q4",
+        "bank_total": 8481,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 73.55
+      },
+      {
+        "stage": "Q5",
+        "bank_total": 10424,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 72.8
+      }
+    ],
+    "q_scores": [
+      {
+        "stage": "Q1",
+        "id_mean": 0.723,
+        "id_lt035": 16.1,
+        "ood_mean": 0.379,
+        "ood_lt035": 51.9
+      },
+      {
+        "stage": "Q2",
+        "id_mean": 0.56,
+        "id_lt035": 32.8,
+        "ood_mean": 0.139,
+        "ood_lt035": 83.5
+      },
+      {
+        "stage": "Q3",
+        "id_mean": 0.615,
+        "id_lt035": 28.2,
+        "ood_mean": 0.145,
+        "ood_lt035": 83.9
+      },
+      {
+        "stage": "Q4",
+        "id_mean": 0.659,
+        "id_lt035": 23.9,
+        "ood_mean": 0.166,
+        "ood_lt035": 81.2
+      },
+      {
+        "stage": "Q5",
+        "id_mean": 0.679,
+        "id_lt035": 22.1,
+        "ood_mean": 0.178,
+        "ood_lt035": 79.7
+      }
+    ]
+  },
+  {
+    "name": "D1_orig_static_trig",
+    "AUROC": 77.61,
+    "FPR@95": 68.28,
+    "AUPR_IN": 96.06,
+    "AUPR_OUT": 39.18,
+    "ACC": 66.78,
+    "time_s": 92.7,
+    "trig_id": 2251,
+    "trig_ood": 1641,
+    "trig_id_share_pct": 57.8,
+    "pass_id": 1521,
+    "pass_ood": 1414,
+    "bank_active_size": 2000,
+    "bank_active_id_contamination_pct": 54.1,
+    "bank_nn_cos": 0.7467,
+    "ood_tok_margin_mean": 0.1352,
+    "id_tok_margin_mean": 0.1386,
+    "ood_tok_margin_min": 0.0393,
+    "id_tok_margin_min": 0.0325,
+    "q_snapshots": [
+      {
+        "stage": "Q1",
+        "bank_total": 594,
+        "bank_active": 594,
+        "active_id_contamination_pct": 50.67
+      },
+      {
+        "stage": "Q2",
+        "bank_total": 1202,
+        "bank_active": 1202,
+        "active_id_contamination_pct": 52.75
+      },
+      {
+        "stage": "Q3",
+        "bank_total": 1834,
+        "bank_active": 1834,
+        "active_id_contamination_pct": 52.34
+      },
+      {
+        "stage": "Q4",
+        "bank_total": 2398,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 52.05
+      },
+      {
+        "stage": "Q5",
+        "bank_total": 2935,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 54.1
+      }
+    ],
+    "q_scores": [
+      {
+        "stage": "Q1",
+        "id_mean": 0.787,
+        "id_lt035": 10.7,
+        "ood_mean": 0.458,
+        "ood_lt035": 44.8
+      },
+      {
+        "stage": "Q2",
+        "id_mean": 0.695,
+        "id_lt035": 18.6,
+        "ood_mean": 0.368,
+        "ood_lt035": 52.5
+      },
+      {
+        "stage": "Q3",
+        "id_mean": 0.64,
+        "id_lt035": 24.5,
+        "ood_mean": 0.297,
+        "ood_lt035": 62.8
+      },
+      {
+        "stage": "Q4",
+        "id_mean": 0.633,
+        "id_lt035": 25.5,
+        "ood_mean": 0.265,
+        "ood_lt035": 67.7
+      },
+      {
+        "stage": "Q5",
+        "id_mean": 0.667,
+        "id_lt035": 22.8,
+        "ood_mean": 0.313,
+        "ood_lt035": 61.0
+      }
+    ]
+  },
+  {
+    "name": "D2_sdedup75_orig_dyn",
+    "AUROC": 84.59,
+    "FPR@95": 57.08,
+    "AUPR_IN": 97.53,
+    "AUPR_OUT": 36.92,
+    "ACC": 66.78,
+    "time_s": 317.1,
+    "trig_id": 13031,
+    "trig_ood": 4866,
+    "trig_id_share_pct": 72.8,
+    "pass_id": 8568,
+    "pass_ood": 3562,
+    "bank_active_size": 2000,
+    "bank_active_id_contamination_pct": 73.7,
+    "bank_nn_cos": 0.6983,
+    "ood_tok_margin_mean": 0.165,
+    "id_tok_margin_mean": 0.1658,
+    "ood_tok_margin_min": 0.0538,
+    "id_tok_margin_min": 0.0498,
+    "q_snapshots": [
+      {
+        "stage": "Q1",
+        "bank_total": 2213,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 71.2
+      },
+      {
+        "stage": "Q2",
+        "bank_total": 5023,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 75.1
+      },
+      {
+        "stage": "Q3",
+        "bank_total": 7588,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 74.4
+      },
+      {
+        "stage": "Q4",
+        "bank_total": 9917,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 74.55
+      },
+      {
+        "stage": "Q5",
+        "bank_total": 12130,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 73.7
+      }
+    ],
+    "q_scores": [
+      {
+        "stage": "Q1",
+        "id_mean": 0.597,
+        "id_lt035": 27.6,
+        "ood_mean": 0.221,
+        "ood_lt035": 70.5
+      },
+      {
+        "stage": "Q2",
+        "id_mean": 0.541,
+        "id_lt035": 34.8,
+        "ood_mean": 0.116,
+        "ood_lt035": 86.7
+      },
+      {
+        "stage": "Q3",
+        "id_mean": 0.586,
+        "id_lt035": 30.7,
+        "ood_mean": 0.116,
+        "ood_lt035": 88.1
+      },
+      {
+        "stage": "Q4",
+        "id_mean": 0.616,
+        "id_lt035": 27.2,
+        "ood_mean": 0.13,
+        "ood_lt035": 85.7
+      },
+      {
+        "stage": "Q5",
+        "id_mean": 0.633,
+        "id_lt035": 25.1,
+        "ood_mean": 0.14,
+        "ood_lt035": 84.4
+      }
+    ]
+  },
+  {
+    "name": "D3_sdedup75_static_trig",
+    "AUROC": 80.5,
+    "FPR@95": 65.0,
+    "AUPR_IN": 96.64,
+    "AUPR_OUT": 38.28,
+    "ACC": 66.78,
+    "time_s": 129.6,
+    "trig_id": 4679,
+    "trig_ood": 2348,
+    "trig_id_share_pct": 66.6,
+    "pass_id": 3294,
+    "pass_ood": 1983,
+    "bank_active_size": 2000,
+    "bank_active_id_contamination_pct": 63.85,
+    "bank_nn_cos": 0.7106,
+    "ood_tok_margin_mean": 0.148,
+    "id_tok_margin_mean": 0.1497,
+    "ood_tok_margin_min": 0.0468,
+    "id_tok_margin_min": 0.0391,
+    "q_snapshots": [
+      {
+        "stage": "Q1",
+        "bank_total": 1055,
+        "bank_active": 1055,
+        "active_id_contamination_pct": 61.52
+      },
+      {
+        "stage": "Q2",
+        "bank_total": 2130,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 62.9
+      },
+      {
+        "stage": "Q3",
+        "bank_total": 3201,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 63.8
+      },
+      {
+        "stage": "Q4",
+        "bank_total": 4230,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 63.7
+      },
+      {
+        "stage": "Q5",
+        "bank_total": 5277,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 63.85
+      }
+    ],
+    "q_scores": [
+      {
+        "stage": "Q1",
+        "id_mean": 0.66,
+        "id_lt035": 21.3,
+        "ood_mean": 0.294,
+        "ood_lt035": 61.2
+      },
+      {
+        "stage": "Q2",
+        "id_mean": 0.556,
+        "id_lt035": 33.5,
+        "ood_mean": 0.203,
+        "ood_lt035": 75.0
+      },
+      {
+        "stage": "Q3",
+        "id_mean": 0.573,
+        "id_lt035": 32.7,
+        "ood_mean": 0.194,
+        "ood_lt035": 76.8
+      },
+      {
+        "stage": "Q4",
+        "id_mean": 0.607,
+        "id_lt035": 28.6,
+        "ood_mean": 0.205,
+        "ood_lt035": 74.6
+      },
+      {
+        "stage": "Q5",
+        "id_mean": 0.628,
+        "id_lt035": 26.7,
+        "ood_mean": 0.242,
+        "ood_lt035": 69.5
+      }
+    ]
+  },
+  {
+    "name": "D4_sdedup75_static_trig_bd85",
+    "AUROC": 80.52,
+    "FPR@95": 64.84,
+    "AUPR_IN": 96.65,
+    "AUPR_OUT": 38.16,
+    "ACC": 66.78,
+    "time_s": 174.6,
+    "trig_id": 4679,
+    "trig_ood": 2348,
+    "trig_id_share_pct": 66.6,
+    "pass_id": 3294,
+    "pass_ood": 1983,
+    "bank_active_size": 2000,
+    "bank_active_id_contamination_pct": 64.3,
+    "bank_nn_cos": 0.7057,
+    "ood_tok_margin_mean": 0.1478,
+    "id_tok_margin_mean": 0.1494,
+    "ood_tok_margin_min": 0.0465,
+    "id_tok_margin_min": 0.0388,
+    "q_snapshots": [
+      {
+        "stage": "Q1",
+        "bank_total": 945,
+        "bank_active": 945,
+        "active_id_contamination_pct": 61.69
+      },
+      {
+        "stage": "Q2",
+        "bank_total": 1912,
+        "bank_active": 1912,
+        "active_id_contamination_pct": 63.49
+      },
+      {
+        "stage": "Q3",
+        "bank_total": 2000,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 64.25
+      },
+      {
+        "stage": "Q4",
+        "bank_total": 2000,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 64.1
+      },
+      {
+        "stage": "Q5",
+        "bank_total": 2000,
+        "bank_active": 2000,
+        "active_id_contamination_pct": 64.3
+      }
+    ],
+    "q_scores": [
+      {
+        "stage": "Q1",
+        "id_mean": 0.666,
+        "id_lt035": 20.7,
+        "ood_mean": 0.299,
+        "ood_lt035": 60.8
+      },
+      {
+        "stage": "Q2",
+        "id_mean": 0.565,
+        "id_lt035": 32.5,
+        "ood_mean": 0.208,
+        "ood_lt035": 74.6
+      },
+      {
+        "stage": "Q3",
+        "id_mean": 0.565,
+        "id_lt035": 33.7,
+        "ood_mean": 0.186,
+        "ood_lt035": 78.2
+      },
+      {
+        "stage": "Q4",
+        "id_mean": 0.604,
+        "id_lt035": 29.0,
+        "ood_mean": 0.203,
+        "ood_lt035": 74.8
+      },
+      {
+        "stage": "Q5",
+        "id_mean": 0.626,
+        "id_lt035": 27.0,
+        "ood_mean": 0.24,
+        "ood_lt035": 70.0
+      }
+    ]
+  }
+]
